@@ -1,0 +1,34 @@
+{
+  "libraryId": "momo-supercollider-studio",
+  "audioDependencies": [],
+  "origins": [
+    {
+      "count": 226,
+      "material": "Original procedural voices and instrument mappings authored for MomoSoundForge",
+      "source": [
+        "authoring/effects.mjs",
+        "authoring/effects.txt",
+        "authoring/instruments.mjs",
+        "authoring/instruments.txt"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "count": 1,
+      "material": "Lightweight Synth Piano from the project’s hammered-string piano example",
+      "source": [
+        "authoring/piano.scd"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "count": 13,
+      "material": "Existing game effects, steel tongue drum and bamboo dizi",
+      "source": [
+        "https://github.com/BreezyMomo/MomoSoundForge/tree/e04cd77/src/supercollider"
+      ],
+      "license": "NOASSERTION"
+    }
+  ],
+  "licenseNote": "No separate redistribution license for these project-authored patches was supplied. Engine and tool dependencies retain their upstream terms."
+}

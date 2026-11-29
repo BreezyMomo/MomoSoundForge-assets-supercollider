@@ -1,0 +1,2886 @@
+[
+  {
+    "role": "source",
+    "rows": [
+      {
+        "zh": "木腔敲击",
+        "en": "Hollow Wood Knock",
+        "category": "材质共振",
+        "use": "箱体、木桥和鼓腔的主体",
+        "controls": [
+          "空心感",
+          "尺寸"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "薄金属敲击",
+        "en": "Thin Metal Tap",
+        "category": "材质共振",
+        "use": "硬币、锁舌和薄壳的亮声",
+        "controls": [
+          "硬度",
+          "余响"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "玻璃清撞",
+        "en": "Glass Clink",
+        "category": "材质共振",
+        "use": "瓶子、宝石或镜面碰撞",
+        "controls": [
+          "厚薄",
+          "清脆度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "石块磕碰",
+        "en": "Stone Knock",
+        "category": "材质共振",
+        "use": "滚石和碎石落地的干声",
+        "controls": [
+          "重量",
+          "颗粒感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "低频撞击主体",
+        "en": "Low Impact Body",
+        "category": "冲击与起音",
+        "use": "落地、重击和爆发的重量",
+        "controls": [
+          "冲击力度",
+          "下沉速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "硬点触击",
+        "en": "Hard Contact Tick",
+        "category": "冲击与起音",
+        "use": "按钮、扳扣和小物接触的瞬间",
+        "controls": [
+          "尖锐度",
+          "触点大小"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "软体闷击",
+        "en": "Soft Body Thud",
+        "category": "冲击与起音",
+        "use": "衣物、皮革与软质目标的受力声",
+        "controls": [
+          "软硬",
+          "厚度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "弹性回弹",
+        "en": "Elastic Rebound",
+        "category": "冲击与起音",
+        "use": "果冻、橡胶和弹簧回跳",
+        "controls": [
+          "弹性",
+          "回摆次数"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "短促风切",
+        "en": "Short Air Sweep",
+        "category": "摩擦与气流",
+        "use": "挥动、冲刺与擦身的风头",
+        "controls": [
+          "速度",
+          "掠过方向"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "粗面刮擦",
+        "en": "Rough Surface Scrape",
+        "category": "摩擦与气流",
+        "use": "石面、硬壳和轨道摩擦",
+        "controls": [
+          "粗糙度",
+          "压力"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "尖轴吱响",
+        "en": "Squeaky Axle",
+        "category": "摩擦与气流",
+        "use": "门轴、旧轮和绳索受力",
+        "controls": [
+          "紧绷感",
+          "抖动"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "细气流嘶声",
+        "en": "Fine Air Hiss",
+        "category": "摩擦与气流",
+        "use": "漏气、蒸汽与吹奏的气声层",
+        "controls": [
+          "气压",
+          "气流宽度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "颗粒散落",
+        "en": "Scattered Grit",
+        "category": "散粒与碎屑",
+        "use": "破碎、挖掘和沙粒撒落",
+        "controls": [
+          "数量",
+          "落点分散"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "碎片连弹",
+        "en": "Bouncing Fragments",
+        "category": "散粒与碎屑",
+        "use": "金属零件或玻璃渣落地的尾部",
+        "controls": [
+          "弹跳次数",
+          "衰减"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "布面窸窣",
+        "en": "Cloth Rustle",
+        "category": "散粒与碎屑",
+        "use": "装备动作与衣摆摩擦",
+        "controls": [
+          "干湿感",
+          "摩擦速度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "干裂爆点",
+        "en": "Dry Crackle",
+        "category": "散粒与碎屑",
+        "use": "火星、冰裂或电火花的小爆点",
+        "controls": [
+          "密度",
+          "尖锐度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "单滴水珠",
+        "en": "Single Water Drop",
+        "category": "流体与气候",
+        "use": "滴水、溅起和潮湿地面细节",
+        "controls": [
+          "水滴大小",
+          "空腔感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "单颗气泡",
+        "en": "Single Bubble",
+        "category": "流体与气候",
+        "use": "药水、泥浆和水下冒泡",
+        "controls": [
+          "泡径",
+          "上浮速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "流动噪声",
+        "en": "Flowing Water Bed",
+        "category": "流体与气候",
+        "use": "水流、雨幕和管道背景",
+        "controls": [
+          "流量",
+          "湍急度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "缓变风底",
+        "en": "Slow Wind Bed",
+        "category": "流体与气候",
+        "use": "室外风、风洞与通风底层",
+        "controls": [
+          "风力",
+          "起伏"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "短铃泛音",
+        "en": "Short Bell Partial",
+        "category": "音调与动力",
+        "use": "拾取、提示和法术的亮点",
+        "controls": [
+          "明亮度",
+          "余响"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "能量滑音",
+        "en": "Energy Pitch Sweep",
+        "category": "音调与动力",
+        "use": "蓄力、传送和科技提示",
+        "controls": [
+          "音高跨度",
+          "弯曲感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "机械脉冲",
+        "en": "Mechanical Pulse",
+        "category": "音调与动力",
+        "use": "齿轮、马达、旋翼的基本节拍",
+        "controls": [
+          "转速",
+          "抖动"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "声带脉冲",
+        "en": "Voiced Pulse",
+        "category": "音调与动力",
+        "use": "对话唧语与生物拟声的有声音头",
+        "controls": [
+          "粗哑度",
+          "气声"
+        ],
+        "form": "持续",
+        "existing": false
+      }
+    ]
+  },
+  {
+    "role": "effect",
+    "rows": [
+      {
+        "zh": "界面确认",
+        "en": "UI Confirm",
+        "category": "界面操作",
+        "use": "提交选择",
+        "controls": [
+          "清脆度"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "焦点移动",
+        "en": "Menu Focus",
+        "category": "界面操作",
+        "use": "连续移动菜单焦点",
+        "controls": [
+          "轻触清晰度"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "界面返回",
+        "en": "UI Back",
+        "category": "界面操作",
+        "use": "退出上一级界面",
+        "controls": [
+          "回落时长"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "操作被拒绝",
+        "en": "Action Denied",
+        "category": "界面操作",
+        "use": "提示无效输入",
+        "controls": [
+          "提示强硬度"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "面板展开",
+        "en": "Panel Open",
+        "category": "界面操作",
+        "use": "打开背包或地图",
+        "controls": [
+          "展开速度",
+          "轻盈感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "面板收起",
+        "en": "Panel Close",
+        "category": "界面操作",
+        "use": "关闭浮层",
+        "controls": [
+          "收拢速度",
+          "尾音"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "开关拨动",
+        "en": "Toggle Switch",
+        "category": "界面操作",
+        "use": "设置开关切换",
+        "controls": [
+          "开合方向",
+          "卡点力度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "文本逐字提示",
+        "en": "Text Tick",
+        "category": "界面操作",
+        "use": "对话框逐字显示",
+        "controls": [
+          "音粒长短",
+          "跳音幅度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "金币拾取",
+        "en": "Coin Pickup",
+        "category": "拾取与奖励",
+        "use": "拾取普通货币",
+        "controls": [
+          "余响长短"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "能量吸收",
+        "en": "Energy Absorb",
+        "category": "拾取与奖励",
+        "use": "能量汇入角色",
+        "controls": [
+          "汇聚时长"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "宝石拾取",
+        "en": "Gem Pickup",
+        "category": "拾取与奖励",
+        "use": "发现高价值物品",
+        "controls": [
+          "闪亮度",
+          "余响"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "道具入包",
+        "en": "Inventory Stow",
+        "category": "拾取与奖励",
+        "use": "物件进入背包",
+        "controls": [
+          "重量",
+          "收束速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "连击奖励",
+        "en": "Combo Bonus",
+        "category": "拾取与奖励",
+        "use": "连续得分",
+        "controls": [
+          "上行跨度",
+          "弹跳感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "宝箱开启",
+        "en": "Treasure Chest Open",
+        "category": "拾取与奖励",
+        "use": "打开稀有宝箱",
+        "controls": [
+          "锁扣重量",
+          "闪光尾音"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "经验结算",
+        "en": "XP Tally",
+        "category": "拾取与奖励",
+        "use": "结算增长中的数值",
+        "controls": [
+          "颗粒速度",
+          "收尾重音"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "成就解锁",
+        "en": "Achievement Unlock",
+        "category": "拾取与奖励",
+        "use": "完成长期目标",
+        "controls": [
+          "庄重感",
+          "和声亮度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "受到伤害",
+        "en": "Player Hurt",
+        "category": "角色状态与任务",
+        "use": "玩家失去生命值",
+        "controls": [
+          "刺痛感",
+          "重量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "生命告急",
+        "en": "Low Health Pulse",
+        "category": "角色状态与任务",
+        "use": "低生命值的重复警示",
+        "controls": [
+          "紧迫度",
+          "脉冲间隔"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "生命恢复",
+        "en": "Health Restore",
+        "category": "角色状态与任务",
+        "use": "恢复血量",
+        "controls": [
+          "温暖感",
+          "上扬幅度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "护盾破裂",
+        "en": "Shield Break",
+        "category": "角色状态与任务",
+        "use": "防护耗尽",
+        "controls": [
+          "碎裂感",
+          "低频重量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "体力耗尽",
+        "en": "Stamina Depleted",
+        "category": "角色状态与任务",
+        "use": "冲刺或行动中断",
+        "controls": [
+          "下坠感",
+          "气声"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "技能就绪",
+        "en": "Skill Ready",
+        "category": "角色状态与任务",
+        "use": "冷却结束",
+        "controls": [
+          "清晰度",
+          "尾音长度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "任务完成",
+        "en": "Quest Complete",
+        "category": "角色状态与任务",
+        "use": "完成普通目标",
+        "controls": [
+          "上扬感",
+          "收尾长度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "失败倒地",
+        "en": "Defeat Fall",
+        "category": "角色状态与任务",
+        "use": "角色倒下或本轮失败",
+        "controls": [
+          "下落速度",
+          "沉重感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "街机起跳",
+        "en": "Arcade Jump",
+        "category": "角色动作",
+        "use": "平台跳跃起点",
+        "controls": [
+          "上扬幅度"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "角色落地",
+        "en": "Character Landing",
+        "category": "角色动作",
+        "use": "普通跳跃着陆",
+        "controls": [
+          "身体重量",
+          "地面硬度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "短程冲刺",
+        "en": "Dash Burst",
+        "category": "角色动作",
+        "use": "瞬间提速",
+        "controls": [
+          "风速",
+          "距离感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "翻滚闪避",
+        "en": "Dodge Roll",
+        "category": "角色动作",
+        "use": "连续翻滚后收势",
+        "controls": [
+          "滚动速度",
+          "衣料感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "攀爬抓握",
+        "en": "Ledge Grab",
+        "category": "角色动作",
+        "use": "攀住边缘",
+        "controls": [
+          "抓握力度",
+          "摩擦"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "水面跃出",
+        "en": "Surface Breach",
+        "category": "角色动作",
+        "use": "出水时带出水花",
+        "controls": [
+          "水量",
+          "起跳力度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "墙面滑落",
+        "en": "Wall Slide",
+        "category": "角色动作",
+        "use": "沿墙持续下滑",
+        "controls": [
+          "下滑速度",
+          "表面粗糙度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "滑铲收势",
+        "en": "Slide Stop",
+        "category": "角色动作",
+        "use": "滑行到停下",
+        "controls": [
+          "滑行长度",
+          "刹停力度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "硬石地脚步",
+        "en": "Stone Footstep",
+        "category": "脚步与步态",
+        "use": "石廊或水泥路",
+        "controls": [
+          "步重",
+          "鞋底软硬"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "木地板脚步",
+        "en": "Wood Floor Footstep",
+        "category": "脚步与步态",
+        "use": "室内与木桥",
+        "controls": [
+          "步重",
+          "板腔大小"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "草地脚步",
+        "en": "Grass Footstep",
+        "category": "脚步与步态",
+        "use": "草坡及野外行走",
+        "controls": [
+          "草叶密度",
+          "步重"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "碎石脚步",
+        "en": "Gravel Footstep",
+        "category": "脚步与步态",
+        "use": "山路与矿道",
+        "controls": [
+          "颗粒大小",
+          "步重"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "浅水脚步",
+        "en": "Shallow Water Footstep",
+        "category": "脚步与步态",
+        "use": "趟过水坑",
+        "controls": [
+          "水深",
+          "飞溅量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "雪地脚步",
+        "en": "Snow Footstep",
+        "category": "脚步与步态",
+        "use": "雪原或积雪路径",
+        "controls": [
+          "积雪松软度",
+          "挤压感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "金属栈道脚步",
+        "en": "Metal Deck Footstep",
+        "category": "脚步与步态",
+        "use": "金属甲板",
+        "controls": [
+          "板厚",
+          "振响"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "沙地脚步",
+        "en": "Sand Footstep",
+        "category": "脚步与步态",
+        "use": "沙丘与海滩",
+        "controls": [
+          "沙粒松散度",
+          "拖步感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "快速挥动",
+        "en": "Fast Swing",
+        "category": "近战与碰撞",
+        "use": "挥舞短兵器",
+        "controls": [
+          "挥动快慢"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "金属格挡",
+        "en": "Metal Parry",
+        "category": "近战与碰撞",
+        "use": "格挡瞬间",
+        "controls": [
+          "金属余响"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "钝器命中",
+        "en": "Blunt Hit",
+        "category": "近战与碰撞",
+        "use": "锤击或撞击目标",
+        "controls": [
+          "重量",
+          "闷实度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "刀剑命中",
+        "en": "Blade Hit",
+        "category": "近战与碰撞",
+        "use": "斩击有护甲目标",
+        "controls": [
+          "刀锋亮度",
+          "打击重量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "拳脚命中",
+        "en": "Punch Impact",
+        "category": "近战与碰撞",
+        "use": "近身格斗接触",
+        "controls": [
+          "干脆度",
+          "低频重量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "盾牌受击",
+        "en": "Shield Impact",
+        "category": "近战与碰撞",
+        "use": "承受正面撞击",
+        "controls": [
+          "盾面大小",
+          "震动"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "重击砸地",
+        "en": "Ground Slam",
+        "category": "近战与碰撞",
+        "use": "范围打击落地",
+        "controls": [
+          "冲击重量",
+          "碎屑量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "剑刃出鞘",
+        "en": "Blade Draw",
+        "category": "近战与碰撞",
+        "use": "拔出武器",
+        "controls": [
+          "摩擦长度",
+          "刃鸣"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "能量弹发射",
+        "en": "Energy Bolt",
+        "category": "远程与爆破",
+        "use": "科幻远程攻击",
+        "controls": [
+          "脉冲锐度"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "弓弦释放",
+        "en": "Bowstring Release",
+        "category": "远程与爆破",
+        "use": "射箭动作",
+        "controls": [
+          "弦张力",
+          "回颤"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "箭矢掠过",
+        "en": "Arrow Flyby",
+        "category": "远程与爆破",
+        "use": "飞行物经过视角",
+        "controls": [
+          "掠过速度",
+          "风声"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "街机射击",
+        "en": "Arcade Shot",
+        "category": "远程与爆破",
+        "use": "像素射击的短促发射声",
+        "controls": [
+          "下滑幅度",
+          "颗粒感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "小型爆裂",
+        "en": "Small Blast",
+        "category": "远程与爆破",
+        "use": "小范围爆发",
+        "controls": [
+          "爆裂大小",
+          "干湿感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "低沉爆轰",
+        "en": "Distant Boom",
+        "category": "远程与爆破",
+        "use": "远处大范围冲击",
+        "controls": [
+          "距离",
+          "低频拖尾"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "弹体反弹",
+        "en": "Ricochet",
+        "category": "远程与爆破",
+        "use": "硬面反射与跳弹",
+        "controls": [
+          "反弹次数",
+          "尖亮度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "飞弹推进",
+        "en": "Missile Motor",
+        "category": "远程与爆破",
+        "use": "持续飞行尾焰",
+        "controls": [
+          "推进力",
+          "气流粗细"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "法术蓄力",
+        "en": "Spell Charge",
+        "category": "魔法与元素",
+        "use": "持续施法至释放",
+        "controls": [
+          "能量强度",
+          "脉冲增速"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "治疗术",
+        "en": "Healing Spell",
+        "category": "魔法与元素",
+        "use": "对目标释放治疗",
+        "controls": [
+          "柔和度",
+          "光点密度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "火球释放",
+        "en": "Fireball Cast",
+        "category": "魔法与元素",
+        "use": "施放火属性法术",
+        "controls": [
+          "火势",
+          "喷发速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "冰锥成形",
+        "en": "Ice Spike Form",
+        "category": "魔法与元素",
+        "use": "冰晶聚拢",
+        "controls": [
+          "结晶密度",
+          "冷亮度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "连锁闪电",
+        "en": "Chain Lightning",
+        "category": "魔法与元素",
+        "use": "多个目标间跳跃",
+        "controls": [
+          "分叉次数",
+          "爆点间距"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "水盾生成",
+        "en": "Water Shield",
+        "category": "魔法与元素",
+        "use": "液体聚成防护罩",
+        "controls": [
+          "水量",
+          "包裹感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "暗影诅咒",
+        "en": "Shadow Curse",
+        "category": "魔法与元素",
+        "use": "持续异常状态",
+        "controls": [
+          "阴沉感",
+          "颤动"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "召唤阵启动",
+        "en": "Summoning Circle",
+        "category": "魔法与元素",
+        "use": "阵法由静到动",
+        "controls": [
+          "层数",
+          "展开时长"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "门锁开启",
+        "en": "Lock Release",
+        "category": "门锁与机关",
+        "use": "开锁得到通行权",
+        "controls": [
+          "锁舌力度",
+          "咔哒层数"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "木门开合",
+        "en": "Wooden Door Swing",
+        "category": "门锁与机关",
+        "use": "普通室内门",
+        "controls": [
+          "开合方向",
+          "轴涩度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "压力板触发",
+        "en": "Pressure Plate",
+        "category": "门锁与机关",
+        "use": "踩中机关",
+        "controls": [
+          "踏板重量",
+          "卡点"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "拉杆切换",
+        "en": "Lever Throw",
+        "category": "门锁与机关",
+        "use": "扳动控制装置",
+        "controls": [
+          "行程",
+          "卡扣力度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "铁闸升起",
+        "en": "Iron Gate Lift",
+        "category": "门锁与机关",
+        "use": "重型栅门",
+        "controls": [
+          "门重",
+          "链条密度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "电梯到站",
+        "en": "Elevator Arrival",
+        "category": "门锁与机关",
+        "use": "升降平台停止",
+        "controls": [
+          "刹停力度",
+          "提示音亮度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "陷阱弹出",
+        "en": "Spring Trap",
+        "category": "门锁与机关",
+        "use": "障碍突然启动",
+        "controls": [
+          "弹射速度",
+          "机关重量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "齿轮列运转",
+        "en": "Gear Train",
+        "category": "门锁与机关",
+        "use": "连续机械装置",
+        "controls": [
+          "转速",
+          "啮合粗糙度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "木箱落地",
+        "en": "Crate Drop",
+        "category": "物件与材质",
+        "use": "家具或箱体接地",
+        "controls": [
+          "落下力度",
+          "箱体空实"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "金属件掉落",
+        "en": "Metal Part Drop",
+        "category": "物件与材质",
+        "use": "工具跌落",
+        "controls": [
+          "材质厚度",
+          "反弹次数"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "玻璃瓶破碎",
+        "en": "Glass Bottle Smash",
+        "category": "物件与材质",
+        "use": "瓶器摔碎",
+        "controls": [
+          "瓶壁厚度",
+          "碎片量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "陶罐破裂",
+        "en": "Clay Pot Break",
+        "category": "物件与材质",
+        "use": "陶器倒地",
+        "controls": [
+          "罐体大小",
+          "裂块多少"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "木板断裂",
+        "en": "Plank Snap",
+        "category": "物件与材质",
+        "use": "地板或道具折断",
+        "controls": [
+          "木纤维感",
+          "断裂速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "布包放下",
+        "en": "Cloth Bag Drop",
+        "category": "物件与材质",
+        "use": "布袋或行囊着地",
+        "controls": [
+          "填充重量",
+          "布料厚度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "翻页",
+        "en": "Page Turn",
+        "category": "物件与材质",
+        "use": "书本与卷轴交互",
+        "controls": [
+          "纸张厚度",
+          "翻动速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "黏液飞溅",
+        "en": "Slime Splat",
+        "category": "物件与材质",
+        "use": "软黏物命中",
+        "controls": [
+          "黏稠度",
+          "飞溅量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "溪水流动",
+        "en": "Running Stream",
+        "category": "水、火与天气",
+        "use": "河道与溪边",
+        "controls": [
+          "水量",
+          "流速"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "篝火燃烧",
+        "en": "Campfire",
+        "category": "水、火与天气",
+        "use": "营火与壁炉",
+        "controls": [
+          "火势",
+          "爆裂密度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "雨打地面",
+        "en": "Rain on Ground",
+        "category": "水、火与天气",
+        "use": "室外降雨",
+        "controls": [
+          "雨量",
+          "地面硬度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "风吹旷野",
+        "en": "Open Field Wind",
+        "category": "水、火与天气",
+        "use": "开阔地带",
+        "controls": [
+          "风力",
+          "阵风起伏"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "远雷滚过",
+        "en": "Distant Thunder",
+        "category": "水、火与天气",
+        "use": "天气转换",
+        "controls": [
+          "距离",
+          "雷声长度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "水面入水",
+        "en": "Water Entry",
+        "category": "水、火与天气",
+        "use": "物体或玩家坠入水中",
+        "controls": [
+          "体积",
+          "水花高度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "熔岩翻涌",
+        "en": "Bubbling Lava",
+        "category": "水、火与天气",
+        "use": "火山或地底",
+        "controls": [
+          "黏度",
+          "鼓泡密度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "暴雪呼啸",
+        "en": "Blizzard",
+        "category": "水、火与天气",
+        "use": "寒冷恶劣天气",
+        "controls": [
+          "风势",
+          "尖啸度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "森林白昼",
+        "en": "Daytime Forest",
+        "category": "场所环境",
+        "use": "林地探索背景",
+        "controls": [
+          "树叶密度",
+          "鸟声远近"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "夜间虫野",
+        "en": "Night Meadow",
+        "category": "场所环境",
+        "use": "夜间空地",
+        "controls": [
+          "虫鸣密度",
+          "空间宽度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "洞穴回滴",
+        "en": "Cave Drips",
+        "category": "场所环境",
+        "use": "地下空间",
+        "controls": [
+          "洞穴大小",
+          "滴落间隔"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "地牢风道",
+        "en": "Dungeon Draft",
+        "category": "场所环境",
+        "use": "阴暗走廊",
+        "controls": [
+          "风道长度",
+          "低鸣"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "海岸浪涌",
+        "en": "Shore Break",
+        "category": "场所环境",
+        "use": "海边据点",
+        "controls": [
+          "浪高",
+          "浪间距"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "水下深处",
+        "en": "Deep Underwater",
+        "category": "场所环境",
+        "use": "潜水区域",
+        "controls": [
+          "深度感",
+          "气泡密度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "工厂机房",
+        "en": "Factory Floor",
+        "category": "场所环境",
+        "use": "工业场景",
+        "controls": [
+          "设备密度",
+          "空间大小"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "太空舱底噪",
+        "en": "Cabin Hum",
+        "category": "场所环境",
+        "use": "飞船内部",
+        "controls": [
+          "舱压感",
+          "设备嗡鸣"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "林鸟短鸣",
+        "en": "Songbird Chirp",
+        "category": "动物与自然生命",
+        "use": "林地单次点缀",
+        "controls": [
+          "音区",
+          "啁啾节奏"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "夜枭呼唤",
+        "en": "Owl Call",
+        "category": "动物与自然生命",
+        "use": "夜间远处动物",
+        "controls": [
+          "距离",
+          "呼唤间隔"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "蛙类鸣叫",
+        "en": "Frog Croak",
+        "category": "动物与自然生命",
+        "use": "湿地与池塘",
+        "controls": [
+          "喉囊大小",
+          "鸣叫节奏"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "昆虫振翅",
+        "en": "Insect Wings",
+        "category": "动物与自然生命",
+        "use": "昆虫靠近和离开",
+        "controls": [
+          "翅频",
+          "靠近程度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "蟋蟀单鸣",
+        "en": "Cricket Chirp",
+        "category": "动物与自然生命",
+        "use": "夏夜点声",
+        "controls": [
+          "摩擦速率",
+          "亮度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "小兽吱叫",
+        "en": "Small Animal Squeak",
+        "category": "动物与自然生命",
+        "use": "小体型角色反应",
+        "controls": [
+          "体型",
+          "惊慌度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "大型鸟振翅",
+        "en": "Large Wingbeat",
+        "category": "动物与自然生命",
+        "use": "飞鸟起飞",
+        "controls": [
+          "翼展",
+          "拍动速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "犬类短吠",
+        "en": "Dog Bark",
+        "category": "动物与自然生命",
+        "use": "巡逻与警戒",
+        "controls": [
+          "体型",
+          "起音力度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "对话唧语",
+        "en": "Dialogue Blips",
+        "category": "角色与怪物拟声",
+        "use": "文字冒险的无词发声",
+        "controls": [
+          "角色音区",
+          "音节速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "角色用力呼气",
+        "en": "Effort Breath",
+        "category": "角色与怪物拟声",
+        "use": "搬物或攀跃",
+        "controls": [
+          "用力度",
+          "呼气量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "受击闷哼",
+        "en": "Hurt Grunt",
+        "category": "角色与怪物拟声",
+        "use": "受击时的短反应",
+        "controls": [
+          "音区",
+          "吃力度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "幽灵低语",
+        "en": "Ghost Whisper",
+        "category": "角色与怪物拟声",
+        "use": "无词鬼魅声",
+        "controls": [
+          "气声量",
+          "漂移幅度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "巨兽咆哮",
+        "en": "Beast Roar",
+        "category": "角色与怪物拟声",
+        "use": "大型敌人登场",
+        "controls": [
+          "体型",
+          "嘶吼强度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "小怪警戒叫",
+        "en": "Creature Alert",
+        "category": "角色与怪物拟声",
+        "use": "小型敌人发现玩家",
+        "controls": [
+          "警觉度",
+          "音节重复"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "机器人语音片段",
+        "en": "Robot Chatter",
+        "category": "角色与怪物拟声",
+        "use": "无词机械应答",
+        "controls": [
+          "机械感",
+          "音节间隔"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "史莱姆叫声",
+        "en": "Slime Voice",
+        "category": "角色与怪物拟声",
+        "use": "软体敌人反应",
+        "controls": [
+          "弹性",
+          "气泡感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "车辆发动机",
+        "en": "Vehicle Engine",
+        "category": "载具与动力",
+        "use": "赛车或地面载具的连续动力",
+        "controls": [
+          "转速",
+          "负荷"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "轮胎打滑",
+        "en": "Tire Skid",
+        "category": "载具与动力",
+        "use": "车辆转弯与急停",
+        "controls": [
+          "滑移程度",
+          "地面粗糙度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "履带碾过",
+        "en": "Tank Treads",
+        "category": "载具与动力",
+        "use": "重型车辆移动",
+        "controls": [
+          "速度",
+          "链节重量"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "火车车轮",
+        "en": "Train Wheels",
+        "category": "载具与动力",
+        "use": "轨道场景",
+        "controls": [
+          "轮速",
+          "接缝节奏"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "螺旋桨转动",
+        "en": "Propeller",
+        "category": "载具与动力",
+        "use": "风扇或飞行载具",
+        "controls": [
+          "转速",
+          "叶片厚重感"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "飞船引擎",
+        "en": "Spaceship Engine",
+        "category": "载具与动力",
+        "use": "科幻载具巡航",
+        "controls": [
+          "推力",
+          "能量嗡鸣"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "喷气加速",
+        "en": "Jet Boost",
+        "category": "载具与动力",
+        "use": "载具短时提速",
+        "controls": [
+          "推力",
+          "喷气长度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "蒸汽泄压",
+        "en": "Steam Vent",
+        "category": "载具与动力",
+        "use": "车辆或机器卸压",
+        "controls": [
+          "压力",
+          "排气长度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "传送门开启",
+        "en": "Portal Opening",
+        "category": "科幻与电子装置",
+        "use": "进入新区域",
+        "controls": [
+          "开启时长"
+        ],
+        "form": "单次",
+        "existing": true
+      },
+      {
+        "zh": "扫描脉冲",
+        "en": "Scan Pulse",
+        "category": "科幻与电子装置",
+        "use": "探测交互",
+        "controls": [
+          "扫描范围感",
+          "重复间隔"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "终端数据流",
+        "en": "Terminal Data",
+        "category": "科幻与电子装置",
+        "use": "电脑运算背景",
+        "controls": [
+          "数据密度",
+          "时钟速度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "机器人关节",
+        "en": "Robot Servo",
+        "category": "科幻与电子装置",
+        "use": "机械角色步态",
+        "controls": [
+          "关节负荷",
+          "转动速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "充电接通",
+        "en": "Power Connected",
+        "category": "科幻与电子装置",
+        "use": "设备获得电源",
+        "controls": [
+          "电流感",
+          "提示音亮度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "系统断电",
+        "en": "System Power Down",
+        "category": "科幻与电子装置",
+        "use": "装置失去动力",
+        "controls": [
+          "断电速度",
+          "残响"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "无线电调谐",
+        "en": "Radio Tuning",
+        "category": "科幻与电子装置",
+        "use": "操作通讯设备",
+        "controls": [
+          "杂讯密度",
+          "对准程度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "气闸密封",
+        "en": "Airlock Seal",
+        "category": "科幻与电子装置",
+        "use": "舱门合拢",
+        "controls": [
+          "舱门重量",
+          "密封气压"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "采矿敲击",
+        "en": "Mining Strike",
+        "category": "建造、采集与生活",
+        "use": "循环采掘动作中的一击",
+        "controls": [
+          "矿石硬度",
+          "敲击力度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "砍伐树木",
+        "en": "Axe into Tree",
+        "category": "建造、采集与生活",
+        "use": "采木动作中的一击",
+        "controls": [
+          "树干粗细",
+          "切入深度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "建造放置",
+        "en": "Build Placement",
+        "category": "建造、采集与生活",
+        "use": "建筑或地图格落位",
+        "controls": [
+          "规模感",
+          "卡合感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "修理拧紧",
+        "en": "Tighten Fastener",
+        "category": "建造、采集与生活",
+        "use": "维修道具",
+        "controls": [
+          "旋转速度",
+          "锁紧力度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "播种覆土",
+        "en": "Sowing Seeds",
+        "category": "建造、采集与生活",
+        "use": "种植交互",
+        "controls": [
+          "土粒大小",
+          "撒落量"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "锻造落锤",
+        "en": "Forge Hammer",
+        "category": "建造、采集与生活",
+        "use": "打造装备",
+        "controls": [
+          "锤重",
+          "金属温润感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "药水倒入",
+        "en": "Potion Pour",
+        "category": "建造、采集与生活",
+        "use": "合成与烹饪",
+        "controls": [
+          "液体黏度",
+          "倾倒速度"
+        ],
+        "form": "持续",
+        "existing": false
+      },
+      {
+        "zh": "烹饪滋响",
+        "en": "Cooking Sizzle",
+        "category": "建造、采集与生活",
+        "use": "篝火或厨房",
+        "controls": [
+          "油温",
+          "气泡密度"
+        ],
+        "form": "循环候选",
+        "existing": false
+      },
+      {
+        "zh": "胜利短句",
+        "en": "Victory Stinger",
+        "category": "叙事提示与转场",
+        "use": "通关或战斗结算",
+        "controls": [
+          "辉煌感",
+          "收尾长度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "危险逼近",
+        "en": "Danger Approaching",
+        "category": "叙事提示与转场",
+        "use": "敌人接近的预示",
+        "controls": [
+          "紧张感",
+          "脉冲速度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "悬疑重音",
+        "en": "Suspense Hit",
+        "category": "叙事提示与转场",
+        "use": "揭示或惊吓瞬间",
+        "controls": [
+          "冲击力度",
+          "不协和度"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "发现秘密",
+        "en": "Secret Revealed",
+        "category": "叙事提示与转场",
+        "use": "隐藏区域出现",
+        "controls": [
+          "神秘度",
+          "音阶展开"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "回合交接",
+        "en": "Turn Handoff",
+        "category": "叙事提示与转场",
+        "use": "策略游戏移交控制",
+        "controls": [
+          "音高方向",
+          "重音"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "倒计时",
+        "en": "Countdown",
+        "category": "叙事提示与转场",
+        "use": "限时事件的单拍或序列",
+        "controls": [
+          "节拍间隔",
+          "末拍强调"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "场景切换",
+        "en": "Scene Transition",
+        "category": "叙事提示与转场",
+        "use": "镜头或界面过渡",
+        "controls": [
+          "过渡时长",
+          "空间感"
+        ],
+        "form": "单次",
+        "existing": false
+      },
+      {
+        "zh": "存档完成",
+        "en": "Save Complete",
+        "category": "叙事提示与转场",
+        "use": "进度保存成功",
+        "controls": [
+          "安定感",
+          "尾音长度"
+        ],
+        "form": "单次",
+        "existing": false
+      }
+    ]
+  },
+  {
+    "role": "instrument",
+    "rows": [
+      {
+        "zh": "轻量合成钢琴",
+        "en": "Lightweight Synth Piano",
+        "category": "键盘与风琴",
+        "use": "和弦伴奏与旋律草稿",
+        "controls": [
+          "琴槌软硬",
+          "琴弦共鸣"
+        ],
+        "form": "击键与松键",
+        "existing": false
+      },
+      {
+        "zh": "电钢琴",
+        "en": "Electric Piano",
+        "category": "键盘与风琴",
+        "use": "轻松节奏与爵士和弦",
+        "controls": [
+          "敲击亮度",
+          "颤音深度"
+        ],
+        "form": "击键与松键",
+        "existing": false
+      },
+      {
+        "zh": "毡音钢琴",
+        "en": "Felt Piano",
+        "category": "键盘与风琴",
+        "use": "近距离独白与安静铺陈",
+        "controls": [
+          "毡感",
+          "琴体温暖度"
+        ],
+        "form": "击键与松键",
+        "existing": false
+      },
+      {
+        "zh": "击弦键琴",
+        "en": "Clavinet",
+        "category": "键盘与风琴",
+        "use": "短促切分和放克伴奏",
+        "controls": [
+          "弦的紧度",
+          "闷音程度"
+        ],
+        "form": "击键与松键",
+        "existing": false
+      },
+      {
+        "zh": "音轮电风琴",
+        "en": "Tonewheel Organ",
+        "category": "键盘与风琴",
+        "use": "街机或乐队和声",
+        "controls": [
+          "泛音比例",
+          "旋转感"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "管风琴",
+        "en": "Pipe Organ",
+        "category": "键盘与风琴",
+        "use": "庄严的和弦与低音",
+        "controls": [
+          "音栓厚度",
+          "起音气息"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "尼龙弦吉他",
+        "en": "Nylon Guitar",
+        "category": "吉他与拨弦",
+        "use": "柔和分解和弦",
+        "controls": [
+          "指尖软硬",
+          "琴箱感"
+        ],
+        "form": "拨弦衰减",
+        "existing": false
+      },
+      {
+        "zh": "钢弦民谣吉他",
+        "en": "Steel String Guitar",
+        "category": "吉他与拨弦",
+        "use": "节奏伴奏和扫弦",
+        "controls": [
+          "拨片硬度",
+          "钢弦亮度"
+        ],
+        "form": "拨弦衰减",
+        "existing": false
+      },
+      {
+        "zh": "清音电吉他",
+        "en": "Clean Electric Guitar",
+        "category": "吉他与拨弦",
+        "use": "分解和弦与干净短句",
+        "controls": [
+          "拾音亮度",
+          "延音"
+        ],
+        "form": "拨弦衰减",
+        "existing": false
+      },
+      {
+        "zh": "失真电吉他",
+        "en": "Distorted Electric Guitar",
+        "category": "吉他与拨弦",
+        "use": "战斗段落与有力主奏",
+        "controls": [
+          "失真力度",
+          "延音"
+        ],
+        "form": "拨弦与延音",
+        "existing": false
+      },
+      {
+        "zh": "竖琴",
+        "en": "Harp",
+        "category": "吉他与拨弦",
+        "use": "琶音、梦境和魔法配乐",
+        "controls": [
+          "拨弦位置",
+          "共鸣度"
+        ],
+        "form": "拨弦衰减",
+        "existing": false
+      },
+      {
+        "zh": "班卓琴",
+        "en": "Banjo",
+        "category": "吉他与拨弦",
+        "use": "俏皮跳动的伴奏",
+        "controls": [
+          "鼓皮紧度",
+          "拨片亮度"
+        ],
+        "form": "拨弦衰减",
+        "existing": false
+      },
+      {
+        "zh": "圆润合成贝斯",
+        "en": "Round Synth Bass",
+        "category": "贝斯与低音",
+        "use": "给节奏与和声打底",
+        "controls": [
+          "饱满度",
+          "收音速度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "次低音贝斯",
+        "en": "Sub Bass",
+        "category": "贝斯与低音",
+        "use": "稀疏节奏与重型低频",
+        "controls": [
+          "下潜感",
+          "起音柔度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "酸性贝斯",
+        "en": "Acid Bass",
+        "category": "贝斯与低音",
+        "use": "科幻或舞曲式低音线",
+        "controls": [
+          "咬劲",
+          "滤波弹性"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "调频电贝斯",
+        "en": "FM Bass",
+        "category": "贝斯与低音",
+        "use": "有金属起音的律动",
+        "controls": [
+          "起音硬度",
+          "泛音衰减"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "指弹电贝斯",
+        "en": "Fingerstyle Electric Bass",
+        "category": "贝斯与低音",
+        "use": "乐队与流行伴奏",
+        "controls": [
+          "指尖力度",
+          "弦的明暗"
+        ],
+        "form": "拨弦与松键",
+        "existing": false
+      },
+      {
+        "zh": "无品贝斯",
+        "en": "Fretless Bass",
+        "category": "贝斯与低音",
+        "use": "柔滑的抒情低音线",
+        "controls": [
+          "鼻音感",
+          "音高过渡"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "小提琴",
+        "en": "Violin",
+        "category": "弓弦",
+        "use": "高音独奏线",
+        "controls": [
+          "弓压",
+          "揉弦深度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "中提琴",
+        "en": "Viola",
+        "category": "弓弦",
+        "use": "中音旋律与内声部",
+        "controls": [
+          "弓压",
+          "琴体暖度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "大提琴",
+        "en": "Cello",
+        "category": "弓弦",
+        "use": "长线低中音旋律",
+        "controls": [
+          "弓压",
+          "起弓速度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "低音提琴",
+        "en": "Double Bass",
+        "category": "弓弦",
+        "use": "厚实低音或短奏",
+        "controls": [
+          "弓压",
+          "低频厚度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "二胡",
+        "en": "Erhu",
+        "category": "弓弦",
+        "use": "滑音与抒情独奏",
+        "controls": [
+          "弓噪",
+          "揉弦幅度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "弦乐合奏",
+        "en": "String Ensemble",
+        "category": "弓弦",
+        "use": "大片和弦与渐强",
+        "controls": [
+          "合奏人数感",
+          "起弓速度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "笛音",
+        "en": "Bamboo Dizi",
+        "category": "木管与簧管",
+        "use": "竹笛式旋律和连奏",
+        "controls": [
+          "气声量",
+          "吹奏力度"
+        ],
+        "form": "按住持续",
+        "existing": true
+      },
+      {
+        "zh": "管弦长笛",
+        "en": "Concert Flute",
+        "category": "木管与簧管",
+        "use": "清澈高音乐句",
+        "controls": [
+          "气声量",
+          "吐音力度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "单簧管",
+        "en": "Clarinet",
+        "category": "木管与簧管",
+        "use": "圆润低中音与灵活旋律",
+        "controls": [
+          "簧片硬度",
+          "气息"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "双簧管",
+        "en": "Oboe",
+        "category": "木管与簧管",
+        "use": "带鼻音的鲜明旋律",
+        "controls": [
+          "簧片张力",
+          "颤音"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "巴松管",
+        "en": "Bassoon",
+        "category": "木管与簧管",
+        "use": "幽默或暗色低音乐句",
+        "controls": [
+          "管体厚度",
+          "吐音力度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "次中音萨克斯",
+        "en": "Tenor Saxophone",
+        "category": "木管与簧管",
+        "use": "带气息的中低音主奏",
+        "controls": [
+          "气声",
+          "簧片咬劲"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "小号",
+        "en": "Trumpet",
+        "category": "铜管",
+        "use": "明亮号角与节奏短句",
+        "controls": [
+          "吹奏力度",
+          "起音锐度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "圆号",
+        "en": "French Horn",
+        "category": "铜管",
+        "use": "宽阔和声与远处号角",
+        "controls": [
+          "温暖度",
+          "渐强速度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "长号",
+        "en": "Trombone",
+        "category": "铜管",
+        "use": "低中音强调与滑音",
+        "controls": [
+          "铜管亮度",
+          "滑音时长"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "大号",
+        "en": "Tuba",
+        "category": "铜管",
+        "use": "低音线与喜剧重拍",
+        "controls": [
+          "管体厚度",
+          "起音速度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "短号",
+        "en": "Cornet",
+        "category": "铜管",
+        "use": "较圆润的进行曲主旋律",
+        "controls": [
+          "圆润度",
+          "颤音"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "铜管合奏",
+        "en": "Brass Ensemble",
+        "category": "铜管",
+        "use": "胜利动机与史诗重音",
+        "controls": [
+          "合奏厚度",
+          "力度张开感"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "古筝",
+        "en": "Guzheng",
+        "category": "民族音色与自由簧",
+        "use": "东方风格琶音与点奏",
+        "controls": [
+          "拨弦亮度",
+          "按弦滑音"
+        ],
+        "form": "拨弦衰减",
+        "existing": false
+      },
+      {
+        "zh": "琵琶",
+        "en": "Pipa",
+        "category": "民族音色与自由簧",
+        "use": "颗粒分明的独奏与轮指",
+        "controls": [
+          "拨片硬度",
+          "轮指速度"
+        ],
+        "form": "拨弦或轮指",
+        "existing": false
+      },
+      {
+        "zh": "三味线",
+        "en": "Shamisen",
+        "category": "民族音色与自由簧",
+        "use": "强起音的节奏性旋律",
+        "controls": [
+          "拨片撞击感",
+          "弦体粗糙度"
+        ],
+        "form": "拨弦衰减",
+        "existing": false
+      },
+      {
+        "zh": "陶笛",
+        "en": "Ocarina",
+        "category": "民族音色与自由簧",
+        "use": "圆润、柔软的主旋律",
+        "controls": [
+          "吹口气声",
+          "颤音深度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "口琴",
+        "en": "Harmonica",
+        "category": "民族音色与自由簧",
+        "use": "民谣式小段独奏",
+        "controls": [
+          "簧片亮度",
+          "弯音幅度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "手风琴",
+        "en": "Accordion",
+        "category": "民族音色与自由簧",
+        "use": "民俗、轻快和弦",
+        "controls": [
+          "风箱力度",
+          "簧片层数"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "空灵鼓",
+        "en": "Steel Tongue Drum",
+        "category": "有音高打击",
+        "use": "有明确音高的柔和敲击",
+        "controls": [
+          "敲击位置",
+          "余响"
+        ],
+        "form": "敲击衰减",
+        "existing": true
+      },
+      {
+        "zh": "马林巴",
+        "en": "Marimba",
+        "category": "有音高打击",
+        "use": "律动性旋律与分解和弦",
+        "controls": [
+          "槌头软硬",
+          "管体共鸣"
+        ],
+        "form": "敲击衰减",
+        "existing": false
+      },
+      {
+        "zh": "钟琴",
+        "en": "Glockenspiel",
+        "category": "有音高打击",
+        "use": "明亮的小颗粒旋律",
+        "controls": [
+          "击点硬度",
+          "金属余响"
+        ],
+        "form": "敲击衰减",
+        "existing": false
+      },
+      {
+        "zh": "颤音琴",
+        "en": "Vibraphone",
+        "category": "有音高打击",
+        "use": "有波动的柔和金属和弦",
+        "controls": [
+          "颤音速度",
+          "余响"
+        ],
+        "form": "敲击与制音",
+        "existing": false
+      },
+      {
+        "zh": "八音盒",
+        "en": "Music Box",
+        "category": "有音高打击",
+        "use": "童话、小谜题和短提示旋律",
+        "controls": [
+          "齿片亮度",
+          "机械感"
+        ],
+        "form": "拨片衰减",
+        "existing": false
+      },
+      {
+        "zh": "拇指琴",
+        "en": "Kalimba",
+        "category": "有音高打击",
+        "use": "亲近、轻巧的循环动机",
+        "controls": [
+          "弹片硬度",
+          "木箱共鸣"
+        ],
+        "form": "拨片衰减",
+        "existing": false
+      },
+      {
+        "zh": "电子鼓组",
+        "en": "Electronic Drum Kit",
+        "category": "鼓组与无音高打击",
+        "use": "底鼓、军鼓、闭镲、开镲写一条节奏",
+        "controls": [
+          "鼓身力度",
+          "镲尾长度"
+        ],
+        "form": "分键打击",
+        "existing": false
+      },
+      {
+        "zh": "芯片鼓组",
+        "en": "Chiptune Drum Kit",
+        "category": "鼓组与无音高打击",
+        "use": "三角低鼓、噪声军鼓与噪声镲",
+        "controls": [
+          "量化颗粒感",
+          "噪声长度"
+        ],
+        "form": "分键打击",
+        "existing": false
+      },
+      {
+        "zh": "原声风格架子鼓",
+        "en": "Acoustic-Style Drum Kit",
+        "category": "鼓组与无音高打击",
+        "use": "鼓、通鼓和镲片组成乐队节奏",
+        "controls": [
+          "鼓皮张力",
+          "镲片厚度"
+        ],
+        "form": "分键打击",
+        "existing": false
+      },
+      {
+        "zh": "手鼓组",
+        "en": "Hand Drum Kit",
+        "category": "鼓组与无音高打击",
+        "use": "低掌、边击、指尖与闷击",
+        "controls": [
+          "鼓皮松紧",
+          "手掌软硬"
+        ],
+        "form": "分键打击",
+        "existing": false
+      },
+      {
+        "zh": "太鼓组",
+        "en": "Taiko Kit",
+        "category": "鼓组与无音高打击",
+        "use": "大小鼓面、边击及低音重击",
+        "controls": [
+          "鼓体大小",
+          "鼓槌力度"
+        ],
+        "form": "分键打击",
+        "existing": false
+      },
+      {
+        "zh": "管弦打击组",
+        "en": "Orchestral Percussion Kit",
+        "category": "鼓组与无音高打击",
+        "use": "大鼓、军鼓、钹与三角铁写强调句",
+        "controls": [
+          "鼓身重量",
+          "金属余响"
+        ],
+        "form": "分键打击",
+        "existing": false
+      },
+      {
+        "zh": "方波主奏",
+        "en": "Pulse Lead",
+        "category": "合成主奏",
+        "use": "像素游戏的清晰旋律",
+        "controls": [
+          "脉宽",
+          "颤音"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "锯齿主奏",
+        "en": "Saw Lead",
+        "category": "合成主奏",
+        "use": "紧张、明亮的电子主旋律",
+        "controls": [
+          "明亮度",
+          "失谐厚度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "同步主奏",
+        "en": "Sync Lead",
+        "category": "合成主奏",
+        "use": "有撕裂感的街机独奏",
+        "controls": [
+          "扫频跨度",
+          "锋利度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "调频主奏",
+        "en": "FM Lead",
+        "category": "合成主奏",
+        "use": "金属质感的科幻旋律",
+        "controls": [
+          "金属感",
+          "起音冲击"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "滑音哨笛",
+        "en": "Glide Whistle",
+        "category": "合成主奏",
+        "use": "俏皮滑音与连续音高",
+        "controls": [
+          "滑音时长",
+          "气音感"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "元音主奏",
+        "en": "Vowel Lead",
+        "category": "合成主奏",
+        "use": "会发出元音变化的电子独奏",
+        "controls": [
+          "元音开合",
+          "鼻音感"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "温暖弦垫",
+        "en": "Warm String Pad",
+        "category": "合成铺底",
+        "use": "给旋律铺一层持续和声",
+        "controls": [
+          "温暖度",
+          "淡入时间"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "气流铺底",
+        "en": "Airflow Pad",
+        "category": "合成铺底",
+        "use": "漂浮的高音和声",
+        "controls": [
+          "气流感",
+          "空间宽度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "玻璃音垫",
+        "en": "Glass Pad",
+        "category": "合成铺底",
+        "use": "梦境和冰晶场景的和弦",
+        "controls": [
+          "透明感",
+          "高音闪烁"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "缓动扫频垫",
+        "en": "Slow Sweep Pad",
+        "category": "合成铺底",
+        "use": "变化缓慢的电子和声",
+        "controls": [
+          "起伏速度",
+          "明暗跨度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "暗潮低音垫",
+        "en": "Dark Tide Pad",
+        "category": "合成铺底",
+        "use": "压迫感与低声部铺陈",
+        "controls": [
+          "阴影感",
+          "波动速度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "颗粒星光垫",
+        "en": "Starlight Pad",
+        "category": "合成铺底",
+        "use": "高音光点点缀的和弦",
+        "controls": [
+          "光点密度",
+          "闪烁幅度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "芯片三角琴",
+        "en": "Triangle Keys",
+        "category": "特色键控音色",
+        "use": "柔和的复古副旋律",
+        "controls": [
+          "棱角感",
+          "量化颗粒感"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "合成拨弦琴",
+        "en": "Synth Pluck",
+        "category": "特色键控音色",
+        "use": "电子琶音和跳跃伴奏",
+        "controls": [
+          "拨弦弹性",
+          "收音速度"
+        ],
+        "form": "拨弦衰减",
+        "existing": false
+      },
+      {
+        "zh": "节奏脉冲琴",
+        "en": "Rhythmic Gate Keys",
+        "category": "特色键控音色",
+        "use": "按住一个和弦产生周期门控",
+        "controls": [
+          "脉冲间隔",
+          "开合比例"
+        ],
+        "form": "按住持续",
+        "existing": false
+      },
+      {
+        "zh": "合成钢鼓",
+        "en": "Synth Steelpan",
+        "category": "特色键控音色",
+        "use": "加勒比风格的敲击旋律",
+        "controls": [
+          "金属鼓皮张力",
+          "亮度"
+        ],
+        "form": "敲击衰减",
+        "existing": false
+      },
+      {
+        "zh": "风铃键盘",
+        "en": "Wind Chime Keys",
+        "category": "特色键控音色",
+        "use": "可控音高的闪烁琶音",
+        "controls": [
+          "铃数",
+          "散开时间"
+        ],
+        "form": "敲击衰减",
+        "existing": false
+      },
+      {
+        "zh": "无词合唱",
+        "en": "Wordless Choir",
+        "category": "特色键控音色",
+        "use": "人声质感的长音和声",
+        "controls": [
+          "元音开合",
+          "声部厚度"
+        ],
+        "form": "按住持续",
+        "existing": false
+      }
+    ]
+  }
+]

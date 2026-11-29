@@ -1,0 +1,10 @@
+{
+  "name": "@momo/supercollider-library",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline SuperCollider resources for MomoSoundForge",
+  "type": "module",
+  "files": [
+    "bundle.json"
+  ]
+}

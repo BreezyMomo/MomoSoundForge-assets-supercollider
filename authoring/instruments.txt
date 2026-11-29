@@ -1,0 +1,71 @@
+# name | family low high overtone ratio filter multiplier attack release | control responses
+Lightweight Synth Piano|piano 21 108 2 6 .003 .18 hard ring
+Electric Piano|fmKeys 28 100 1.99 7 .006 .48 hard trem
+Felt Piano|hammer 21 105 2.005 3 .009 .32 soft warm
+Clavinet|pluck 41 88 2.99 7 .002 .19 tension damp
+Tonewheel Organ|organ 36 96 3 6 .014 .16 harmonics trem
+Pipe Organ|pipe 24 96 2 8 .065 .43 thickness air
+Nylon Guitar|pluck 40 86 1.996 4.1 .006 .42 hard body
+Steel String Guitar|stringPick 40 88 2.009 8.4 .002 .66 hard bright
+Clean Electric Guitar|stringPick 40 88 3.001 5.3 .003 .75 bright ring
+Distorted Electric Guitar|dist 38 88 2.002 6.8 .003 .72 drive ring
+Harp|pluck 24 103 2.003 6.3 .004 .97 harmonics ring
+Banjo|stringPick 48 89 3.018 9.4 .002 .26 tension bright
+Round Synth Bass|bass 24 72 2 3.6 .009 .18 thickness damp
+Sub Bass|sub 20 65 2 2.1 .02 .28 body attack
+Acid Bass|acid 28 83 1.997 7.2 .004 .21 drive sweep
+FM Bass|fmKeys 23 72 2.01 4.3 .003 .29 hard damp
+Fingerstyle Electric Bass|stringPick 28 72 2.002 3.6 .008 .39 hard bright
+Fretless Bass|fretless 28 76 2.994 4.5 .026 .34 nasal glide
+Violin|bow 55 103 2.01 8.5 .045 .27 pressure vibrato
+Viola|bow 48 91 2.005 5.1 .07 .32 pressure warm
+Cello|bow 36 84 1.997 4.4 .09 .42 pressure attack
+Double Bass|bow 28 67 2.004 3.4 .12 .36 pressure body
+Erhu|bow 62 95 3.008 7 .055 .28 air vibrato
+String Ensemble|ensemble 36 96 1.005 6.8 .15 .58 layers attack
+Concert Flute|flute 60 96 2.003 5.2 .04 .17 air tongue
+Clarinet|reed 50 94 3.003 5.6 .028 .19 hard air
+Oboe|reed 58 91 2.004 8.8 .035 .2 tension vibrato
+Bassoon|reed 34 77 2.995 4.4 .063 .25 body tongue
+Tenor Saxophone|reed 44 80 2.006 6.1 .047 .24 air drive
+Trumpet|brass 54 86 2.004 8.5 .032 .23 pressure tongue
+French Horn|brass 35 79 2.001 4.3 .11 .37 warm attack
+Trombone|brass 40 77 2.01 6.2 .077 .29 bright glide
+Tuba|brass 26 64 1.997 3.5 .12 .38 body attack
+Cornet|brass 54 84 1.999 6.7 .051 .26 soft vibrato
+Brass Ensemble|ensemble 34 86 1.009 8.1 .09 .4 layers pressure
+Guzheng|stringPick 38 88 2.014 6.5 .003 .85 bright glide
+Pipa|tremPick 43 88 2.013 8.6 .002 .42 hard rate
+Shamisen|stringPick 43 83 3.025 7.4 .002 .36 hard grain
+Ocarina|flute 53 86 1.999 2.8 .051 .22 air vibrato
+Harmonica|reed 48 88 2.008 7.1 .024 .22 bright slide
+Accordion|ensemble 41 89 1.008 5.4 .05 .19 pressure layers
+Marimba|mallet 36 96 3.98 4.8 .004 .77 hard body
+Glockenspiel|mallet 67 108 2.72 8.4 .002 1.4 hard ring
+Vibraphone|vibes 53 89 3.99 5.8 .007 1.15 rate ring
+Music Box|tine 60 96 2.79 8.5 .002 .92 bright mechanism
+Kalimba|tine 48 87 3.16 4.9 .003 .74 hard body
+Electronic Drum Kit|kit 36 43 1 1 .002 .6 pressure ring
+Chiptune Drum Kit|kit 36 43 1 1 .002 .4 grain ring
+Acoustic-Style Drum Kit|kit 36 43 1 1 .002 .65 tension bright
+Hand Drum Kit|kit 36 43 1 1 .002 .48 tension soft
+Taiko Kit|kit 36 43 1 1 .002 .85 size pressure
+Orchestral Percussion Kit|kit 36 43 1 1 .002 1.1 weight ring
+Pulse Lead|pulseLead 36 96 2 7.8 .009 .22 width vibrato
+Saw Lead|ensemble 36 96 1.007 9 .012 .23 bright layers
+Sync Lead|sync 36 94 2.96 8.8 .004 .24 sweep bright
+FM Lead|fmLead 36 96 2.37 7.9 .004 .28 harmonics hard
+Glide Whistle|flute 48 101 2.001 3.6 .018 .25 glide air
+Vowel Lead|vowel 36 88 3.76 7 .035 .29 vowel nasal
+Warm String Pad|ensemble 30 96 1.004 4.2 .42 .85 warm attack
+Airflow Pad|airPad 36 100 2.004 6.8 .37 .92 air stereo
+Glass Pad|glassPad 42 100 2.68 8.2 .29 1.12 bright shimmer
+Slow Sweep Pad|sweepPad 28 96 2.01 6.1 .36 1.05 rate sweep
+Dark Tide Pad|sweepPad 24 88 1.498 3.2 .57 1.17 dark rate
+Starlight Pad|glassPad 45 103 3.83 7.9 .33 1.2 rate shimmer
+Triangle Keys|triKeys 36 96 3 6 .007 .21 hard grain
+Synth Pluck|pluck 30 96 2.45 6.5 .004 .48 sweep damp
+Rhythmic Gate Keys|gateKeys 36 96 2 7.1 .012 .25 rate width
+Synth Steelpan|mallet 48 88 2.42 6.7 .003 .81 tension bright
+Wind Chime Keys|chimeKeys 55 103 2.91 8.2 .005 1.38 layers delay
+Wordless Choir|choir 41 88 1.006 5.7 .16 .68 vowel layers

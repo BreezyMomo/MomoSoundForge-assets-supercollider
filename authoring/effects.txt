@@ -1,0 +1,158 @@
+# English name | sound model | Hz | seconds | material ratio or sweep destination | pulse rate | primary and secondary control responses
+Hollow Wood Knock|wood 245 .43 1.58 1 hollow size
+Thin Metal Tap|metal 1160 .82 2.71 1 hard tail
+Glass Clink|glass 1830 .6 2.32 1 thickness bright
+Stone Knock|stone 405 .24 1.42 1 weight grain
+Low Impact Body|thump 67 .44 2.8 1 weight speed
+Hard Contact Tick|metal 2200 .085 1.62 1 bright size
+Soft Body Thud|thump 96 .28 1.45 1 hard thickness
+Elastic Rebound|boing 174 .65 1.47 8 bend rate
+Short Air Sweep|sweep 720 .32 3.4 1 speed direction
+Rough Surface Scrape|rub 610 1.8 1.7 24 grain pressure
+Squeaky Axle|squeak 690 1.5 1.3 6 tension wobble
+Fine Air Hiss|wind 1850 2 1.6 2 pressure width
+Scattered Grit|grit 1390 .55 1.5 24 density scatter
+Bouncing Fragments|bounce 750 .68 1.74 12 rate tail
+Cloth Rustle|rub 930 .85 2.1 7 bright rate
+Dry Crackle|crackle 1940 1.4 1.4 14 density bright
+Single Water Drop|drop 940 .24 1.52 1 size hollow
+Single Bubble|drop 390 .33 2.3 1 size speed
+Flowing Water Bed|water 840 3 1.63 17 density rate
+Slow Wind Bed|wind 470 3.8 1.3 .48 pressure wobble
+Short Bell Partial|glass 890 .74 2.67 1 bright tail
+Energy Pitch Sweep|zap 280 .5 3.3 1 bend curve
+Mechanical Pulse|engine 94 2 1.75 8 rate wobble
+Voiced Pulse|voice 138 1.4 5.7 4 grain air
+Panel Open|sweep 580 .27 2.5 1 speed bright
+Panel Close|sweep 1210 .24 .37 1 speed tail
+Toggle Switch|click 870 .15 2.1 18 direction hard
+Text Tick|blip 600 .085 1.27 19 tail bend
+Gem Pickup|chime 1290 .78 1.5 6 bright tail
+Inventory Stow|wood 153 .32 1.84 4 weight speed
+Combo Bonus|chime 495 .69 2 9 bend wobble
+Treasure Chest Open|latch 176 1.2 4.2 7 weight tail
+XP Tally|blip 920 .74 1.34 14 rate accent
+Achievement Unlock|fanfare 330 1.65 1.5 4 weight bright
+Player Hurt|voice 193 .32 5.1 9 bright weight
+Low Health Pulse|heartbeat 68 2.4 1.13 1.6 pressure interval
+Health Restore|chime 480 .96 1.34 5 warm bend
+Shield Break|shatter 420 .72 2.64 21 density weight
+Stamina Depleted|breath 350 .83 .48 2 bend air
+Skill Ready|glass 1180 .65 1.5 2 bright tail
+Quest Complete|fanfare 392 1.25 1.67 4 bend tail
+Defeat Fall|fanfare 233 1.45 .61 3 speed weight
+Character Landing|thump 88 .37 2.05 1 weight hard
+Dash Burst|sweep 870 .43 3.75 1 speed size
+Dodge Roll|rub 370 .62 1.8 8 rate air
+Ledge Grab|stone 290 .19 2.15 1 pressure grain
+Surface Breach|splash 550 .73 2.5 13 density pressure
+Wall Slide|rub 650 1.9 1.31 16 rate grain
+Slide Stop|skid 610 .68 1.85 8 tail pressure
+Stone Footstep|step 137 .24 2.9 11 weight hard
+Wood Floor Footstep|wood 182 .33 1.47 4 weight size
+Grass Footstep|grit 820 .27 1.14 18 density weight
+Gravel Footstep|grit 1250 .28 2.85 22 size weight
+Shallow Water Footstep|splash 690 .39 1.73 14 size density
+Snow Footstep|rub 340 .34 1.5 22 soft pressure
+Metal Deck Footstep|metal 260 .55 2.42 3 thickness tail
+Sand Footstep|rub 700 .37 1.27 12 grain tail
+Blunt Hit|thump 76 .33 2.19 1 weight hollow
+Blade Hit|metal 740 .32 3.71 1 bright weight
+Punch Impact|step 108 .23 2.12 9 hard weight
+Shield Impact|wood 138 .51 2.32 5 size wobble
+Ground Slam|blast 65 .95 2.4 18 weight density
+Blade Draw|squeak 1610 .6 1.21 8 tail bright
+Bowstring Release|boing 259 .33 1.71 18 tension wobble
+Arrow Flyby|sweep 1420 .39 .56 1 speed air
+Arcade Shot|zap 790 .24 .17 19 bend grain
+Small Blast|blast 110 .64 2.61 28 size bright
+Distant Boom|rumble 49 2.25 1.57 3 distance tail
+Ricochet|bounce 1480 .54 2.05 12 rate bright
+Missile Motor|engine 114 2 2.8 34 pressure grain
+Spell Charge|charge 143 2.5 3.7 5 pressure rate
+Healing Spell|chime 698 1.25 1.5 8 soft density
+Fireball Cast|blast 210 .67 3.61 16 pressure speed
+Ice Spike Form|shatter 1870 .83 1.67 24 density bright
+Chain Lightning|crackle 2120 .74 2.83 14 density interval
+Water Shield|water 630 1.32 2.3 13 density width
+Shadow Curse|drone 118 1.38 1.414 5 dark wobble
+Summoning Circle|charge 187 1.9 2.5 4 density tail
+Lock Release|click 480 .26 2.9 13 pressure density
+Wooden Door Swing|squeak 255 .97 1.74 8 direction grain
+Pressure Plate|latch 94 .47 2.1 6 weight hard
+Lever Throw|click 310 .35 1.31 8 tail hard
+Iron Gate Lift|engine 72 1.39 3.2 14 weight density
+Elevator Arrival|latch 137 1.1 4.75 2 hard bright
+Spring Trap|boing 204 .54 2.45 19 speed weight
+Gear Train|engine 119 2.6 1.5 17 rate grain
+Crate Drop|wood 116 .54 1.72 6 weight hollow
+Metal Part Drop|bounce 690 .84 2.74 14 thickness rate
+Glass Bottle Smash|shatter 1350 .83 2.32 29 thickness density
+Clay Pot Break|shatter 362 .54 1.71 12 size density
+Plank Snap|crackle 490 .27 2.7 18 grain speed
+Cloth Bag Drop|thump 101 .43 1.36 2 weight soft
+Page Turn|sweep 1740 .47 .68 6 thickness speed
+Slime Splat|splash 207 .57 .64 7 dark density
+Running Stream|water 890 3.8 1.38 22 density rate
+Campfire|crackle 580 4.1 2.6 7 pressure density
+Rain on Ground|rain 1300 3.7 2.1 35 density hard
+Open Field Wind|wind 390 4.8 1.48 .48 pressure wobble
+Distant Thunder|rumble 41 3.2 1.71 3 distance tail
+Water Entry|splash 410 .96 2.16 19 size pressure
+Bubbling Lava|water 153 3.9 1.28 4 dark density
+Blizzard|wind 1190 4 2.9 .73 pressure bright
+Daytime Forest|forest 2140 4.6 1.34 2.3 density distance
+Night Meadow|insects 2970 4.1 1.06 11 density width
+Cave Drips|drips 620 4.5 1.94 1.4 size interval
+Dungeon Draft|drone 76 4.3 1.49 .42 size dark
+Shore Break|surf 380 5 2.3 .32 pressure interval
+Deep Underwater|water 168 4.4 1.72 4.7 dark density
+Factory Floor|engine 88 3.4 2.37 13 density size
+Cabin Hum|drone 81 3.8 1.51 1.5 pressure wobble
+Songbird Chirp|bird 2180 .67 1.52 8 pitch rate
+Owl Call|hoot 337 1.43 1.08 2.4 distance interval
+Frog Croak|voice 95 .75 6.73 16 size rate
+Insect Wings|engine 210 1.45 2.13 36 rate distance
+Cricket Chirp|insects 3400 .87 1.09 19 rate bright
+Small Animal Squeak|bird 1320 .29 1.73 11 size pressure
+Large Wingbeat|surf 184 1.22 1.75 2.6 size rate
+Dog Bark|bark 147 .41 5.5 6 size hard
+Dialogue Blips|voice 259 .77 3.85 9 pitch rate
+Effort Breath|breath 690 .59 1.21 3 pressure air
+Hurt Grunt|bark 117 .37 4.3 3 pitch pressure
+Ghost Whisper|breath 1340 2.1 1.46 .9 air wobble
+Beast Roar|voice 69 1.53 6.7 11 size grain
+Creature Alert|bird 810 .85 1.34 5 pressure rate
+Robot Chatter|blip 445 .97 .75 13 grain interval
+Slime Voice|boing 197 .59 1.48 7 bend hollow
+Vehicle Engine|engine 73 3.1 2.02 14 rate pressure
+Tire Skid|skid 1090 .93 1.34 14 pressure grain
+Tank Treads|engine 61 2.8 3.69 11 rate weight
+Train Wheels|rail 220 3.2 1.38 4.6 rate interval
+Propeller|engine 54 2.5 1.21 19 rate weight
+Spaceship Engine|drone 96 2.9 1.59 7 pressure wobble
+Jet Boost|sweep 330 1.08 3.5 2 pressure tail
+Steam Vent|breath 2170 1.35 .67 4 pressure tail
+Scan Pulse|blip 790 1.21 1.97 4 bend interval
+Terminal Data|blip 1030 2.2 1.42 23 density rate
+Robot Servo|squeak 470 .74 1.87 19 weight rate
+Power Connected|chime 440 .58 1.51 4 grain bright
+System Power Down|zap 460 1.45 .12 3 speed tail
+Radio Tuning|radio 1220 2.1 3.5 7 grain focus
+Airlock Seal|latch 109 1.06 1.85 6 weight air
+Mining Strike|stone 560 .49 2.25 4 hard pressure
+Axe into Tree|wood 144 .31 1.31 2 size pressure
+Build Placement|latch 212 .47 2.31 7 size hard
+Tighten Fastener|click 630 .52 1.38 17 rate pressure
+Sowing Seeds|grit 970 .52 1.71 19 size density
+Forge Hammer|metal 336 .73 2.63 3 weight warm
+Potion Pour|water 570 1.6 1.65 13 dark rate
+Cooking Sizzle|rain 1980 2.6 1.7 27 bright density
+Victory Stinger|fanfare 349 1.82 2 4 bright tail
+Danger Approaching|heartbeat 103 1.84 1.18 3.1 pressure rate
+Suspense Hit|blast 83 1.17 1.414 6 weight dissonance
+Secret Revealed|chime 587 1.43 1.89 5 dark bend
+Turn Handoff|blip 520 .38 1.25 6 direction accent
+Countdown|blip 880 2.4 1.01 2 interval accent
+Scene Transition|charge 230 1.68 2.4 2 tail width
+Save Complete|chime 659 .81 .75 4 warm tail
