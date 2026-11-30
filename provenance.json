@@ -22,10 +22,19 @@
       "license": "NOASSERTION"
     },
     {
-      "count": 13,
-      "material": "Existing game effects, steel tongue drum and bamboo dizi",
+      "count": 2,
+      "material": "Steel tongue drum and bamboo dizi starter instruments",
       "source": [
         "https://github.com/BreezyMomo/MomoSoundForge/tree/e04cd77/src/supercollider"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "count": 11,
+      "material": "Original MomoSoundForge sound effects, migrated from the editor SynthDefs with their original controls",
+      "source": [
+        "authoring/cues/",
+        "https://github.com/BreezyMomo/MomoSoundForge/blob/9084e53/src/supercollider/GameEffects.scd"
       ],
       "license": "NOASSERTION"
     }

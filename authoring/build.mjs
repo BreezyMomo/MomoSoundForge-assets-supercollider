@@ -42,18 +42,8 @@ const recipes = new Map(
       return [name, args.trim().split(/\s+/)];
     }),
 );
+const cues = JSON.parse(await input("cues/controls.json"));
 const native = {
-  "UI Confirm": "uiConfirm",
-  "Menu Focus": "uiFocus",
-  "UI Back": "uiBack",
-  "Action Denied": "uiReject",
-  "Coin Pickup": "coinPickup",
-  "Energy Absorb": "energyAbsorb",
-  "Arcade Jump": "arcadeJump",
-  "Fast Swing": "airSwipe",
-  "Metal Parry": "metalParry",
-  "Energy Bolt": "energyBolt",
-  "Portal Opening": "portalOpen",
   "Bamboo Dizi": "flute",
   "Steel Tongue Drum": "drum",
 };
@@ -133,11 +123,11 @@ const write = async (path, bytes) => {
 };
 try {
   const { authoredSynth, synthParameters } = await mod("synthesizers");
+  const { withScDefaults } = await mod("supercollider/parameters");
   const { noteTrackDefinition } = await mod("soundDefinitions");
   const { resourceFromDefinition, resourceProject } =
     await mod("soundResources");
-  const { createStarterVoice } = await mod("phraseEditing"),
-    { gameEffectResource } = await mod("gameEffects");
+  const { createStarterVoice } = await mod("phraseEditing");
   const { sealResource, openResourceGraph } = await mod("resourceGraph");
   const { parseRemoteIndex, createRemoteLoader } = await mod("remoteLibrary");
   const { packProject, unpackProject } = await mod("resourcePackage");
@@ -182,20 +172,23 @@ try {
               .join("");
         const recipe = recipes.get(row.en);
         let resource;
-        if (row.existing) {
-          assert(native[row.en]);
-          if (role === "effect")
-            resource = gameEffectResource(native[row.en], row.zh);
-          else {
-            const d = createStarterVoice(native[row.en]);
-            d.instrument.id = id;
-            d.instrument.name = row.zh;
-            d.instrument.regions.forEach((r, i) => {
-              r.id = id + "-" + i;
-              r.synth.id = id + "-voice";
-            });
-            resource = resourceFromDefinition(d, id);
-          }
+        const cue = cues[row.en];
+        if (cue) {
+          const voice = authoredSynth(await input("cues/" + cue.source), row.zh, id);
+          voice.scProgram.controls = [cue.control];
+          voice.initialGain = 0.88;
+          voice.defaults.release = 0;
+          voice.defaults.cutoff = 20000;
+          resource = resourceFromDefinition(voice, id);
+        } else if (native[row.en]) {
+          const d = createStarterVoice(native[row.en]);
+          d.instrument.id = id;
+          d.instrument.name = row.zh;
+          d.instrument.regions.forEach((r, i) => {
+            r.id = id + "-" + i;
+            r.synth.id = id + "-voice";
+          });
+          resource = resourceFromDefinition(d, id);
         } else if (role !== "instrument") {
           const source = effectCode(scName, recipe, row.form);
           resource = resourceFromDefinition(synth(source, row.zh, id, row), id);
@@ -376,11 +369,12 @@ try {
           : [];
         labels[id] = {
           role,
-          englishControls: english,
+          englishControls: cue ? [cue.englishControl] : english,
           family: families[categories.indexOf(row.category)],
-          controls: row.controls,
+          controls: cue ? [cue.control.name] : row.controls,
           form: row.form,
-          ...(row.existing ? { enginePreset: native[row.en] } : {}),
+          ...(native[row.en] ? { enginePreset: native[row.en] } : {}),
+          ...(cue ? { libraryKey: cue.libraryKey } : {}),
         };
         if (checkControls) {
           const reopened = await unpackProject(
@@ -403,7 +397,7 @@ try {
             wav,
             "unstable share round trip",
           );
-          if (!row.existing || role === "instrument") {
+          {
             const player = reopened.inputs[0].player,
               score = player.score,
               inst = score?.instruments[0];
@@ -423,7 +417,11 @@ try {
                 const variation = [];
                 for (const val of [parameter.min, parameter.max]) {
                   target.synthValues = { ...prior, [parameter.variable]: val };
-                  const result = render();
+                  const result = parameter.bind && !region
+                    ? renderProject(resourceProject({ ...resource, payload: { ...voice, scProgram: {
+                        ...voice.scProgram, source: withScDefaults(voice.scProgram.source, { [parameter.variable]: val }),
+                      } } }), 16000)
+                    : render();
                   assert(
                     Number.isFinite(result.rms) && result.rms > 0.0002,
                     "silent control " +
@@ -436,7 +434,7 @@ try {
                   variation.push(result.left);
                 }
                 let delta = 0;
-                for (let n = 0; n < variation[0].length; n++)
+                for (let n = 0; n < Math.min(variation[0].length, variation[1].length); n++)
                   delta += (variation[0][n] - variation[1][n]) ** 2;
                 assert(
                   Math.sqrt(delta / variation[0].length) > 0.00008,
@@ -469,6 +467,7 @@ try {
     [24, 144, 72],
   );
   assert.equal(recipes.size, 227);
+  assert.equal(Object.keys(cues).length, 11);
   const parsed = parseRemoteIndex(index, indexUrl);
   const provider = createRemoteLoader(
     parsed,

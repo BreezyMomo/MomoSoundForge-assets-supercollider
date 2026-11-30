@@ -17,4 +17,4 @@ Verification reopens every graph through the remote library loader and every pro
 
 ## Sources
 
-The 227 added definitions are authored procedural patches, including the hammered-string piano from the project's piano example. The other 13 retain the editor's original SuperCollider starter voices. The source tables identify the synthesis model and acoustic parameters for each patch. The library contains no external recordings. No additional license grant for the project's existing material is asserted here.
+All 168 effects ship their synthesis code and controls. The eleven original cues have individual SuperCollider sources and control specifications in `authoring/cues/`. Of the 72 instruments, the steel tongue drum and bamboo dizi use the editor’s starter voices. The source tables identify the synthesis model and acoustic parameters for each patch. The library contains no external recordings. No additional license grant for the project's existing material is asserted here.

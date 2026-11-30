@@ -1,0 +1,260 @@
+{
+  "UI Confirm": {
+    "source": "uiConfirm.scd",
+    "libraryKey": "sfx-preview-uiConfirm",
+    "control": {
+      "variable": "cutoffHz",
+      "name": "清脆度",
+      "min": 1200.0,
+      "max": 9600.0,
+      "step": 1,
+      "bind": "cutoff",
+      "ends": {
+        "zh": [
+          "柔和",
+          "清脆"
+        ],
+        "en": [
+          "Soft",
+          "Crisp"
+        ]
+      },
+      "scale": "log"
+    },
+    "englishControl": "Crispness"
+  },
+  "Menu Focus": {
+    "source": "uiFocus.scd",
+    "libraryKey": "sfx-preview-uiFocus",
+    "control": {
+      "variable": "cutoffHz",
+      "name": "轻触清晰度",
+      "min": 1200.0,
+      "max": 9600.0,
+      "step": 1,
+      "bind": "cutoff",
+      "ends": {
+        "zh": [
+          "柔和",
+          "清晰"
+        ],
+        "en": [
+          "Soft",
+          "Distinct"
+        ]
+      },
+      "scale": "log"
+    },
+    "englishControl": "Tap definition"
+  },
+  "UI Back": {
+    "source": "uiBack.scd",
+    "libraryKey": "sfx-preview-uiBack",
+    "control": {
+      "variable": "life",
+      "name": "回落时长",
+      "min": 0.15,
+      "max": 0.48,
+      "step": 0.01,
+      "bind": "duration",
+      "ends": {
+        "zh": [
+          "短促",
+          "舒缓"
+        ],
+        "en": [
+          "Quick",
+          "Unhurried"
+        ]
+      }
+    },
+    "englishControl": "Fall time"
+  },
+  "Action Denied": {
+    "source": "uiReject.scd",
+    "libraryKey": "sfx-preview-uiReject",
+    "control": {
+      "variable": "cutoffHz",
+      "name": "提示强硬度",
+      "min": 1200.0,
+      "max": 9600.0,
+      "step": 1,
+      "bind": "cutoff",
+      "ends": {
+        "zh": [
+          "温和",
+          "刺耳"
+        ],
+        "en": [
+          "Gentle",
+          "Harsh"
+        ]
+      },
+      "scale": "log"
+    },
+    "englishControl": "Warning edge"
+  },
+  "Coin Pickup": {
+    "source": "coinPickup.scd",
+    "libraryKey": "sfx-preview-coinPickup",
+    "control": {
+      "variable": "life",
+      "name": "余响长短",
+      "min": 0.12,
+      "max": 0.95,
+      "step": 0.01,
+      "bind": "duration",
+      "ends": {
+        "zh": [
+          "短促",
+          "悠长"
+        ],
+        "en": [
+          "Short",
+          "Ringing"
+        ]
+      }
+    },
+    "englishControl": "Ring length"
+  },
+  "Energy Absorb": {
+    "source": "energyAbsorb.scd",
+    "libraryKey": "sfx-preview-energyAbsorb",
+    "control": {
+      "variable": "life",
+      "name": "汇聚时长",
+      "min": 0.22,
+      "max": 1.4,
+      "step": 0.01,
+      "bind": "duration",
+      "ends": {
+        "zh": [
+          "瞬间吸收",
+          "逐渐汇聚"
+        ],
+        "en": [
+          "Instant",
+          "Gradual"
+        ]
+      }
+    },
+    "englishControl": "Gathering time"
+  },
+  "Arcade Jump": {
+    "source": "arcadeJump.scd",
+    "libraryKey": "sfx-preview-arcadeJump",
+    "control": {
+      "variable": "endFreq",
+      "name": "上扬幅度",
+      "min": 245.0,
+      "max": 1290.0,
+      "step": 1,
+      "bind": "endFrequency",
+      "ends": {
+        "zh": [
+          "微微上扬",
+          "大幅上扬"
+        ],
+        "en": [
+          "Subtle",
+          "Steep"
+        ]
+      },
+      "scale": "log"
+    },
+    "englishControl": "Pitch rise"
+  },
+  "Fast Swing": {
+    "source": "airSwipe.scd",
+    "libraryKey": "sfx-preview-airSwipe",
+    "control": {
+      "variable": "life",
+      "name": "挥动快慢",
+      "min": 0.1,
+      "max": 0.68,
+      "step": 0.01,
+      "bind": "duration",
+      "ends": {
+        "zh": [
+          "快",
+          "慢"
+        ],
+        "en": [
+          "Fast",
+          "Slow"
+        ]
+      }
+    },
+    "englishControl": "Swipe timing"
+  },
+  "Metal Parry": {
+    "source": "metalParry.scd",
+    "libraryKey": "sfx-preview-metalParry",
+    "control": {
+      "variable": "life",
+      "name": "金属余响",
+      "min": 0.14,
+      "max": 0.88,
+      "step": 0.01,
+      "bind": "duration",
+      "ends": {
+        "zh": [
+          "短促",
+          "悠长"
+        ],
+        "en": [
+          "Damped",
+          "Ringing"
+        ]
+      }
+    },
+    "englishControl": "Metal ring length"
+  },
+  "Energy Bolt": {
+    "source": "energyBolt.scd",
+    "libraryKey": "sfx-preview-energyBolt",
+    "control": {
+      "variable": "cutoffHz",
+      "name": "脉冲锐度",
+      "min": 1200.0,
+      "max": 9600.0,
+      "step": 1,
+      "bind": "cutoff",
+      "ends": {
+        "zh": [
+          "圆润",
+          "尖锐"
+        ],
+        "en": [
+          "Rounded",
+          "Sharp"
+        ]
+      },
+      "scale": "log"
+    },
+    "englishControl": "Pulse sharpness"
+  },
+  "Portal Opening": {
+    "source": "portalOpen.scd",
+    "libraryKey": "sfx-preview-portalOpen",
+    "control": {
+      "variable": "life",
+      "name": "开启时长",
+      "min": 0.35,
+      "max": 2.5,
+      "step": 0.01,
+      "bind": "duration",
+      "ends": {
+        "zh": [
+          "迅速打开",
+          "缓缓展开"
+        ],
+        "en": [
+          "Quick",
+          "Gradual"
+        ]
+      }
+    },
+    "englishControl": "Opening time"
+  }
+}
