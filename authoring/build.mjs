@@ -150,6 +150,7 @@ try {
     def.scProgram.controls = vars.map((variable, i) => ({
       variable,
       name: row.controls[i],
+      ...(row.controlEnds?.[variable] && { ends: row.controlEnds[variable] }),
       min: variable === "resonance" ? 0.25 : 0,
       max: variable === "resonance" ? 1.7 : 1,
       step: 0.01,

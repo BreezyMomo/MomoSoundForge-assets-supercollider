@@ -1070,6 +1070,9 @@
         "en": "Wooden Door Swing",
         "category": "门锁与机关",
         "use": "普通室内门",
+        "controlEnds": {
+          "texture": { "zh": ["开门", "关门"], "en": ["Open door", "Close door"] }
+        },
         "controls": [
           "开合方向",
           "轴涩度"
