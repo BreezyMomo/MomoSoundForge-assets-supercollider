@@ -1,0 +1,63 @@
+{
+  "libraryId": "momo-supercollider-studio",
+  "audioDependencies": [],
+  "proceduralDecayReferences": [
+    {
+      "instruments": ["sc-marimba", "sc-glockenspiel"],
+      "source": "https://zenodo.org/records/17170844",
+      "recordings": ["051MBMMM.WAV", "043GLHNM.WAV"],
+      "method": "Median isolated note durations in the selected middle-dynamic recordings, measured with 10 ms RMS windows. The procedural one-shot budgets are 1.93 and 2.60 seconds."
+    },
+    {
+      "instruments": ["sc-kalimba"],
+      "source": "https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "recordings": "Plucked Idiophones/Kalimba, Kenya",
+      "method": "Median duration of the selected isolated recordings, 2.66 seconds."
+    },
+    {
+      "instruments": ["sc-music-box"],
+      "source": "https://freesound.org/people/rbnuser/packs/19724/",
+      "recordings": "Selected pitched tines from recordings 347418 through 347423.",
+      "method": "Median duration of the pitch-confirmed excerpts, 1.13 seconds."
+    }
+  ],
+  "origins": [
+    {
+      "count": 226,
+      "material": "Original procedural voices and instrument mappings authored for MomoSoundForge",
+      "source": [
+        "authoring/effects.mjs",
+        "authoring/effects.txt",
+        "authoring/instruments.mjs",
+        "authoring/instruments.txt"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "count": 1,
+      "material": "Lightweight Synth Piano from the project’s hammered-string piano example",
+      "source": [
+        "authoring/piano.scd"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "count": 2,
+      "material": "Steel tongue drum and bamboo dizi starter instruments",
+      "source": [
+        "https://github.com/BreezyMomo/MomoSoundForge/tree/e04cd77/src/supercollider"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "count": 11,
+      "material": "Original MomoSoundForge sound effects, migrated from the editor SynthDefs with their original controls",
+      "source": [
+        "authoring/cues/",
+        "https://github.com/BreezyMomo/MomoSoundForge/blob/9084e53/src/supercollider/GameEffects.scd"
+      ],
+      "license": "NOASSERTION"
+    }
+  ],
+  "licenseNote": "No separate redistribution license for these project-authored patches was supplied. Engine and tool dependencies retain their upstream terms."
+}

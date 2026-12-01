@@ -1,10 +1,17 @@
 {
   "name": "@momo/supercollider-library",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Offline SuperCollider resources for MomoSoundForge",
+  "description": "MomoSoundForge instruments, procedural voices and versioned recording references",
   "type": "module",
   "files": [
-    "bundle.json"
+    "bundle.json",
+    "performance-profiles.json",
+    "ATTRIBUTIONS.md",
+    "credits.html",
+    "sample-provenance.json",
+    "entry-rights.json",
+    "licenses/",
+    "release.json"
   ]
 }

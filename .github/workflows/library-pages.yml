@@ -1,0 +1,54 @@
+name: Verify and deploy the versioned sound library
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Deploy the verified library to GitHub Pages
+        type: boolean
+        required: true
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: library-pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      # Collaborators with push access can also download drafts for a dry run.
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Download fixed releases and verify their complete libraries
+        run: python3 authoring/prepare-pages.py "$RUNNER_TEMP/library-site"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH: ${{ inputs.publish }}
+      - uses: actions/upload-pages-artifact@v4
+        if: inputs.publish && github.ref == 'refs/heads/main'
+        with:
+          path: ${{ runner.temp }}/library-site
+          retention-days: 1
+
+  deploy:
+    if: inputs.publish && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

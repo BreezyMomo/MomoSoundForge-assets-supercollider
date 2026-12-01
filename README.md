@@ -1,20 +1,28 @@
-# MomoSoundForge SuperCollider library
+# MomoSoundForge SuperCollider Studio
 
-24 building blocks, 144 game cues and 72 playable instruments. All sounds render with the editor's offline scsynth engine. The six drum kits map eight separate voices from MIDI 36 through 43.
+Release 2026.12.01-1 includes 72 playable instruments and 168 synthesized effects and building blocks. The six drum kits have eight named pads each. Pitched instruments specify their supported chord-writing actions in the instrument definition.
 
-`index.json` is a standalone MomoSoundForge remote library. Serve it alongside `graphs/`. Each gzip file contains a portable definition graph, including its instrument dependencies. The audio dependency list is empty. `bundle.json` packs the same index and files for editors distributed offline.
+The production package carries the complete resource graphs and recording transfer hashes in `bundle.json`. `bundle.audioBase` points to the fixed HTTPS release directory. The first use of a sampled instrument fetches its recordings, and portable projects can include the full dependencies. The npm package does not embed the PCM recordings.
 
-## Rebuild and verify
+## Distribution and credits
 
-Use Node 22 or newer and a MomoSoundForge checkout with its npm dependencies installed.
+The fixed ZIP recorded in `release.json` is a self-contained remote library. Its root contains `index.json`, `graphs/`, `audio/`, and the credits and license files. Each catalog entry identifies its complete immutable graph and every recording transfer is size- and SHA-256-checked. To mirror it, publish the extracted directory unchanged. The workflow validates the fixed release and publishes it to its versioned Pages directory.
+
+See [credits](credits.html), [source attributions](ATTRIBUTIONS.md) and [recording provenance](sample-provenance.json) for authors, edits, original sources, and license terms. This collection includes recordings limited to noncommercial uses. The guzheng uses its procedural voice; three of the hand-drum hits also use their procedural voices.
+
+## Generate and verify
+
+Use Node 22 or newer and a MomoSoundForge checkout with its npm dependencies installed. The procedural sources are independent build inputs. Run the generator in a new output directory to avoid replacing a sampled release:
 
 ```sh
-node authoring/build.mjs /path/to/MomoSoundForge --controls
-node authoring/build.mjs /path/to/MomoSoundForge --verify
+node authoring/build.mjs /path/to/MomoSoundForge --output-dir /tmp/procedural --controls
+node authoring/build.mjs /path/to/MomoSoundForge --output-dir /tmp/procedural --verify
 ```
 
-Verification reopens every graph through the remote library loader and every project through the sharing format. It renders with the actual WASM engine, checks waveform identity, control endpoints and playable range boundaries, and compares the regenerated files with the shipped bytes.
+The mixed release builder takes a procedural bundle providing the 168 effects and catalog labels, the complete calibrated instrument directory, the rights directory containing `entry-rights.json`, a new output directory, and the immutable public URL. For this release, the effects baseline is repository commit `594ddb00fbbb7c3530343b314eca481db2ec363c`. The release keeps the original instrument and sample content IDs except where an unavailable recording was replaced by the instrument's synthesis voice. The builder verifies the source PCM bytes, complete graph closure, and exclusion of all omitted recordings.
 
-## Sources
+```sh
+node authoring/publish-calibration.mjs /path/to/MomoSoundForge /path/to/procedural/bundle.json /path/to/calibration /path/to/rights /tmp/release-site https://breezymomo.github.io/MomoSoundForge-assets-supercollider/2026.12.01-1/
+```
 
-All 168 effects ship their synthesis code and controls. The eleven original cues have individual SuperCollider sources and control specifications in `authoring/cues/`. Of the 72 instruments, the steel tongue drum and bamboo dizi use the editor’s starter voices. The source tables identify the synthesis model and acoustic parameters for each patch. The library contains no external recordings. No additional license grant for the project's existing material is asserted here.
+The builder writes the package manifest and graphs to the new site and emits a lightweight `release-bundle.json` beside it. The published release additionally includes the matching attribution and license documents. The fixed release can be restored without a local calibration checkout by downloading the ZIP recorded in `release.json`. Its complete PCM files belong in release storage.

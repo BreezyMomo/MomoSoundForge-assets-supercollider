@@ -40,11 +40,11 @@ Shamisen|stringPick 43 83 3.025 7.4 .002 .36 hard grain
 Ocarina|flute 53 86 1.999 2.8 .051 .22 air vibrato
 Harmonica|reed 48 88 2.008 7.1 .024 .22 bright slide
 Accordion|ensemble 41 89 1.008 5.4 .05 .19 pressure layers
-Marimba|mallet 36 96 3.98 4.8 .004 .77 hard body
-Glockenspiel|mallet 67 108 2.72 8.4 .002 1.4 hard ring
+Marimba|mallet 36 96 3.98 4.8 .004 1.93 hard body
+Glockenspiel|mallet 67 108 2.72 8.4 .002 2.60 hard ring
 Vibraphone|vibes 53 89 3.99 5.8 .007 1.15 rate ring
-Music Box|tine 60 96 2.79 8.5 .002 .92 bright mechanism
-Kalimba|tine 48 87 3.16 4.9 .003 .74 hard body
+Music Box|tine 60 96 2.79 8.5 .002 1.13 bright mechanism
+Kalimba|tine 48 87 3.16 4.9 .003 2.66 hard body
 Electronic Drum Kit|kit 36 43 1 1 .002 .6 pressure ring
 Chiptune Drum Kit|kit 36 43 1 1 .002 .4 grain ring
 Acoustic-Style Drum Kit|kit 36 43 1 1 .002 .65 tension bright

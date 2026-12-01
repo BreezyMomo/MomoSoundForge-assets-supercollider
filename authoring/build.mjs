@@ -5,13 +5,19 @@ import { gzipSync } from "node:zlib";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { resolve, join, dirname } from "node:path";
-import { instrumentCode, kits } from "./instruments.mjs";
+import { instrumentCode } from "./instruments.mjs";
+import { drumKits, drumPerformance } from "./drumKits.mjs";
+import { applyChordAction } from "./chordActions.mjs";
+import { addProfileGraph, createProfileTable, profileManifest } from "./performanceProfiles.mjs";
 import { effectCode } from "./effects.mjs";
 
 if (!process.argv[2])
   throw Error("Pass the MomoSoundForge editor checkout as the first argument.");
-const root = resolve(process.argv[2]),
-  out = fileURLToPath(new URL("../", import.meta.url));
+const root = resolve(process.argv[2]);
+const sourceRoot = fileURLToPath(new URL("../", import.meta.url));
+const outputArg = process.argv.indexOf("--output-dir");
+if (outputArg !== -1 && !process.argv[outputArg + 1]) throw Error("Missing output directory");
+const out = outputArg === -1 ? sourceRoot : resolve(process.argv[outputArg + 1]);
 const require = createRequire(join(root, "package.json"));
 const { createServer } = await import(
   pathToFileURL(require.resolve("vite")).href
@@ -32,6 +38,7 @@ const input = async (name) =>
   );
 const hash = (b) => createHash("sha256").update(b).digest("hex");
 const plan = JSON.parse(await input("plan.json"));
+const profiles = createProfileTable(JSON.parse(await readFile(join(sourceRoot, "performance-profiles.json"), "utf8")));
 const recipes = new Map(
   (await Promise.all(["effects.txt", "instruments.txt"].map(input)))
     .join("\n")
@@ -201,9 +208,8 @@ try {
           const keyRange = { low: +lo, high: +hi };
           const regions =
             model === "kit"
-              ? kits[row.en].map((part, i) => {
-                  const [name, voice, base] = part.split(":"),
-                    duration =
+              ? drumKits[id].map(({ en: name, voice, base }, i) => {
+                  const duration =
                       Number(release) *
                       [1, 0.75, 0.48, 0.36, 0.28, 1.8, 1.15, 1.42][i];
                   const controls = [a, b].map(
@@ -272,11 +278,13 @@ try {
                 source: provenance,
                 keyRange,
                 regions,
+                ...(model === "kit" && { performance: drumPerformance(id, keyRange.low) }),
               },
             },
             id,
           );
         }
+        if (role === "instrument") applyChordAction(id, resource.payload.instrument);
         Object.assign(resource, {
           id,
           category: row.category,
@@ -333,6 +341,7 @@ try {
           decodedBytes: bytes.length,
           sha256: hash(gz),
         });
+        addProfileGraph(profiles, index.entries.at(-1), graph);
         const english = recipe
           ? (role === "instrument" ? recipe.slice(-2) : recipe.slice(5)).map(
               (k) =>
@@ -480,7 +489,9 @@ try {
   );
   for (const e of parsed.entries) assert.equal((await provider(e)).id, e.id);
   await write("index.json", JSON.stringify(index) + "\n");
-  await write("bundle.json", JSON.stringify({ index, labels, files }) + "\n");
+  const performanceProfiles = profileManifest(profiles);
+  await write("performance-profiles.json", JSON.stringify(performanceProfiles, null, 2) + "\n");
+  await write("bundle.json", JSON.stringify({ index, labels, files, performanceProfiles }) + "\n");
   console.log(
     "Validated " +
       renders.size +

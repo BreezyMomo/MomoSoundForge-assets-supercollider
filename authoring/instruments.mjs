@@ -42,7 +42,7 @@ const models = {
     "Saw.ar(p) * transient * 0.48 + (SinOsc.ar(p) * 0.51) + (SinOsc.ar(p * ratio) * upper * 0.76)",
   dist: "((Saw.ar(p) * 0.51 + (SinOsc.ar(p * ratio) * upper)) * drive * 3).tanh",
   tremPick:
-    "(LFTri.ar(p) * 0.66 + (SinOsc.ar(p * ratio) * upper)) * (0.48 + (pulse * 0.52))",
+    "(LFTri.ar(p) * 0.66 + (SinOsc.ar(p * ratio) * upper)) * (1 - ((1 - pulse) * (shape - 0.5).max(0) * 1.6))",
   organ:
     "SinOsc.ar(p) * 0.55 + (SinOsc.ar(p * 2) * upper) + (SinOsc.ar(p * ratio) * 0.26) + (SinOsc.ar(p * 0.5) * 0.18)",
   pipe: "SinOsc.ar(p) * 0.56 + (SinOsc.ar(p * ratio) * upper) + (LFTri.ar(p * 0.5) * body * 0.26)",
@@ -83,68 +83,6 @@ const models = {
   chimeKeys:
     "SinOsc.ar(p) * 0.47 + (SinOsc.ar(p * ratio) * delayed * 0.33) + (SinOsc.ar(p * 1.504) * upper * transient)",
 };
-export const kits = {
-  "Electronic Drum Kit": [
-    "Kick:thump:54",
-    "Snare:step:212",
-    "Clap:crackle:1340",
-    "Rim:wood:630",
-    "Closed hat:rain:4800",
-    "Open hat:rain:3600",
-    "Tom:boing:122",
-    "Cowbell:metal:640",
-  ],
-  "Chiptune Drum Kit": [
-    "Bit kick:zap:96",
-    "Noise snare:crackle:780",
-    "Bit clap:click:1460",
-    "Laser rim:zap:790",
-    "Noise hat:grit:3700",
-    "Long hat:rain:2800",
-    "Chip tom:boing:182",
-    "Bit ping:blip:870",
-  ],
-  "Acoustic-Style Drum Kit": [
-    "Bass drum:thump:61",
-    "Snare:step:188",
-    "Cross stick:wood:490",
-    "Floor tom:wood:102",
-    "Closed hat:rain:4100",
-    "Open hat:shatter:2600",
-    "High tom:wood:193",
-    "Ride:metal:1030",
-  ],
-  "Hand Drum Kit": [
-    "Djembe bass:thump:92",
-    "Open tone:wood:234",
-    "Slap:step:395",
-    "Muted touch:wood:348",
-    "Finger tap:stone:510",
-    "Heel:thump:143",
-    "Bongo low:wood:285",
-    "Bongo high:wood:417",
-  ],
-  "Taiko Kit": [
-    "Odaiko:thump:46",
-    "Chu low:wood:78",
-    "Chu high:wood:118",
-    "Shime:wood:237",
-    "Rim:stone:490",
-    "Bachi:wood:710",
-    "Muted drum:thump:98",
-    "Roll:bounce:154",
-  ],
-  "Orchestral Percussion Kit": [
-    "Gran cassa:thump:45",
-    "Field drum:step:167",
-    "Tambourine:shatter:1100",
-    "Wood block:wood:543",
-    "Triangle:glass:2350",
-    "Cymbal:rain:2140",
-    "Timpani:boing:117",
-    "Tam-tam:metal:128",
-  ],
-};
 export function instrumentCode(id, recipe, form) {
   const [model, low, high, ratio, cut, attack, release, a, b] = recipe;
   if (!models[model] || !axes[a] || !axes[b])
@@ -165,6 +103,14 @@ export function instrumentCode(id, recipe, form) {
       "1",
     );
   const decays = /衰减|松键|延音|制音|轮指/.test(form);
+  const oneShot = /敲击衰减|拨片衰减/.test(form);
+  const measuredRing = ["momoMarimba", "momoGlockenspiel", "momoMusicBox", "momoKalimba"].includes(id);
+  // Ordinary acoustic notes start on pitch. The gesture knob adds a scoop in
+  // its upper half. The electronic whistle deliberately scoops at neutral.
+  const gestureKnob = a === "glide" || a === "slide" ? "texture" : "shape";
+  const glideStart = id === "momoGlideWhistle"
+    ? "0.79"
+    : "(1 - ((" + gestureKnob + " - 0.5).max(0) * 0.42))";
   const vars = {
     hz: "5.2 * " + scaled("rate"),
     detune: scaled("detune"),
@@ -180,7 +126,7 @@ export function instrumentCode(id, recipe, form) {
         ? " * (1 + (SinOsc.kr(5.3) * 0.0065 * " + scaled("vib") + "))"
         : "") +
       (has("glide")
-        ? " * XLine.kr(0.79,1,0.12 * " + scaled("glide") + ")"
+        ? " * XLine.kr(" + glideStart + ",1,0.12 * " + scaled("glide") + ")"
         : ""),
     ratio: ratio + " * " + scaled("inharm"),
     transient: "EnvGen.kr(Env.perc(0.001,0.23 * " + scaled("decay") + "))",
@@ -197,7 +143,7 @@ export function instrumentCode(id, recipe, form) {
       " * 0.7),gate)",
     ringing:
       "EnvGen.kr(Env.perc(0.001," +
-      (Number(release) * 2.6 + 0.5).toFixed(3) +
+      (measuredRing ? "life" : (Number(release) * 2.6 + 0.5).toFixed(3)) +
       " * " +
       scaled("decay") +
       ",1,-3))",
@@ -243,7 +189,6 @@ export function instrumentCode(id, recipe, form) {
     " + 620 * " +
     scaled("cut") +
     ").clip(100,7300))";
-  const oneShot = /敲击衰减|拨片衰减/.test(form);
   vars.output =
     "(" +
     filtering +

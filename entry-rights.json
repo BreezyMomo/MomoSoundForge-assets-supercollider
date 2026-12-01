@@ -1,0 +1,1278 @@
+{
+  "sc-lightweight-synth-piano": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "轻量合成钢琴",
+    "names": {
+      "zh": "轻量合成钢琴",
+      "en": "Lightweight Synth Piano"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 61,
+    "uniquePCMCount": 61
+  },
+  "sc-electric-piano": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "电钢琴",
+    "names": {
+      "zh": "电钢琴",
+      "en": "Electric Piano"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 18,
+    "uniquePCMCount": 18
+  },
+  "sc-felt-piano": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "毡音钢琴",
+    "names": {
+      "zh": "毡音钢琴",
+      "en": "Felt Piano"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 20,
+    "uniquePCMCount": 20
+  },
+  "sc-clavinet": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "击弦键琴",
+    "names": {
+      "zh": "击弦键琴",
+      "en": "Clavinet"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 12,
+    "uniquePCMCount": 12
+  },
+  "sc-tonewheel-organ": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "音轮电风琴",
+    "names": {
+      "zh": "音轮电风琴",
+      "en": "Tonewheel Organ"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 11,
+    "uniquePCMCount": 11
+  },
+  "sc-pipe-organ": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "管风琴",
+    "names": {
+      "zh": "管风琴",
+      "en": "Pipe Organ"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 12,
+    "uniquePCMCount": 12
+  },
+  "sc-nylon-guitar": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "尼龙弦吉他",
+    "names": {
+      "zh": "尼龙弦吉他",
+      "en": "Nylon Guitar"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 32,
+    "uniquePCMCount": 32
+  },
+  "sc-steel-string-guitar": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "钢弦民谣吉他",
+    "names": {
+      "zh": "钢弦民谣吉他",
+      "en": "Steel String Guitar"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 20,
+    "uniquePCMCount": 20
+  },
+  "sc-clean-electric-guitar": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "清音电吉他",
+    "names": {
+      "zh": "清音电吉他",
+      "en": "Clean Electric Guitar"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 10,
+    "uniquePCMCount": 10
+  },
+  "sc-distorted-electric-guitar": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "失真电吉他",
+    "names": {
+      "zh": "失真电吉他",
+      "en": "Distorted Electric Guitar"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。 使用非线性失真和箱体处理。",
+    "sampleAssetCount": 10,
+    "uniquePCMCount": 10
+  },
+  "sc-harp": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "竖琴",
+    "names": {
+      "zh": "竖琴",
+      "en": "Harp"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 9,
+    "uniquePCMCount": 9
+  },
+  "sc-banjo": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "班卓琴",
+    "names": {
+      "zh": "班卓琴",
+      "en": "Banjo"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 8,
+    "uniquePCMCount": 8
+  },
+  "sc-round-synth-bass": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "圆润合成贝斯",
+    "names": {
+      "zh": "圆润合成贝斯",
+      "en": "Round Synth Bass"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-sub-bass": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "次低音贝斯",
+    "names": {
+      "zh": "次低音贝斯",
+      "en": "Sub Bass"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-acid-bass": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "酸性贝斯",
+    "names": {
+      "zh": "酸性贝斯",
+      "en": "Acid Bass"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-fm-bass": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "调频电贝斯",
+    "names": {
+      "zh": "调频电贝斯",
+      "en": "FM Bass"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-fingerstyle-electric-bass": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "指弹电贝斯",
+    "names": {
+      "zh": "指弹电贝斯",
+      "en": "Fingerstyle Electric Bass"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 21,
+    "uniquePCMCount": 21
+  },
+  "sc-fretless-bass": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "无品贝斯",
+    "names": {
+      "zh": "无品贝斯",
+      "en": "Fretless Bass"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 8,
+    "uniquePCMCount": 8
+  },
+  "sc-violin": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "小提琴",
+    "names": {
+      "zh": "小提琴",
+      "en": "Violin"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 31,
+    "uniquePCMCount": 31
+  },
+  "sc-viola": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "中提琴",
+    "names": {
+      "zh": "中提琴",
+      "en": "Viola"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 10,
+    "uniquePCMCount": 10
+  },
+  "sc-cello": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "大提琴",
+    "names": {
+      "zh": "大提琴",
+      "en": "Cello"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 34,
+    "uniquePCMCount": 34
+  },
+  "sc-double-bass": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "低音提琴",
+    "names": {
+      "zh": "低音提琴",
+      "en": "Double Bass"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 9,
+    "uniquePCMCount": 9
+  },
+  "sc-erhu": {
+    "source": "Yu Zhang, Ziya Zhou, Xiaobing Li, Feng Yu, Maosong Sun; Central Conservatory of Music · CCOM-HuQin: an Annotated Multimodal Chinese Fiddle Performance Dataset · https://doi.org/10.5281/zenodo.8140034",
+    "license": "CC-BY-NC-SA-4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/； 二胡录音的改编以同一许可分发。； 已剪辑、转换和映射。",
+    "name": "二胡",
+    "names": {
+      "zh": "二胡",
+      "en": "Erhu"
+    },
+    "sourceIds": [
+      "huqin"
+    ],
+    "licenses": [
+      "CC-BY-NC-SA-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 12,
+    "uniquePCMCount": 12
+  },
+  "sc-string-ensemble": {
+    "source": "Versilian Studios; recorded by Sam Gossner and Simon Dalzell, sample cutting by Elan Hickler / Soundemote · VS Chamber Orchestra: Community Edition · https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "license": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； 已剪辑、转换和映射。",
+    "name": "弦乐合奏",
+    "names": {
+      "zh": "弦乐合奏",
+      "en": "String Ensemble"
+    },
+    "sourceIds": [
+      "vsco"
+    ],
+    "licenses": [
+      "CC0-1.0"
+    ],
+    "noncommercialSamples": false,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 9,
+    "uniquePCMCount": 9
+  },
+  "sc-bamboo-dizi": {
+    "source": "Carlos Carty · DIZI FLUTE 02.wav · https://freesound.org/people/CarlosCarty/sounds/339357/； Carlos Carty · Dizi Flute 03.wav · https://freesound.org/people/CarlosCarty/sounds/427849/； Xavier Serra (xserra) · dizi.wav · https://freesound.org/people/xserra/sounds/162092/",
+    "license": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/； 已剪辑、转换和映射。",
+    "name": "笛音",
+    "names": {
+      "zh": "笛音",
+      "en": "Bamboo Dizi"
+    },
+    "sourceIds": [
+      "339357",
+      "427849",
+      "162092"
+    ],
+    "licenses": [
+      "CC0-1.0",
+      "CC-BY-4.0"
+    ],
+    "noncommercialSamples": false,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 6,
+    "uniquePCMCount": 6
+  },
+  "sc-concert-flute": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "管弦长笛",
+    "names": {
+      "zh": "管弦长笛",
+      "en": "Concert Flute"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 33,
+    "uniquePCMCount": 33
+  },
+  "sc-clarinet": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "单簧管",
+    "names": {
+      "zh": "单簧管",
+      "en": "Clarinet"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 30,
+    "uniquePCMCount": 30
+  },
+  "sc-oboe": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "双簧管",
+    "names": {
+      "zh": "双簧管",
+      "en": "Oboe"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 26,
+    "uniquePCMCount": 26
+  },
+  "sc-bassoon": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "巴松管",
+    "names": {
+      "zh": "巴松管",
+      "en": "Bassoon"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 12,
+    "uniquePCMCount": 12
+  },
+  "sc-tenor-saxophone": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "次中音萨克斯",
+    "names": {
+      "zh": "次中音萨克斯",
+      "en": "Tenor Saxophone"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 9,
+    "uniquePCMCount": 9
+  },
+  "sc-trumpet": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "小号",
+    "names": {
+      "zh": "小号",
+      "en": "Trumpet"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 24,
+    "uniquePCMCount": 24
+  },
+  "sc-french-horn": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "圆号",
+    "names": {
+      "zh": "圆号",
+      "en": "French Horn"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 30,
+    "uniquePCMCount": 30
+  },
+  "sc-trombone": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "长号",
+    "names": {
+      "zh": "长号",
+      "en": "Trombone"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 8,
+    "uniquePCMCount": 8
+  },
+  "sc-tuba": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "大号",
+    "names": {
+      "zh": "大号",
+      "en": "Tuba"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 8,
+    "uniquePCMCount": 8
+  },
+  "sc-cornet": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "短号",
+    "names": {
+      "zh": "短号",
+      "en": "Cornet"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 8,
+    "uniquePCMCount": 8
+  },
+  "sc-brass-ensemble": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "铜管合奏",
+    "names": {
+      "zh": "铜管合奏",
+      "en": "Brass Ensemble"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。 多份原录音在部分音区移调、错时叠加。",
+    "sampleAssetCount": 11,
+    "uniquePCMCount": 11
+  },
+  "sc-guzheng": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "古筝",
+    "names": {
+      "zh": "古筝",
+      "en": "Guzheng"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "公开包采用已有的程序合成古筝。",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-pipa": {
+    "source": "Yuancheng Wang, Yuyang Jing, Wei Wei, Dorian Cazau, Olivier Adam, Qiao Wang · PipaSet preview v1: A multimodal dataset for AMT and EA tasks dedicated to Chinese music instrument Pipa · https://doi.org/10.5281/zenodo.6760047",
+    "license": "CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/； 已剪辑、转换和映射。",
+    "name": "琵琶",
+    "names": {
+      "zh": "琵琶",
+      "en": "Pipa"
+    },
+    "sourceIds": [
+      "pipa"
+    ],
+    "licenses": [
+      "CC-BY-4.0"
+    ],
+    "noncommercialSamples": false,
+    "modifications": "从 Material 的独立单音录音提取素材，合并声道、32 kHz 重采样、裁切并淡变，按弦与音高选择、调音并匹配音量。",
+    "sampleAssetCount": 42,
+    "uniquePCMCount": 42
+  },
+  "sc-shamisen": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "三味线",
+    "names": {
+      "zh": "三味线",
+      "en": "Shamisen"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 9,
+    "uniquePCMCount": 9
+  },
+  "sc-ocarina": {
+    "source": "Versilian Studios LLC and VCSL contributors · Versilian Community Sample Library · https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+    "license": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； 已剪辑、转换和映射。",
+    "name": "陶笛",
+    "names": {
+      "zh": "陶笛",
+      "en": "Ocarina"
+    },
+    "sourceIds": [
+      "vcsl"
+    ],
+    "licenses": [
+      "CC0-1.0"
+    ],
+    "noncommercialSamples": false,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 8,
+    "uniquePCMCount": 8
+  },
+  "sc-harmonica": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "口琴",
+    "names": {
+      "zh": "口琴",
+      "en": "Harmonica"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 8,
+    "uniquePCMCount": 8
+  },
+  "sc-accordion": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "手风琴",
+    "names": {
+      "zh": "手风琴",
+      "en": "Accordion"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 9,
+    "uniquePCMCount": 9
+  },
+  "sc-steel-tongue-drum": {
+    "source": "Oldome · Musical, percussion, tuned, steel-tongue-drum, mallet, single-notes · https://freesound.org/people/Oldome/sounds/855774/",
+    "license": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； 已剪辑、转换和映射。",
+    "name": "空灵鼓",
+    "names": {
+      "zh": "空灵鼓",
+      "en": "Steel Tongue Drum"
+    },
+    "sourceIds": [
+      "855774"
+    ],
+    "licenses": [
+      "CC0-1.0"
+    ],
+    "noncommercialSamples": false,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 5,
+    "uniquePCMCount": 5
+  },
+  "sc-marimba": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "马林巴",
+    "names": {
+      "zh": "马林巴",
+      "en": "Marimba"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 38,
+    "uniquePCMCount": 38
+  },
+  "sc-glockenspiel": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "钟琴",
+    "names": {
+      "zh": "钟琴",
+      "en": "Glockenspiel"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-vibraphone": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "颤音琴",
+    "names": {
+      "zh": "颤音琴",
+      "en": "Vibraphone"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 6,
+    "uniquePCMCount": 6
+  },
+  "sc-music-box": {
+    "source": "rbnuser · 04_c6.flac · https://freesound.org/people/rbnuser/sounds/347418/； rbnuser · 08_c7.flac · https://freesound.org/people/rbnuser/sounds/347420/",
+    "license": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； 已剪辑、转换和映射。",
+    "name": "八音盒",
+    "names": {
+      "zh": "八音盒",
+      "en": "Music Box"
+    },
+    "sourceIds": [
+      "347418",
+      "347420"
+    ],
+    "licenses": [
+      "CC0-1.0"
+    ],
+    "noncommercialSamples": false,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 2,
+    "uniquePCMCount": 2
+  },
+  "sc-kalimba": {
+    "source": "Versilian Studios LLC and VCSL contributors · Versilian Community Sample Library · https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+    "license": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； 已剪辑、转换和映射。",
+    "name": "拇指琴",
+    "names": {
+      "zh": "拇指琴",
+      "en": "Kalimba"
+    },
+    "sourceIds": [
+      "vcsl"
+    ],
+    "licenses": [
+      "CC0-1.0"
+    ],
+    "noncommercialSamples": false,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 5,
+    "uniquePCMCount": 5
+  },
+  "sc-electronic-drum-kit": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "电子鼓组",
+    "names": {
+      "zh": "电子鼓组",
+      "en": "Electronic Drum Kit"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-chiptune-drum-kit": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "芯片鼓组",
+    "names": {
+      "zh": "芯片鼓组",
+      "en": "Chiptune Drum Kit"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-acoustic-style-drum-kit": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "原声风格架子鼓",
+    "names": {
+      "zh": "原声风格架子鼓",
+      "en": "Acoustic-Style Drum Kit"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 7,
+    "uniquePCMCount": 7
+  },
+  "sc-hand-drum-kit": {
+    "source": "Versilian Studios LLC and VCSL contributors · Versilian Community Sample Library · https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e； Jim Harney · circAfrique v4 (Hydrogen) · https://deb.debian.org/debian/pool/main/h/hydrogen-drumkits/hydrogen-drumkits_2017.09.19~dfsg-2_all.deb",
+    "license": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； CC-BY-SA-3.0 https://creativecommons.org/licenses/by-sa/3.0/； circAfrique 鼓录音的改编以同一许可分发。； 已剪辑、转换和映射。",
+    "name": "手鼓组",
+    "names": {
+      "zh": "手鼓组",
+      "en": "Hand Drum Kit"
+    },
+    "sourceIds": [
+      "vcsl",
+      "circ"
+    ],
+    "licenses": [
+      "CC0-1.0",
+      "CC-BY-SA-3.0"
+    ],
+    "noncommercialSamples": false,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。 36–38 为 circAfrique 非洲鼓，42–43 为 VCSL 邦戈鼓；39–41 使用已有的程序合成康加鼓。",
+    "sampleAssetCount": 5,
+    "uniquePCMCount": 5
+  },
+  "sc-taiko-kit": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "太鼓组",
+    "names": {
+      "zh": "太鼓组",
+      "en": "Taiko Kit"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 4,
+    "uniquePCMCount": 4
+  },
+  "sc-orchestral-percussion-kit": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844； Versilian Studios; recorded by Sam Gossner and Simon Dalzell, sample cutting by Elan Hickler / Soundemote · VS Chamber Orchestra: Community Edition · https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； 已剪辑、转换和映射。",
+    "name": "管弦打击组",
+    "names": {
+      "zh": "管弦打击组",
+      "en": "Orchestral Percussion Kit"
+    },
+    "sourceIds": [
+      "rwc",
+      "vsco"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0",
+      "CC0-1.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 7,
+    "uniquePCMCount": 7
+  },
+  "sc-pulse-lead": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "方波主奏",
+    "names": {
+      "zh": "方波主奏",
+      "en": "Pulse Lead"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-saw-lead": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "锯齿主奏",
+    "names": {
+      "zh": "锯齿主奏",
+      "en": "Saw Lead"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-sync-lead": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "同步主奏",
+    "names": {
+      "zh": "同步主奏",
+      "en": "Sync Lead"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-fm-lead": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "调频主奏",
+    "names": {
+      "zh": "调频主奏",
+      "en": "FM Lead"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-glide-whistle": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "滑音哨笛",
+    "names": {
+      "zh": "滑音哨笛",
+      "en": "Glide Whistle"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-vowel-lead": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "元音主奏",
+    "names": {
+      "zh": "元音主奏",
+      "en": "Vowel Lead"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-warm-string-pad": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "温暖弦垫",
+    "names": {
+      "zh": "温暖弦垫",
+      "en": "Warm String Pad"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-airflow-pad": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "气流铺底",
+    "names": {
+      "zh": "气流铺底",
+      "en": "Airflow Pad"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-glass-pad": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "玻璃音垫",
+    "names": {
+      "zh": "玻璃音垫",
+      "en": "Glass Pad"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-slow-sweep-pad": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "缓动扫频垫",
+    "names": {
+      "zh": "缓动扫频垫",
+      "en": "Slow Sweep Pad"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-dark-tide-pad": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "暗潮低音垫",
+    "names": {
+      "zh": "暗潮低音垫",
+      "en": "Dark Tide Pad"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-starlight-pad": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "颗粒星光垫",
+    "names": {
+      "zh": "颗粒星光垫",
+      "en": "Starlight Pad"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-triangle-keys": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "芯片三角琴",
+    "names": {
+      "zh": "芯片三角琴",
+      "en": "Triangle Keys"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-synth-pluck": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "合成拨弦琴",
+    "names": {
+      "zh": "合成拨弦琴",
+      "en": "Synth Pluck"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-rhythmic-gate-keys": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "节奏脉冲琴",
+    "names": {
+      "zh": "节奏脉冲琴",
+      "en": "Rhythmic Gate Keys"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-synth-steelpan": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "合成钢鼓",
+    "names": {
+      "zh": "合成钢鼓",
+      "en": "Synth Steelpan"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-wind-chime-keys": {
+    "source": "MomoSoundForge · SuperCollider procedural collection",
+    "license": "本条目不含外部录音。已有合成器实现沿用项目条款。",
+    "name": "风铃键盘",
+    "names": {
+      "zh": "风铃键盘",
+      "en": "Wind Chime Keys"
+    },
+    "sourceIds": [],
+    "licenses": [],
+    "noncommercialSamples": false,
+    "modifications": "",
+    "sampleAssetCount": 0,
+    "uniquePCMCount": 0
+  },
+  "sc-wordless-choir": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "无词合唱",
+    "names": {
+      "zh": "无词合唱",
+      "en": "Wordless Choir"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。 多份原录音在部分音区移调、错时叠加。",
+    "sampleAssetCount": 10,
+    "uniquePCMCount": 10
+  }
+}
