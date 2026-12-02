@@ -1,6 +1,6 @@
 # MomoSoundForge · 63 件乐器的音源与许可
 
-音库 2026.12.02-1。以下列出每件乐器的出处、许可与制作方式。部分录音仅限非商业使用。
+音库 2026.12.02-2。以下列出每件乐器的出处、许可与制作方式。部分录音仅限非商业使用。
 
 [逐件许可](entry-rights.json) · [沿用录音的来源和哈希](sample-provenance.json) · [GeneralUser GS 的预设与映射](generaluser-provenance.json) · [其他候选的录音与映射](special-provenance.json)
 
@@ -10,7 +10,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Grand Piano
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 电钢琴 / Electric Piano
 
@@ -34,7 +34,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Clavinet
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 音轮电风琴 / Tonewheel Organ
 
@@ -66,7 +66,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Steel Guitar
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 清音电吉他 / Clean Electric Guitar
 
@@ -82,7 +82,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Distortion Guitar
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 竖琴 / Harp
 
@@ -98,7 +98,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Banjo
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 圆润合成贝斯 / Round Synth Bass
 
@@ -112,7 +112,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Sine Wave
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 酸性贝斯 / Acid Bass
 
@@ -120,7 +120,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Acid Bass
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 调频电贝斯 / FM Bass
 
@@ -128,7 +128,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Beef FM Bass
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 指弹电贝斯 / Fingerstyle Electric Bass
 
@@ -216,7 +216,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Bassoon
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 次中音萨克斯 / Tenor Saxophone
 
@@ -224,7 +224,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Tenor Sax
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 小号 / Trumpet
 
@@ -256,7 +256,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Tuba
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 短号 / Cornet
 
@@ -272,7 +272,7 @@ Dichucheng Li et al., GZ_IsoTech; real recording subset, CCMUSIC Database. https
 
 CC-BY-NC-ND-4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
 
-Unmodified real-world single-note recordings, attributed original hashes. Instrument mappings and read-only playback gestures are separate; sharing only includes original audio plus the mapping.
+Unmodified real-world single-note recordings, attributed original hashes. Instrument mappings and read-only playback gestures are separate; sharing only includes original audio plus the mapping. The default voice gain matches the approved web audition (+8.08 dB relative to the original dry take).
 
 ## 琵琶 / Pipa
 
@@ -328,7 +328,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Marimba
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 钟琴 / Glockenspiel
 
@@ -336,7 +336,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Glockenspiel
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 颤音琴 / Vibraphone
 
@@ -360,7 +360,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Kalimba
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 电子鼓组 / Electronic Drum Kit
 
@@ -368,7 +368,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · 808/909
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 芯片鼓组 / Chiptune Drum Kit
 
@@ -408,7 +408,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Square Lead
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 锯齿主奏 / Saw Lead
 
@@ -430,7 +430,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Solo Vox
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 温暖弦垫 / Warm String Pad
 
@@ -444,7 +444,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Solar Wind
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 玻璃音垫 / Glass Pad
 
@@ -452,7 +452,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Bowed Glass
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 缓动扫频垫 / Slow Sweep Pad
 
@@ -482,7 +482,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Steel Drums
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 风铃键盘 / Wind Chime Keys
 
@@ -490,7 +490,7 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Synth Chime
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
 
 ## 无词合唱 / Wordless Choir
 
@@ -498,4 +498,4 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Concert Choir
 
 GeneralUser GS License v2.0
 
-Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.
+Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.

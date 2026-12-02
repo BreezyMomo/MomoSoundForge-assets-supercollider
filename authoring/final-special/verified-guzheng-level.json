@@ -1,0 +1,20 @@
+{
+  "chosenWebB": {
+    "lufs": -18.3,
+    "truePeakDb": -3.0,
+    "playerGain": 0.881049
+  },
+  "defaultNewTrack": {
+    "lufs": -18.3,
+    "truePeakDb": -2.9,
+    "playerGain": 1
+  },
+  "originalDry": {
+    "lufs": -26.4,
+    "truePeakDb": -11.0,
+    "playerGain": 1
+  },
+  "voiceGainDb": 8.08,
+  "matchedSourceHash": "node-8e4793009456834d9b3e068bc2db20b5b1238acb2a7e4a000f5504207c113011",
+  "scaledOriginalCorrelation": 0.9999999999998478
+}

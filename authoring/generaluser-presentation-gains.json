@@ -1,0 +1,115 @@
+{
+  "schema": "momo.reviewed-soundfont-levels/v1",
+  "instruments": {
+    "sc-marimba": {
+      "reviewedWavSha256": "c0aa26017a7f3d6bfbf9bfc4428bea36b06baf23d1db7f4eb42bd4831a90665e",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 20.324701
+    },
+    "sc-tenor-saxophone": {
+      "reviewedWavSha256": "aeb12ce084a90ca054a793a5dcbc89a23ec243058541bd18503eea23acb7f8e1",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 24.717569
+    },
+    "sc-distorted-electric-guitar": {
+      "reviewedWavSha256": "18660b02bf941268b912797bb692e8381a0edce0c86d9f398c0f5b572c41c56d",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 22.977363
+    },
+    "sc-glockenspiel": {
+      "reviewedWavSha256": "d2425d416cd8caa0ce8c8dce2997e01e657928a3c9e5c1a2c73e5c5e25910efe",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 27.248578
+    },
+    "sc-kalimba": {
+      "reviewedWavSha256": "14ab592abc5b64dfb6de9a4e0306fbd8a569d12d1cec3a8437de81f9eac5a590",
+      "auditionPageTrim": 0.724436,
+      "presentationGainDb": 20.145555
+    },
+    "sc-electronic-drum-kit": {
+      "reviewedWavSha256": "8b6da9a98e77e5f04922825d92a65cbc56da10c1a9927c460680221ab3f6b154",
+      "auditionPageTrim": 0.431519,
+      "presentationGainDb": 15.195744
+    },
+    "sc-lightweight-synth-piano": {
+      "reviewedWavSha256": "24fc3736d3a28cf377d4f9a81002285d7dee9029adb6db577f924109d696f7c5",
+      "auditionPageTrim": 0.891251,
+      "presentationGainDb": 25.512844
+    },
+    "sc-clavinet": {
+      "reviewedWavSha256": "68e7548b29b7eb7b888724b32178a9a7133489363f110442b03c782af039ce3a",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 25.952285
+    },
+    "sc-steel-string-guitar": {
+      "reviewedWavSha256": "5ce3b7b3c25e0db1228d308d55774409b191e748a001034d7ecd5beebc85b304",
+      "auditionPageTrim": 0.785236,
+      "presentationGainDb": 21.063782
+    },
+    "sc-banjo": {
+      "reviewedWavSha256": "ed8794fe88c93a1087cf78e48f3b34202a5c0b312818682413a21851d7ea9dfb",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 23.581891
+    },
+    "sc-bassoon": {
+      "reviewedWavSha256": "c339f2b1db1bf2e4aff00dda8d5fe416fedd55e41e234d9af6c72d164f719217",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 18.396141
+    },
+    "sc-tuba": {
+      "reviewedWavSha256": "cff073b2f247e8a880f6e789231f9dc75421ee889db13439f3b57d1e6a87a27b",
+      "auditionPageTrim": 0.767361,
+      "presentationGainDb": 23.59973
+    },
+    "sc-sub-bass": {
+      "reviewedWavSha256": "ba67a74a1b4a4fd30a39a6f91e669fa8dd0ff43f7bc505ea3357473b1b0077f4",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 18.285504
+    },
+    "sc-acid-bass": {
+      "reviewedWavSha256": "e888c58bef2b5799abb9da257a5a04e79dc69e5e7c714afc45bd1a55a53301c1",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 23.873033
+    },
+    "sc-fm-bass": {
+      "reviewedWavSha256": "ac4798a6610fd66e1c88337d36c6fa8d207d10a0cecccf19508ff129dc3ab51e",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 18.354274
+    },
+    "sc-pulse-lead": {
+      "reviewedWavSha256": "6b9f0d633e55f58247997e18a6f5542e7dba0d0a75c1196089ac02d174911a26",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 24.462883
+    },
+    "sc-vowel-lead": {
+      "reviewedWavSha256": "ac051ae89408f37aa3ae1c0b2ddcb255ac3b53fe2f184381e33734eb435ae998",
+      "auditionPageTrim": 0.954993,
+      "presentationGainDb": 19.97909
+    },
+    "sc-airflow-pad": {
+      "reviewedWavSha256": "00e843f8fb759e16256294ac4a4233436c3408d72f2cb356cf9180ff6894cf20",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 34.511526
+    },
+    "sc-glass-pad": {
+      "reviewedWavSha256": "4598af9f795db974f9fa7732304da0ec8416c20c6339b527f90478e0b5f15047",
+      "auditionPageTrim": 0.616595,
+      "presentationGainDb": 24.014198
+    },
+    "sc-synth-steelpan": {
+      "reviewedWavSha256": "53be69dc24f59412ce68406ef0867a7d4005383529229fb6b99502753c9fa937",
+      "auditionPageTrim": 0.881049,
+      "presentationGainDb": 27.04451
+    },
+    "sc-wind-chime-keys": {
+      "reviewedWavSha256": "1d8a22c81d77c948657b82d2cdaf6c4bb63dece3954f23b6c13848210f141bd8",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 30.840511
+    },
+    "sc-wordless-choir": {
+      "reviewedWavSha256": "a1c9895ff744e9be09b0259f327477226752952aafa060f0be7250988770ce50",
+      "auditionPageTrim": 1.0,
+      "presentationGainDb": 25.512801
+    }
+  }
+}

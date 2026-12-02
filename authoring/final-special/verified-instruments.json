@@ -120,13 +120,15 @@
   "sc-guzheng": {
     "keys": 51,
     "regions": 57,
-    "roundTripWav": "af3af3321b267d9f8d89d151ee7a6360d3c792836779b97a0618b3a7b5dc6bca",
-    "rms": 0.024809015925569874,
-    "peak": 0.31845784187316895,
-    "correlation": 0.999999999999871,
-    "errorBelowSignalDb": -126.95026963095692,
-    "max": 4.637986421585083e-7,
+    "roundTripWav": "07cddf0bc6ded5ae648d0503d47361e31c71fd642861b7f4bd9a6062a016281b",
+    "rms": 0.0628940466121961,
+    "peak": 0.8073315620422363,
+    "defaultTrackGain": 1,
+    "voiceGainDb": 8.08,
+    "correlation": 0.9999999999998478,
+    "errorBelowSignalDb": -126.92347068729654,
+    "max": 0.0000011755135708498704,
     "oldSha256": "73fde3ed07d7038cc4524a3e4506cc9e53dd0f4197f4906c45811d532fc54a08",
-    "shippedSha256": "5d2d64715484bf3ff074c9d5d61ccd66bc12a901c97bf6290b34666ceee507e4"
+    "shippedSha256": "1f49d12326077b2fd308b5c7018b9254da290c4c6aa8daf69345121f034bba62"
   }
 }

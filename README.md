@@ -1,6 +1,6 @@
 # MomoSoundForge SuperCollider Studio
 
-Release 2026.12.02-1 includes 63 playable instruments and 168 synthesized effects and building blocks. Of the 63 instruments, 33 retain their approved sounds, 22 use complete GeneralUser GS 2.0.3 presets, and eight use other individually reviewed sources. The bamboo dizi includes the approved high-register sustain repair. Five drum kits provide forty named pads.
+Release 2026.12.02-2 includes 63 playable instruments and 168 synthesized effects and building blocks. Of the 63 instruments, 33 retain their approved sounds, 22 use complete GeneralUser GS 2.0.3 presets, and eight use other individually reviewed sources. Each GeneralUser preset carries its default playback gain from the matched audition, so adding it to an arrangement retains its reviewed level. The bamboo dizi includes the approved high-register sustain repair. Five drum kits provide forty named pads.
 
 The working catalog lists 63 instruments. String Ensemble, Brass Ensemble, Hand Drum Kit, Erhu, Sync Lead, FM Lead, Dark Tide Pad, Starlight Pad and Synth Pluck have been removed from the picker. The 2026.12.01-1 archive retains their definitions and dependencies for projects that use them.
 
@@ -20,16 +20,16 @@ Extract the fixed 2026.12.01-1 archive and use its [matching bundle](https://git
 python authoring/generaluser-sf2.py --font "$FONT" --output "$GS"
 python authoring/generaluser-layout.py --directory "$GS" --base "$BASE_SITE" --engine "$FLUIDSYNTH"
 python authoring/generaluser-sf2-proof.py --directory "$GS" --original "$FONT" --engine "$FLUIDSYNTH" --takes authoring/generaluser-audition-lengths.json
-node authoring/generaluser-native-build.mjs "$EDITOR" "$BASE_SITE" "$GS"
+node authoring/generaluser-native-build.mjs "$EDITOR" "$BASE_SITE" "$GS" authoring/generaluser-presentation-gains.json
 ```
 
 Build the eight other instruments from the fixed special-authoring-inputs.zip attachment using [their authoring instructions](authoring/final-special/README.md). Then assemble both sets with the original release.
 
 ```sh
-node authoring/assemble-reviewed.mjs "$BASE_SITE" "$BASE_BUNDLE" "$GS" "$SPECIAL" "$SITE" 2026.12.02-1
+node authoring/assemble-reviewed.mjs "$BASE_SITE" "$BASE_BUNDLE" "$GS" "$SPECIAL" "$SITE" 2026.12.02-2
 node authoring/verify-pages-library.mjs "$SITE"
 node authoring/verify-calibration.mjs "$EDITOR" "$SITE"
-python authoring/package-reviewed.py "$SITE" 2026.12.02-1
+python authoring/package-reviewed.py "$SITE" 2026.12.02-2
 ```
 
 ## Earlier procedural and calibration builds

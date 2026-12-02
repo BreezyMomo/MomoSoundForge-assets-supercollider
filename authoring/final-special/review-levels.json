@@ -28,5 +28,10 @@
     "gainDb": -12.01874,
     "auditionOption": "sine-glide",
     "auditionGain": 0.177828
+  },
+  "guzheng": {
+    "gainDb": 8.08,
+    "auditionOption": "isotech-recorded",
+    "auditionGain": 0.881049
   }
 }

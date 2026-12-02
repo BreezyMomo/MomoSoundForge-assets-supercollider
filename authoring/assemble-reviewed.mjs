@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isDeepStrictEqual } from 'node:util';
 import { gunzipSync } from 'node:zlib';
 import { addProfileGraph, createProfileTable, profileManifest } from './performanceProfiles.mjs';
 import { unlistedInstrumentIds } from './catalog.mjs';
@@ -18,7 +19,7 @@ const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const base = await read(join(baseDir, 'index.json'));
 const bundle = await read(priorBundle);
 const choices = await read(join(source, 'authoring/tone-choices-20261202.json'));
-assert.deepEqual(base, bundle.index, 'Supply the matching fixed baseline bundle');
+assert(isDeepStrictEqual(base, bundle.index), 'Supply the matching fixed baseline bundle');
 const previousRights = await read(join(baseDir, 'entry-rights.json'));
 const previousSources = await read(join(baseDir, 'sample-provenance.json'));
 const profiles = createProfileTable(bundle.performanceProfiles);
@@ -48,6 +49,10 @@ for (const stage of stages) {
   assert.deepEqual(subset.entries.map(e => e.id).sort(), [...stage.expected].sort(), stage.name + ' decisions');
   const rights = await read(join(stage.directory, 'rights.json'));
   await copyFile(join(stage.directory, 'provenance.json'), join(out, stage.name + '-provenance.json'));
+  if (stage.name === 'generaluser') {
+    await copyFile(join(source, 'authoring/generaluser-presentation-gains.json'), join(out, 'presentation-gains.json'));
+    await copyFile(join(source, 'authoring/verified-presentation-levels.json'), join(out, 'presentation-levels.json'));
+  }
   const labelFile = await readFile(join(stage.directory, 'labels.json'), 'utf8').catch(error => {
     if (error.code !== 'ENOENT') throw error;
     return '{}';

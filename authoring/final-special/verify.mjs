@@ -68,13 +68,18 @@ try{
       const track=original.inputs[0].player,score=track.score;
       original.duration=track.duration=11.48;score.notes=score.notes.slice(0,17);
       const old=await render(original);await writeFile(join(out,'guzheng-vote-raw.wav'),new Uint8Array(encodeWav(old)));
-      score.notes=notes;score.instruments=[ins];original.assets=res.payload.assets;
-      const played=await render(original);await writeFile(join(out,'guzheng-shipped-raw.wav'),new Uint8Array(encodeWav(played)));
-      const reopened=await unpackProject(await packProject(original));
+      const fromPicker=resourceProject(res,false);
+      const fresh=fromPicker.inputs[0];
+      assert.equal(fresh.gain,1);assert.equal(fromPicker.master,1);
+      fresh.player.score.bpm=fromPicker.bpm=60;fresh.player.score.notes=notes;
+      fromPicker.duration=fresh.duration=fresh.sourceEnd=fresh.player.duration=11.48;
+      const played=await render(fromPicker);await writeFile(join(out,'guzheng-shipped-raw.wav'),new Uint8Array(encodeWav(played)));
+      const reopened=await unpackProject(await packProject(fromPicker));
       const round=await render(reopened);assert.equal(hash(new Uint8Array(encodeWav(played))),hash(new Uint8Array(encodeWav(round))));
-      const a=old.left,b=played.left;let sig=0,delta=0,max=0,dot=0,pow=0;
+      const gain=10**(8.08/20);
+      const a=Float64Array.from(old.left,x=>x*gain),b=played.left;let sig=0,delta=0,max=0,dot=0,pow=0;
       for(let k=0;k<a.length;k++){sig+=a[k]*a[k];pow+=b[k]*b[k];dot+=a[k]*b[k];delta+=(a[k]-b[k])**2;max=Math.max(max,Math.abs(a[k]-b[k]));}
-      Object.assign(detail,{correlation:dot/Math.sqrt(sig*pow),errorBelowSignalDb:10*Math.log10(delta/sig),max,oldSha256:hash(new Uint8Array(encodeWav(old))),shippedSha256:hash(new Uint8Array(encodeWav(played)))});
+      Object.assign(detail,{defaultTrackGain:fresh.gain,voiceGainDb:8.08,correlation:dot/Math.sqrt(sig*pow),errorBelowSignalDb:10*Math.log10(delta/sig),max,oldSha256:hash(new Uint8Array(encodeWav(old))),shippedSha256:hash(new Uint8Array(encodeWav(played)))});
     }
     console.log(entry.id,detail.keys,detail.roundTripWav,detail.correlation??'');
   }

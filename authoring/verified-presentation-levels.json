@@ -1,0 +1,609 @@
+{
+  "schema": "momo.reviewed-soundfont-levels/v1",
+  "calibrated": true,
+  "mixer": {
+    "master": 1,
+    "inputGain": 1,
+    "level": 1,
+    "pan": 0,
+    "cutoffHz": 22000,
+    "echo": 0,
+    "defaultAuditionSlider": 1
+  },
+  "instruments": {
+    "sc-marimba": {
+      "reviewedWavSha256": "c0aa26017a7f3d6bfbf9bfc4428bea36b06baf23d1db7f4eb42bd4831a90665e",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -17.35173,
+      "targetSamplePeak": 0.84997559,
+      "presentationGainDb": 20.324701,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "ac974b453c208bbd0179e5e7ca6bb7e4084959f7b28198f608c3b806b1e1d8bb",
+          "exportLUFS": -17.45789,
+          "targetMinusExportLU": 0.10616,
+          "samplePeak": 0.84994507,
+          "targetMinusExportPeakDb": 0.00031,
+          "sameAuditionWindowLUFS": -17.35186,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "e84f9c113af8584eebb3f03bc51128b408e7e2a45fe1748c1ab597b977cb615d",
+          "exportLUFS": -17.41014,
+          "targetMinusExportLU": 0.05841,
+          "samplePeak": 0.849823,
+          "targetMinusExportPeakDb": 0.00156,
+          "sameAuditionWindowLUFS": -17.3568,
+          "sameAuditionWindowDifferenceLU": 0.00507
+        }
+      }
+    },
+    "sc-tenor-saxophone": {
+      "reviewedWavSha256": "aeb12ce084a90ca054a793a5dcbc89a23ec243058541bd18503eea23acb7f8e1",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -14.48204,
+      "targetSamplePeak": 0.62408447,
+      "presentationGainDb": 24.717569,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "2b2846a29a33b64f35bcda05b7410ee11a56e675b277b3f50b07bb346c3d9e2d",
+          "exportLUFS": -14.48216,
+          "targetMinusExportLU": 0.00012,
+          "samplePeak": 0.62408447,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -14.48216,
+          "sameAuditionWindowDifferenceLU": 0.00012
+        },
+        "48000": {
+          "exportWavSha256": "5ee9f74ff26b69ddbe04750ccf8a389a6798556b5002bacc702973cda141d0b7",
+          "exportLUFS": -14.55128,
+          "targetMinusExportLU": 0.06924,
+          "samplePeak": 0.62332153,
+          "targetMinusExportPeakDb": 0.01062,
+          "sameAuditionWindowLUFS": -14.55128,
+          "sameAuditionWindowDifferenceLU": 0.06924
+        }
+      }
+    },
+    "sc-distorted-electric-guitar": {
+      "reviewedWavSha256": "18660b02bf941268b912797bb692e8381a0edce0c86d9f398c0f5b572c41c56d",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -14.11433,
+      "targetSamplePeak": 0.58773804,
+      "presentationGainDb": 22.977363,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "88b73e90be58955b75014d8cbce14434bffb6d374c8c3a3f9fed314f223091eb",
+          "exportLUFS": -14.21635,
+          "targetMinusExportLU": 0.10202,
+          "samplePeak": 0.58773804,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -14.11447,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "209a9439af772c43ee9471c537f3a3656e3920a1b6f32c98053b0937c6156925",
+          "exportLUFS": -14.33,
+          "targetMinusExportLU": 0.21567,
+          "samplePeak": 0.58166504,
+          "targetMinusExportPeakDb": 0.09022,
+          "sameAuditionWindowLUFS": -14.22811,
+          "sameAuditionWindowDifferenceLU": 0.11378
+        }
+      }
+    },
+    "sc-glockenspiel": {
+      "reviewedWavSha256": "d2425d416cd8caa0ce8c8dce2997e01e657928a3c9e5c1a2c73e5c5e25910efe",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -16.40038,
+      "targetSamplePeak": 0.84997559,
+      "presentationGainDb": 27.248578,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "b7221c01ede195cc81a6ae04089fdf777f0533159adff8af8d64c8d29a9f5075",
+          "exportLUFS": -16.45189,
+          "targetMinusExportLU": 0.05151,
+          "samplePeak": 0.84994507,
+          "targetMinusExportPeakDb": 0.00031,
+          "sameAuditionWindowLUFS": -16.40053,
+          "sameAuditionWindowDifferenceLU": 0.00015
+        },
+        "48000": {
+          "exportWavSha256": "03a54565d1d346c7cf9679e40f77605c21f100e7f72ebd31c3fed666d8ee9bd8",
+          "exportLUFS": -16.54715,
+          "targetMinusExportLU": 0.14677,
+          "samplePeak": 0.84353638,
+          "targetMinusExportPeakDb": 0.06605,
+          "sameAuditionWindowLUFS": -16.49584,
+          "sameAuditionWindowDifferenceLU": 0.09547
+        }
+      }
+    },
+    "sc-kalimba": {
+      "reviewedWavSha256": "14ab592abc5b64dfb6de9a4e0306fbd8a569d12d1cec3a8437de81f9eac5a590",
+      "auditionPageTrim": 0.724436,
+      "targetLUFS": -19.05816,
+      "targetSamplePeak": 0.50802047,
+      "presentationGainDb": 20.145555,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "443913a17997b061442cce0d607cced6904274de65eda11bef485d3fd7186384",
+          "exportLUFS": -19.0583,
+          "targetMinusExportLU": 0.00013,
+          "samplePeak": 0.50799561,
+          "targetMinusExportPeakDb": 0.00043,
+          "sameAuditionWindowLUFS": -19.0583,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "ec4279e3496d1d01797e8e8fa414868b61d9e24a90ed3511c198e9cae67ee8a4",
+          "exportLUFS": -19.07628,
+          "targetMinusExportLU": 0.01811,
+          "samplePeak": 0.50540161,
+          "targetMinusExportPeakDb": 0.04489,
+          "sameAuditionWindowLUFS": -19.07628,
+          "sameAuditionWindowDifferenceLU": 0.01811
+        }
+      }
+    },
+    "sc-electronic-drum-kit": {
+      "reviewedWavSha256": "8b6da9a98e77e5f04922825d92a65cbc56da10c1a9927c460680221ab3f6b154",
+      "auditionPageTrim": 0.431519,
+      "targetLUFS": -25.08048,
+      "targetSamplePeak": 0.35807596,
+      "presentationGainDb": 15.195744,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "9da2892c41680f8a6b39f9578bb08bfe24bc3bd80670eea04f7be1ed034ab1a9",
+          "exportLUFS": -25.0806,
+          "targetMinusExportLU": 0.00012,
+          "samplePeak": 0.35806274,
+          "targetMinusExportPeakDb": 0.00032,
+          "sameAuditionWindowLUFS": -25.0806,
+          "sameAuditionWindowDifferenceLU": 0.00012
+        },
+        "48000": {
+          "exportWavSha256": "c5a5b5ff303fc03a52f210d9e4bf9866bc74437dc632e2b82f9b4b22616868bb",
+          "exportLUFS": -25.11901,
+          "targetMinusExportLU": 0.03853,
+          "samplePeak": 0.35775757,
+          "targetMinusExportPeakDb": 0.00773,
+          "sameAuditionWindowLUFS": -25.11901,
+          "sameAuditionWindowDifferenceLU": 0.03853
+        }
+      }
+    },
+    "sc-lightweight-synth-piano": {
+      "reviewedWavSha256": "24fc3736d3a28cf377d4f9a81002285d7dee9029adb6db577f924109d696f7c5",
+      "auditionPageTrim": 0.891251,
+      "targetLUFS": -17.68555,
+      "targetSamplePeak": 0.70178401,
+      "presentationGainDb": 25.512844,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "bac383fc8eb2a06d1ae4c6515fdd942eb3cd166dcd4280ab416a9baa6ba05f1b",
+          "exportLUFS": -17.70397,
+          "targetMinusExportLU": 0.01841,
+          "samplePeak": 0.70175171,
+          "targetMinusExportPeakDb": 0.0004,
+          "sameAuditionWindowLUFS": -17.68569,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "4eb0263858fda490b5ddcde98400a740b265127917a7690f77e2eb3cb72aa09c",
+          "exportLUFS": -17.70945,
+          "targetMinusExportLU": 0.02389,
+          "samplePeak": 0.70126343,
+          "targetMinusExportPeakDb": 0.00645,
+          "sameAuditionWindowLUFS": -17.69116,
+          "sameAuditionWindowDifferenceLU": 0.00561
+        }
+      }
+    },
+    "sc-clavinet": {
+      "reviewedWavSha256": "68e7548b29b7eb7b888724b32178a9a7133489363f110442b03c782af039ce3a",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -16.09669,
+      "targetSamplePeak": 0.72003174,
+      "presentationGainDb": 25.952285,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "c6bbfb426eaca912f8ecf1d990397dc453269614d4bc0a825babcb221f6be8e1",
+          "exportLUFS": -16.14285,
+          "targetMinusExportLU": 0.04616,
+          "samplePeak": 0.72003174,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -16.09683,
+          "sameAuditionWindowDifferenceLU": 0.00014
+        },
+        "48000": {
+          "exportWavSha256": "351708abcda3ff66be470ffa4768f171011ceabf6cc66900e487ed594d09a9ce",
+          "exportLUFS": -16.17633,
+          "targetMinusExportLU": 0.07964,
+          "samplePeak": 0.71310425,
+          "targetMinusExportPeakDb": 0.08397,
+          "sameAuditionWindowLUFS": -16.13033,
+          "sameAuditionWindowDifferenceLU": 0.03364
+        }
+      }
+    },
+    "sc-steel-string-guitar": {
+      "reviewedWavSha256": "5ce3b7b3c25e0db1228d308d55774409b191e748a001034d7ecd5beebc85b304",
+      "auditionPageTrim": 0.785236,
+      "targetLUFS": -17.80341,
+      "targetSamplePeak": 0.3928816,
+      "presentationGainDb": 21.063782,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "a3cfb30f2f1ef08a4514d77aa892c7db430cb230a2977c9ec2a8eca800fdb6fd",
+          "exportLUFS": -17.91072,
+          "targetMinusExportLU": 0.10731,
+          "samplePeak": 0.3928833,
+          "targetMinusExportPeakDb": -4e-05,
+          "sameAuditionWindowLUFS": -17.80354,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "7748fc589d99fd6c08e510cd03ae9f3c43263b71730cae402209dfdf9093d03a",
+          "exportLUFS": -17.98823,
+          "targetMinusExportLU": 0.18482,
+          "samplePeak": 0.38839722,
+          "targetMinusExportPeakDb": 0.09971,
+          "sameAuditionWindowLUFS": -17.88112,
+          "sameAuditionWindowDifferenceLU": 0.07771
+        }
+      }
+    },
+    "sc-banjo": {
+      "reviewedWavSha256": "ed8794fe88c93a1087cf78e48f3b34202a5c0b312818682413a21851d7ea9dfb",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -17.49449,
+      "targetSamplePeak": 0.84997559,
+      "presentationGainDb": 23.581891,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "31127cdd9271524962930d615902f9e6039e2a40b069b99e59cb6843bc0684a4",
+          "exportLUFS": -17.60365,
+          "targetMinusExportLU": 0.10917,
+          "samplePeak": 0.84994507,
+          "targetMinusExportPeakDb": 0.00031,
+          "sameAuditionWindowLUFS": -17.49463,
+          "sameAuditionWindowDifferenceLU": 0.00014
+        },
+        "48000": {
+          "exportWavSha256": "7c5534bc10f511cd4db9f5473ce6b8bad5a33238ea73d19bda232f341a31c3d8",
+          "exportLUFS": -17.66405,
+          "targetMinusExportLU": 0.16956,
+          "samplePeak": 0.84933472,
+          "targetMinusExportPeakDb": 0.00655,
+          "sameAuditionWindowLUFS": -17.555,
+          "sameAuditionWindowDifferenceLU": 0.06051
+        }
+      }
+    },
+    "sc-bassoon": {
+      "reviewedWavSha256": "c339f2b1db1bf2e4aff00dda8d5fe416fedd55e41e234d9af6c72d164f719217",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -16.59894,
+      "targetSamplePeak": 0.26208496,
+      "presentationGainDb": 18.396141,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "2241c092f58219f2a50c990ad8f6f84517a133af2c8ba77b3bcece9b4b594d4e",
+          "exportLUFS": -16.63358,
+          "targetMinusExportLU": 0.03464,
+          "samplePeak": 0.26208496,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -16.59907,
+          "sameAuditionWindowDifferenceLU": 0.00014
+        },
+        "48000": {
+          "exportWavSha256": "ef7e42b07b94d79768191956ee95c0edc28a73dd476901ccb0edf39c89a24847",
+          "exportLUFS": -16.64001,
+          "targetMinusExportLU": 0.04107,
+          "samplePeak": 0.26144409,
+          "targetMinusExportPeakDb": 0.02127,
+          "sameAuditionWindowLUFS": -16.60551,
+          "sameAuditionWindowDifferenceLU": 0.00657
+        }
+      }
+    },
+    "sc-tuba": {
+      "reviewedWavSha256": "cff073b2f247e8a880f6e789231f9dc75421ee889db13439f3b57d1e6a87a27b",
+      "auditionPageTrim": 0.767361,
+      "targetLUFS": -19.35728,
+      "targetSamplePeak": 0.61247435,
+      "presentationGainDb": 23.59973,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "e580367ee2555aba27cd5c896643053a27514a5f2825132d08b8cda335460ca0",
+          "exportLUFS": -19.3805,
+          "targetMinusExportLU": 0.02322,
+          "samplePeak": 0.61245728,
+          "targetMinusExportPeakDb": 0.00024,
+          "sameAuditionWindowLUFS": -19.35733,
+          "sameAuditionWindowDifferenceLU": 5e-05
+        },
+        "48000": {
+          "exportWavSha256": "57da88d59c2bc70bc2a9a23db86f6f4bb2f8fcad64f4b45cf49870bb2369dda2",
+          "exportLUFS": -19.38278,
+          "targetMinusExportLU": 0.02551,
+          "samplePeak": 0.61172485,
+          "targetMinusExportPeakDb": 0.01064,
+          "sameAuditionWindowLUFS": -19.35962,
+          "sameAuditionWindowDifferenceLU": 0.00234
+        }
+      }
+    },
+    "sc-sub-bass": {
+      "reviewedWavSha256": "ba67a74a1b4a4fd30a39a6f91e669fa8dd0ff43f7bc505ea3357473b1b0077f4",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -19.59559,
+      "targetSamplePeak": 0.2081604,
+      "presentationGainDb": 18.285504,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "20ca27f038b1dd38d25f9613511a1165d3f866cb173f576758fe1c318536ad35",
+          "exportLUFS": -19.62409,
+          "targetMinusExportLU": 0.0285,
+          "samplePeak": 0.2081604,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -19.59572,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "ee8262e986012d466ca1a678369767693ef057d21b2168a2b2e50446e2bbd525",
+          "exportLUFS": -19.62417,
+          "targetMinusExportLU": 0.02858,
+          "samplePeak": 0.2081604,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -19.5958,
+          "sameAuditionWindowDifferenceLU": 0.00021
+        }
+      }
+    },
+    "sc-acid-bass": {
+      "reviewedWavSha256": "e888c58bef2b5799abb9da257a5a04e79dc69e5e7c714afc45bd1a55a53301c1",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -17.20947,
+      "targetSamplePeak": 0.53527832,
+      "presentationGainDb": 23.873033,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "74e2072e9f8152ec649998b67908831457a432a30691c6c702c25b59ff4847a3",
+          "exportLUFS": -17.24326,
+          "targetMinusExportLU": 0.03379,
+          "samplePeak": 0.53527832,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -17.20966,
+          "sameAuditionWindowDifferenceLU": 0.00019
+        },
+        "48000": {
+          "exportWavSha256": "0a4a79cbc511523acec108988c99052f7b54491749d08db1fd913c4beb1a787b",
+          "exportLUFS": -17.24592,
+          "targetMinusExportLU": 0.03645,
+          "samplePeak": 0.53503418,
+          "targetMinusExportPeakDb": 0.00396,
+          "sameAuditionWindowLUFS": -17.21234,
+          "sameAuditionWindowDifferenceLU": 0.00287
+        }
+      }
+    },
+    "sc-fm-bass": {
+      "reviewedWavSha256": "ac4798a6610fd66e1c88337d36c6fa8d207d10a0cecccf19508ff129dc3ab51e",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -17.80345,
+      "targetSamplePeak": 0.38708496,
+      "presentationGainDb": 18.354274,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "9c4575329e99ac2a999ee287126b7c57f3df84aa4266fd750e70b020a952f284",
+          "exportLUFS": -17.94163,
+          "targetMinusExportLU": 0.13818,
+          "samplePeak": 0.38708496,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -17.80358,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "e1dea7734b538c01a8709ae6c99965274af8a85bfcac4938bb98a54e48042357",
+          "exportLUFS": -17.94246,
+          "targetMinusExportLU": 0.139,
+          "samplePeak": 0.3868103,
+          "targetMinusExportPeakDb": 0.00617,
+          "sameAuditionWindowLUFS": -17.80441,
+          "sameAuditionWindowDifferenceLU": 0.00096
+        }
+      }
+    },
+    "sc-pulse-lead": {
+      "reviewedWavSha256": "6b9f0d633e55f58247997e18a6f5542e7dba0d0a75c1196089ac02d174911a26",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -16.33929,
+      "targetSamplePeak": 0.40759277,
+      "presentationGainDb": 24.462883,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "ed7b26397122fed7f052eff579bbfef019796bfbdeba2d5e49f783926ff43d1c",
+          "exportLUFS": -16.38669,
+          "targetMinusExportLU": 0.0474,
+          "samplePeak": 0.40759277,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -16.33942,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "fe09ccdd57a0c8c8b350114a12fe916e721b53eef883246af26c123fe7d6cfcc",
+          "exportLUFS": -16.41214,
+          "targetMinusExportLU": 0.07284,
+          "samplePeak": 0.40298462,
+          "targetMinusExportPeakDb": 0.09876,
+          "sameAuditionWindowLUFS": -16.36482,
+          "sameAuditionWindowDifferenceLU": 0.02553
+        }
+      }
+    },
+    "sc-vowel-lead": {
+      "reviewedWavSha256": "ac051ae89408f37aa3ae1c0b2ddcb255ac3b53fe2f184381e33734eb435ae998",
+      "auditionPageTrim": 0.954993,
+      "targetLUFS": -16.68643,
+      "targetSamplePeak": 0.46213757,
+      "presentationGainDb": 19.97909,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "9e2064606a6f3ff5a45864c7b5031bfc99bf52e1b3972675db64c0504ae535d0",
+          "exportLUFS": -16.71336,
+          "targetMinusExportLU": 0.02694,
+          "samplePeak": 0.46212769,
+          "targetMinusExportPeakDb": 0.00019,
+          "sameAuditionWindowLUFS": -16.68654,
+          "sameAuditionWindowDifferenceLU": 0.00012
+        },
+        "48000": {
+          "exportWavSha256": "84f4b88c30ffa56111bb838357fc6dd9c187fa1b9be461ad0ae5188d91b7bbfd",
+          "exportLUFS": -16.72885,
+          "targetMinusExportLU": 0.04243,
+          "samplePeak": 0.45880127,
+          "targetMinusExportPeakDb": 0.06293,
+          "sameAuditionWindowLUFS": -16.70203,
+          "sameAuditionWindowDifferenceLU": 0.0156
+        }
+      }
+    },
+    "sc-airflow-pad": {
+      "reviewedWavSha256": "00e843f8fb759e16256294ac4a4233436c3408d72f2cb356cf9180ff6894cf20",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -15.4709,
+      "targetSamplePeak": 0.8338623,
+      "presentationGainDb": 34.511526,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "ab3fbc44f98578a9a1891af0a6f6517f9f0c207b0314fdbdc24a1a785b428bdc",
+          "exportLUFS": -15.70148,
+          "targetMinusExportLU": 0.23059,
+          "samplePeak": 0.83383179,
+          "targetMinusExportPeakDb": 0.00032,
+          "sameAuditionWindowLUFS": -15.47104,
+          "sameAuditionWindowDifferenceLU": 0.00014
+        },
+        "48000": {
+          "exportWavSha256": "903467bf9c251a9b36c36660685de68f358b667236eaecbe9d121e1aa87e5b2f",
+          "exportLUFS": -15.7067,
+          "targetMinusExportLU": 0.2358,
+          "samplePeak": 0.83312988,
+          "targetMinusExportPeakDb": 0.00763,
+          "sameAuditionWindowLUFS": -15.47625,
+          "sameAuditionWindowDifferenceLU": 0.00535
+        }
+      }
+    },
+    "sc-glass-pad": {
+      "reviewedWavSha256": "4598af9f795db974f9fa7732304da0ec8416c20c6339b527f90478e0b5f15047",
+      "auditionPageTrim": 0.616595,
+      "targetLUFS": -16.62254,
+      "targetSamplePeak": 0.34009821,
+      "presentationGainDb": 24.014198,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "e7954eed7836a3b334c5e414f2b53bcf43e792a0139b08491c0beb32b534eb20",
+          "exportLUFS": -16.80782,
+          "targetMinusExportLU": 0.18528,
+          "samplePeak": 0.34008789,
+          "targetMinusExportPeakDb": 0.00026,
+          "sameAuditionWindowLUFS": -16.6227,
+          "sameAuditionWindowDifferenceLU": 0.00016
+        },
+        "48000": {
+          "exportWavSha256": "5321298a5ce0535954c5f3cf3885df064ecbdc9707a73843d86e25105e3a28f9",
+          "exportLUFS": -16.87847,
+          "targetMinusExportLU": 0.25593,
+          "samplePeak": 0.33969116,
+          "targetMinusExportPeakDb": 0.0104,
+          "sameAuditionWindowLUFS": -16.69333,
+          "sameAuditionWindowDifferenceLU": 0.07079
+        }
+      }
+    },
+    "sc-synth-steelpan": {
+      "reviewedWavSha256": "53be69dc24f59412ce68406ef0867a7d4005383529229fb6b99502753c9fa937",
+      "auditionPageTrim": 0.881049,
+      "targetLUFS": -15.37411,
+      "targetSamplePeak": 0.72241286,
+      "presentationGainDb": 27.04451,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "1fa3589728abde52979e4033d46689f074d9bf82d40e64d30dbf212926000bf0",
+          "exportLUFS": -15.48449,
+          "targetMinusExportLU": 0.11038,
+          "samplePeak": 0.72241211,
+          "targetMinusExportPeakDb": 1e-05,
+          "sameAuditionWindowLUFS": -15.37421,
+          "sameAuditionWindowDifferenceLU": 0.0001
+        },
+        "48000": {
+          "exportWavSha256": "8583740d97aca6313234a3b501a2c3fef490474a81f5b16044c42978e9df4ac2",
+          "exportLUFS": -15.53277,
+          "targetMinusExportLU": 0.15866,
+          "samplePeak": 0.71746826,
+          "targetMinusExportPeakDb": 0.05966,
+          "sameAuditionWindowLUFS": -15.42249,
+          "sameAuditionWindowDifferenceLU": 0.04839
+        }
+      }
+    },
+    "sc-wind-chime-keys": {
+      "reviewedWavSha256": "1d8a22c81d77c948657b82d2cdaf6c4bb63dece3954f23b6c13848210f141bd8",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -15.71514,
+      "targetSamplePeak": 0.56237793,
+      "presentationGainDb": 30.840511,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "3fa5dd14dfac6549f3a9618eed1f00fa5ff6720c7e0822e6a1874e665cdf80c6",
+          "exportLUFS": -15.85638,
+          "targetMinusExportLU": 0.14124,
+          "samplePeak": 0.56237793,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -15.71528,
+          "sameAuditionWindowDifferenceLU": 0.00014
+        },
+        "48000": {
+          "exportWavSha256": "62e2f867a6ea323ab8982b31b98e505f137b50b2ed1444def666f30aaff237a7",
+          "exportLUFS": -15.91381,
+          "targetMinusExportLU": 0.19867,
+          "samplePeak": 0.56164551,
+          "targetMinusExportPeakDb": 0.01132,
+          "sameAuditionWindowLUFS": -15.77271,
+          "sameAuditionWindowDifferenceLU": 0.05756
+        }
+      }
+    },
+    "sc-wordless-choir": {
+      "reviewedWavSha256": "a1c9895ff744e9be09b0259f327477226752952aafa060f0be7250988770ce50",
+      "auditionPageTrim": 1.0,
+      "targetLUFS": -16.12503,
+      "targetSamplePeak": 0.6522522,
+      "presentationGainDb": 25.512801,
+      "normalTracks": {
+        "44100": {
+          "exportWavSha256": "eadbbee5b62c2294df2b3dcf92653b859ba671a6273bcdcc046c4d92124f98e1",
+          "exportLUFS": -16.169,
+          "targetMinusExportLU": 0.04397,
+          "samplePeak": 0.6522522,
+          "targetMinusExportPeakDb": 0.0,
+          "sameAuditionWindowLUFS": -16.12515,
+          "sameAuditionWindowDifferenceLU": 0.00013
+        },
+        "48000": {
+          "exportWavSha256": "f3cdbc61d2a7cee98b780a8c52b87231fad0f6bdbd19bdb02c9602204e831788",
+          "exportLUFS": -16.18285,
+          "targetMinusExportLU": 0.05782,
+          "samplePeak": 0.65048218,
+          "targetMinusExportPeakDb": 0.0236,
+          "sameAuditionWindowLUFS": -16.139,
+          "sameAuditionWindowDifferenceLU": 0.01398
+        }
+      }
+    }
+  }
+}

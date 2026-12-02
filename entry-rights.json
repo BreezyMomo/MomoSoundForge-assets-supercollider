@@ -8,7 +8,8 @@
     "program": 0,
     "preset": "Grand Piano",
     "auditionSha256": "24fc3736d3a28cf377d4f9a81002285d7dee9029adb6db577f924109d696f7c5",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 25.512844,
     "name": "轻量合成钢琴",
     "names": {
       "zh": "轻量合成钢琴",
@@ -16,7 +17,7 @@
     },
     "uniquePCMCount": 17,
     "choice": "generaluser",
-    "contentId": "node-57600ab0c1b91587dac5f95edf7531b76a76d9dc9a10be3b54b6e1c16361b9f2"
+    "contentId": "node-de4b0a177b6a3225cc60e8ea55750738f90b1491a819dd9af51a2c91cb39bde5"
   },
   "sc-electric-piano": {
     "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
@@ -69,7 +70,8 @@
     "program": 7,
     "preset": "Clavinet",
     "auditionSha256": "68e7548b29b7eb7b888724b32178a9a7133489363f110442b03c782af039ce3a",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 25.952285,
     "name": "击弦键琴",
     "names": {
       "zh": "击弦键琴",
@@ -77,7 +79,7 @@
     },
     "uniquePCMCount": 8,
     "choice": "generaluser",
-    "contentId": "node-72df343c5fe1d8535ca96f725e6f1c70769710a50db69282bea4bef81a865a36"
+    "contentId": "node-1b15bccd5a072269224405ff54b5fe58c1979c89ef5da08a35f8b6c1e50ca535"
   },
   "sc-tonewheel-organ": {
     "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
@@ -151,7 +153,8 @@
     "program": 25,
     "preset": "Steel Guitar",
     "auditionSha256": "5ce3b7b3c25e0db1228d308d55774409b191e748a001034d7ecd5beebc85b304",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 21.063782,
     "name": "钢弦民谣吉他",
     "names": {
       "zh": "钢弦民谣吉他",
@@ -159,7 +162,7 @@
     },
     "uniquePCMCount": 10,
     "choice": "generaluser",
-    "contentId": "node-1745069630524823af46167afa90c6f12714aa74a9e946f34d6a7c60c1177438"
+    "contentId": "node-0d4068f4992750c9f3cdc1193efffe8087efeab91e1ec03c38a2072548cd6977"
   },
   "sc-clean-electric-guitar": {
     "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
@@ -191,7 +194,8 @@
     "program": 30,
     "preset": "Distortion Guitar",
     "auditionSha256": "18660b02bf941268b912797bb692e8381a0edce0c86d9f398c0f5b572c41c56d",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 22.977363,
     "name": "失真电吉他",
     "names": {
       "zh": "失真电吉他",
@@ -199,7 +203,7 @@
     },
     "uniquePCMCount": 15,
     "choice": "generaluser",
-    "contentId": "node-5e56919cefc20a4daa7ee741d55a4f0aeeb76acb1766cda8830d7589b64698a3"
+    "contentId": "node-c92627ae7513ae9eb27caec9b1c33238681d50b4be3e68b38b474805b6d5a0b7"
   },
   "sc-harp": {
     "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
@@ -231,7 +235,8 @@
     "program": 105,
     "preset": "Banjo",
     "auditionSha256": "ed8794fe88c93a1087cf78e48f3b34202a5c0b312818682413a21851d7ea9dfb",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 23.581891,
     "name": "班卓琴",
     "names": {
       "zh": "班卓琴",
@@ -239,7 +244,7 @@
     },
     "uniquePCMCount": 5,
     "choice": "generaluser",
-    "contentId": "node-03a706e5e97b4290f5b8eed2bb78b610913c975981de1d2cbe7e450357fbd80e"
+    "contentId": "node-684742abafffc02526eefa7d2000b12b4561da922d8ab9bd57d0e399e9086bdc"
   },
   "sc-round-synth-bass": {
     "source": "MomoSoundForge · SuperCollider procedural collection",
@@ -267,7 +272,8 @@
     "program": 80,
     "preset": "Sine Wave",
     "auditionSha256": "ba67a74a1b4a4fd30a39a6f91e669fa8dd0ff43f7bc505ea3357473b1b0077f4",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 18.285504,
     "name": "次低音贝斯",
     "names": {
       "zh": "次低音贝斯",
@@ -275,7 +281,7 @@
     },
     "uniquePCMCount": 8,
     "choice": "generaluser",
-    "contentId": "node-7be0b2beccd6fecc7b7c3a819d22d1168aca2090ff073d7b68da875ede368ea5"
+    "contentId": "node-2178a074515624680e7206b3553f0746f903dc10c05decfbaee1217810281d0a"
   },
   "sc-acid-bass": {
     "source": "S. Christian Collins · GeneralUser GS 2.0.3 · Acid Bass",
@@ -286,7 +292,8 @@
     "program": 38,
     "preset": "Acid Bass",
     "auditionSha256": "e888c58bef2b5799abb9da257a5a04e79dc69e5e7c714afc45bd1a55a53301c1",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 23.873033,
     "name": "酸性贝斯",
     "names": {
       "zh": "酸性贝斯",
@@ -294,7 +301,7 @@
     },
     "uniquePCMCount": 16,
     "choice": "generaluser",
-    "contentId": "node-16f2ac25bde850405186af3dca3ea2e2e0e65170c77f7d0d4b7d6a52df96e75b"
+    "contentId": "node-eecb67c3e71cd9116ea1ab0aac75c5ee641d91edda7b3da3cb4b4dce365c8c26"
   },
   "sc-fm-bass": {
     "source": "S. Christian Collins · GeneralUser GS 2.0.3 · Beef FM Bass",
@@ -305,7 +312,8 @@
     "program": 39,
     "preset": "Beef FM Bass",
     "auditionSha256": "ac4798a6610fd66e1c88337d36c6fa8d207d10a0cecccf19508ff129dc3ab51e",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 18.354274,
     "name": "调频电贝斯",
     "names": {
       "zh": "调频电贝斯",
@@ -313,7 +321,7 @@
     },
     "uniquePCMCount": 10,
     "choice": "generaluser",
-    "contentId": "node-b1c48d066f79a5d363cd2b6834fbda9eea42314471e657e33bafe1f244873a34"
+    "contentId": "node-ecc028822d1afd964d873ee14a1c82242bdbdf5b566b17f3a5339d938574c106"
   },
   "sc-fingerstyle-electric-bass": {
     "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
@@ -534,7 +542,8 @@
     "program": 70,
     "preset": "Bassoon",
     "auditionSha256": "c339f2b1db1bf2e4aff00dda8d5fe416fedd55e41e234d9af6c72d164f719217",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 18.396141,
     "name": "巴松管",
     "names": {
       "zh": "巴松管",
@@ -542,7 +551,7 @@
     },
     "uniquePCMCount": 20,
     "choice": "generaluser",
-    "contentId": "node-b0409a9f3efe97872181b723aacef1d02274546ab648d03dc9a1b4348c3f0e7b"
+    "contentId": "node-83f3346668326ea2dd8048e2154e3a5df38524a29c7a53f33869a5984376dd09"
   },
   "sc-tenor-saxophone": {
     "source": "S. Christian Collins · GeneralUser GS 2.0.3 · Tenor Sax",
@@ -553,7 +562,8 @@
     "program": 66,
     "preset": "Tenor Sax",
     "auditionSha256": "aeb12ce084a90ca054a793a5dcbc89a23ec243058541bd18503eea23acb7f8e1",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 24.717569,
     "name": "次中音萨克斯",
     "names": {
       "zh": "次中音萨克斯",
@@ -561,7 +571,7 @@
     },
     "uniquePCMCount": 16,
     "choice": "generaluser",
-    "contentId": "node-65b6f0a3b4046869de35b4e1b1058b0453710e2f6ac50dbdfb47c1727b822b97"
+    "contentId": "node-5c3d1c0badeb8acf1d48c2723f3d0b9ea3e70d3df7e0d4c3b5a282b8935ce731"
   },
   "sc-trumpet": {
     "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
@@ -635,7 +645,8 @@
     "program": 58,
     "preset": "Tuba",
     "auditionSha256": "cff073b2f247e8a880f6e789231f9dc75421ee889db13439f3b57d1e6a87a27b",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 23.59973,
     "name": "大号",
     "names": {
       "zh": "大号",
@@ -643,7 +654,7 @@
     },
     "uniquePCMCount": 11,
     "choice": "generaluser",
-    "contentId": "node-465c2a8eac591b85d3ae88dc0fd4c32fb7a1b90a93df5ad0fb4fab0e0145b565"
+    "contentId": "node-ad45fa8aa37ff4a7c561a2109794c11507eec81d3964f45bab03fd468af4f08c"
   },
   "sc-cornet": {
     "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
@@ -681,11 +692,11 @@
     "sourceIds": [
       "guzheng"
     ],
-    "modifications": "Unmodified real-world single-note recordings, attributed original hashes. Instrument mappings and read-only playback gestures are separate; sharing only includes original audio plus the mapping.",
+    "modifications": "Unmodified real-world single-note recordings, attributed original hashes. Instrument mappings and read-only playback gestures are separate; sharing only includes original audio plus the mapping. The default voice gain matches the approved web audition (+8.08 dB relative to the original dry take).",
     "sampleAssetCount": 45,
     "uniquePCMCount": 45,
     "choice": "special",
-    "contentId": "node-cc37f763b3237c99e0d8fa08bdd59eb5a8e418b85107200bd2afe9b243b2f0f8"
+    "contentId": "node-8e4793009456834d9b3e068bc2db20b5b1238acb2a7e4a000f5504207c113011"
   },
   "sc-pipa": {
     "source": "Yuancheng Wang, Yuyang Jing, Wei Wei, Dorian Cazau, Olivier Adam, Qiao Wang · PipaSet preview v1: A multimodal dataset for AMT and EA tasks dedicated to Chinese music instrument Pipa · https://doi.org/10.5281/zenodo.6760047",
@@ -822,7 +833,8 @@
     "program": 12,
     "preset": "Marimba",
     "auditionSha256": "c0aa26017a7f3d6bfbf9bfc4428bea36b06baf23d1db7f4eb42bd4831a90665e",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 20.324701,
     "name": "马林巴",
     "names": {
       "zh": "马林巴",
@@ -830,7 +842,7 @@
     },
     "uniquePCMCount": 10,
     "choice": "generaluser",
-    "contentId": "node-5874a24f284271cbc6eee9d20ce5f44adbd018eedfb568939a73230a07d13fe2"
+    "contentId": "node-9336a64ba0b3d6812a4a785c4d847c9c5cb20eece898be266b8a84d97a4b79c3"
   },
   "sc-glockenspiel": {
     "source": "S. Christian Collins · GeneralUser GS 2.0.3 · Glockenspiel",
@@ -841,7 +853,8 @@
     "program": 9,
     "preset": "Glockenspiel",
     "auditionSha256": "d2425d416cd8caa0ce8c8dce2997e01e657928a3c9e5c1a2c73e5c5e25910efe",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 27.248578,
     "name": "钟琴",
     "names": {
       "zh": "钟琴",
@@ -849,7 +862,7 @@
     },
     "uniquePCMCount": 1,
     "choice": "generaluser",
-    "contentId": "node-ab97dc74ca5ca34ed5b0b26e37f712c85615385369f3be121747921441c043ef"
+    "contentId": "node-093712fcb3554f37a92f578c9d06df8bd5caa79db6e6d73857140f6d38b23233"
   },
   "sc-vibraphone": {
     "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
@@ -903,7 +916,8 @@
     "program": 108,
     "preset": "Kalimba",
     "auditionSha256": "14ab592abc5b64dfb6de9a4e0306fbd8a569d12d1cec3a8437de81f9eac5a590",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 20.145555,
     "name": "拇指琴",
     "names": {
       "zh": "拇指琴",
@@ -911,7 +925,7 @@
     },
     "uniquePCMCount": 3,
     "choice": "generaluser",
-    "contentId": "node-5130041b5ed4e6a0ff19411519449135128e2303d043ef9f69692276d5a2f5de"
+    "contentId": "node-dc6cdda26bd33675662a5a70ffae3101e11ce2d511dd4d652ddb1cec7ed0d993"
   },
   "sc-electronic-drum-kit": {
     "source": "S. Christian Collins · GeneralUser GS 2.0.3 · 808/909",
@@ -922,7 +936,8 @@
     "program": 25,
     "preset": "808/909",
     "auditionSha256": "8b6da9a98e77e5f04922825d92a65cbc56da10c1a9927c460680221ab3f6b154",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 15.195744,
     "name": "电子鼓组",
     "names": {
       "zh": "电子鼓组",
@@ -930,7 +945,7 @@
     },
     "uniquePCMCount": 63,
     "choice": "generaluser",
-    "contentId": "node-3d587290b1fd4add4d4bcbe807f20847cbcb37fa61b2eedb5f6498424221b89f"
+    "contentId": "node-0eff98fa6fbb43b21b696f0a584dc3a861b9299d04710dba3320dd2387520a7e"
   },
   "sc-chiptune-drum-kit": {
     "source": "Momo Sound Forge; original NES noise channel synthesis. https://www.nesdev.org/wiki/APU_Noise",
@@ -1029,7 +1044,8 @@
     "program": 80,
     "preset": "Square Lead",
     "auditionSha256": "6b9f0d633e55f58247997e18a6f5542e7dba0d0a75c1196089ac02d174911a26",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 24.462883,
     "name": "方波主奏",
     "names": {
       "zh": "方波主奏",
@@ -1037,7 +1053,7 @@
     },
     "uniquePCMCount": 16,
     "choice": "generaluser",
-    "contentId": "node-bc3a0ef46a37167755222f4aa927a3570275ad71fcf6651bc8439bf070142deb"
+    "contentId": "node-5c528eaf5a244aa1016b0386f2e60d4c9cea213a8d076c2fdfc5d377e95e30c9"
   },
   "sc-saw-lead": {
     "source": "MomoSoundForge · SuperCollider procedural collection",
@@ -1086,7 +1102,8 @@
     "program": 85,
     "preset": "Solo Vox",
     "auditionSha256": "ac051ae89408f37aa3ae1c0b2ddcb255ac3b53fe2f184381e33734eb435ae998",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 19.97909,
     "name": "元音主奏",
     "names": {
       "zh": "元音主奏",
@@ -1094,7 +1111,7 @@
     },
     "uniquePCMCount": 7,
     "choice": "generaluser",
-    "contentId": "node-5d0fc71c7f3b07d0d5e69666ba7839ab180783a0f9825c7ebe69ef600bc974aa"
+    "contentId": "node-ec7bf5c040dc62af04bc949d58d436a8e614e97b183a354757ce2953a86e3944"
   },
   "sc-warm-string-pad": {
     "source": "MomoSoundForge · SuperCollider procedural collection",
@@ -1122,7 +1139,8 @@
     "program": 89,
     "preset": "Solar Wind",
     "auditionSha256": "00e843f8fb759e16256294ac4a4233436c3408d72f2cb356cf9180ff6894cf20",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 34.511526,
     "name": "气流铺底",
     "names": {
       "zh": "气流铺底",
@@ -1130,7 +1148,7 @@
     },
     "uniquePCMCount": 3,
     "choice": "generaluser",
-    "contentId": "node-dee7d6f27cab79f05e944133f9a885082691e15ace3fa65a0269288b1c72fc84"
+    "contentId": "node-15825009c2ff3e405da69ca602e55471d846ff700443981bc31cad116f00147c"
   },
   "sc-glass-pad": {
     "source": "S. Christian Collins · GeneralUser GS 2.0.3 · Bowed Glass",
@@ -1141,7 +1159,8 @@
     "program": 92,
     "preset": "Bowed Glass",
     "auditionSha256": "4598af9f795db974f9fa7732304da0ec8416c20c6339b527f90478e0b5f15047",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 24.014198,
     "name": "玻璃音垫",
     "names": {
       "zh": "玻璃音垫",
@@ -1149,7 +1168,7 @@
     },
     "uniquePCMCount": 8,
     "choice": "generaluser",
-    "contentId": "node-3df44830b4f62f530d51028d01b08083d8d2016f2a0e9455632b9d1c6f8ace4d"
+    "contentId": "node-1b7232eb27d0d1477226233a80be61008f128875c375abd807e0cf0ed5622231"
   },
   "sc-slow-sweep-pad": {
     "source": "MomoSoundForge · SuperCollider procedural collection",
@@ -1219,7 +1238,8 @@
     "program": 114,
     "preset": "Steel Drums",
     "auditionSha256": "53be69dc24f59412ce68406ef0867a7d4005383529229fb6b99502753c9fa937",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 27.04451,
     "name": "合成钢鼓",
     "names": {
       "zh": "合成钢鼓",
@@ -1227,7 +1247,7 @@
     },
     "uniquePCMCount": 2,
     "choice": "generaluser",
-    "contentId": "node-85f7d61db9843d0ee5fc09bbed24dd298a55afef066831b5c5a9465468dc9b28"
+    "contentId": "node-a24df2cc37d521b41d734b144e663ba729ee223adc41160f2460246cf7df94f5"
   },
   "sc-wind-chime-keys": {
     "source": "S. Christian Collins · GeneralUser GS 2.0.3 · Synth Chime",
@@ -1238,7 +1258,8 @@
     "program": 98,
     "preset": "Synth Chime",
     "auditionSha256": "1d8a22c81d77c948657b82d2cdaf6c4bb63dece3954f23b6c13848210f141bd8",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 30.840511,
     "name": "风铃键盘",
     "names": {
       "zh": "风铃键盘",
@@ -1246,7 +1267,7 @@
     },
     "uniquePCMCount": 3,
     "choice": "generaluser",
-    "contentId": "node-c9430db02943f236048c5afcd55b594cbf14444527dfff9befae4699fc3a548e"
+    "contentId": "node-02bece41d894a367d02bdfabb15e37a75facb7330a4d7ff726aae9338383f2f3"
   },
   "sc-wordless-choir": {
     "source": "S. Christian Collins · GeneralUser GS 2.0.3 · Concert Choir",
@@ -1257,7 +1278,8 @@
     "program": 52,
     "preset": "Concert Choir",
     "auditionSha256": "a1c9895ff744e9be09b0259f327477226752952aafa060f0be7250988770ce50",
-    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered.",
+    "modifications": "Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.",
+    "presentationGainDb": 25.512801,
     "name": "无词合唱",
     "names": {
       "zh": "无词合唱",
@@ -1265,6 +1287,6 @@
     },
     "uniquePCMCount": 12,
     "choice": "generaluser",
-    "contentId": "node-294c1bec9e779fe9b1186f9d52edc433ad5fa52f0686b4bc4f27a546c272decb"
+    "contentId": "node-3dbc7fe036a76c2fff38542c0dc6e4085beae88eeb6be32b272973f70cdfe07f"
   }
 }

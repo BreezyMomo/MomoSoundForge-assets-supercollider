@@ -38,7 +38,7 @@ const sources={
   'triangle-keys':['Momo Sound Forge; original NES triangle sequencer synthesis.','https://www.nesdev.org/wiki/APU_Triangle','Project synthesis','The approved 32-step 16-level algorithm rendered per key at four times the sample rate. Phase-aligned sustain loops allow arbitrary held notes.'],
   'glide-whistle':['Momo Sound Forge; original sine oscillator following the G-Funk Whistle Lead method.','https://patchpad.uk/patch/g-funk-whistle-lead/','Project synthesis','Editable SynthDef; 35 ms exponential pitch glide between adjacent notes, delayed 5.7 Hz vibrato.'],
   'rhythmic-gate-keys':['Momo Sound Forge; original three-oscillator stereo saw voice.','https://github.com/BreezyMomo/MomoSoundForge-assets-supercollider','Project synthesis','Editable SynthDef; three saw oscillators at -10/0/+9 cents with stereo panning and a 650 ms filter opening.'],
-  'guzheng':['Dichucheng Li et al., GZ_IsoTech; real recording subset, CCMUSIC Database.','https://huggingface.co/datasets/ccmusic-database/GZ_IsoTech','CC-BY-NC-ND-4.0','Unmodified real-world single-note recordings, attributed original hashes. Instrument mappings and read-only playback gestures are separate; sharing only includes original audio plus the mapping.']
+  'guzheng':['Dichucheng Li et al., GZ_IsoTech; real recording subset, CCMUSIC Database.','https://huggingface.co/datasets/ccmusic-database/GZ_IsoTech','CC-BY-NC-ND-4.0','Unmodified real-world single-note recordings, attributed original hashes. Instrument mappings and read-only playback gestures are separate; sharing only includes original audio plus the mapping. The default voice gain matches the approved web audition (+8.08 dB relative to the original dry take).']
 };
 const licenseUrl={'CC-BY-4.0':'https://creativecommons.org/licenses/by/4.0/','CC-BY-NC-4.0':'https://creativecommons.org/licenses/by-nc/4.0/','CC0-1.0':'https://creativecommons.org/publicdomain/zero/1.0/','CC-BY-NC-ND-4.0':'https://creativecommons.org/licenses/by-nc-nd/4.0/'};
 const slugList=Object.keys(sources).filter(k=>k!=='guzheng'||guzhengPath);
@@ -74,7 +74,8 @@ try{
       for(const a of Object.values(d.assets)) provenance[a.reference.audioId]={url,license,asset:a.id,method:changes,projectSHA256:hash(file)};
     } else if(slug==='guzheng') {
       const g=await json(join(guzhengPath,'instrument.json'));
-      i.regions=g.regions;i.articulationNames=g.articulationNames;d.assets={};
+      i.regions=g.regions.map(r=>({...r,gainDb:r.gainDb+levels.guzheng.gainDb}));
+      i.articulationNames=g.articulationNames;d.assets={};
       for(const item of g.assets) await inputAsset(d.assets,item.id,await readFile(join(guzhengPath,item.id+'.msa')),item);
     } else if(slug==='glide-whistle'||slug==='rhythmic-gate-keys') {
       const source=(await readFile(new URL(slug==='glide-whistle'?'./whistle.scd':'./wide-saw.scd',import.meta.url),'utf8')).trim();
