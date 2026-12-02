@@ -1,0 +1,1163 @@
+{
+  "entries": [
+    {
+      "id": "sc-minidizi-bass",
+      "slug": "bass",
+      "program": 5,
+      "preset": "DiZi_Bass_1",
+      "names": {
+        "zh": "低音笛",
+        "en": "Bass Dizi"
+      },
+      "nativeRange": [
+        52,
+        76
+      ],
+      "playableRange": [
+        52,
+        77
+      ],
+      "auditionTrimDb": 0.7150011169625259,
+      "gainsDb": {
+        "65": 7.387493948829709,
+        "68": 5.413661833227129,
+        "70": 3.895319646401089,
+        "72": 0.771869951399517,
+        "75": -0.8976021239890789,
+        "77": -3.363251705086459,
+        "63": 7.91025148415528
+      },
+      "measuredRoots": {
+        "52": {
+          "audioId": "audio-4f83df3078151d9ed510ddbdfa36c64ca7660803a2b3713da1d5f5cd57682317",
+          "loopSimilarity": 0.99569,
+          "releaseSeconds": 0.04472,
+          "peak": 0.127221
+        },
+        "53": {
+          "audioId": "audio-cfc73006d65b9d2712e98d92c666400f49ad9730acb937b5a89ef62d962ede91",
+          "loopSimilarity": 0.99524,
+          "releaseSeconds": 0.04472,
+          "peak": 0.134299
+        },
+        "54": {
+          "audioId": "audio-bf5c0010cf1ed22fc537c5cab7b60511d608d28cee2516d6213f3d4eaf2e3990",
+          "loopSimilarity": 0.9932,
+          "releaseSeconds": 0.04472,
+          "peak": 0.141582
+        },
+        "55": {
+          "audioId": "audio-88ce4291a82b61f093a04dc649cc0afba7436bdd2bc224e614efcee4f05534a6",
+          "loopSimilarity": 0.99387,
+          "releaseSeconds": 0.04472,
+          "peak": 0.149157
+        },
+        "56": {
+          "audioId": "audio-feaf47cfea7e89b09f59105404893bf33c7ce72f51d911d877560684e524d811",
+          "loopSimilarity": 0.9949,
+          "releaseSeconds": 0.04472,
+          "peak": 0.156979
+        },
+        "57": {
+          "audioId": "audio-ffa4adb5c8b7a494264d172352df95a750a2825339892bbdc62348982f70d431",
+          "loopSimilarity": 0.99482,
+          "releaseSeconds": 0.04472,
+          "peak": 0.16489
+        },
+        "58": {
+          "audioId": "audio-fcc92f10621dee8644617d568ad2748c7ee63b24ea0fcbbaa3a56aeaebd1d98b",
+          "loopSimilarity": 0.99591,
+          "releaseSeconds": 0.04472,
+          "peak": 0.172957
+        },
+        "59": {
+          "audioId": "audio-15fccec6d22681181e1f65607647b7bfe75cef1b31ed320fa9811987a84ccf47",
+          "loopSimilarity": 0.99571,
+          "releaseSeconds": 0.04472,
+          "peak": 0.181104
+        },
+        "60": {
+          "audioId": "audio-fe257e3906717e22cc8c7cc11b925283cb7f51576e747df3f53ca55b4bf99d6f",
+          "loopSimilarity": 0.99545,
+          "releaseSeconds": 0.04472,
+          "peak": 0.18953
+        },
+        "61": {
+          "audioId": "audio-d89668e780f6fd2979895d739da2e93b0ed9d498444c90f20c05f72447e3c276",
+          "loopSimilarity": 0.9947,
+          "releaseSeconds": 0.04472,
+          "peak": 0.197968
+        },
+        "62": {
+          "audioId": "audio-2268b098ff98cdedc9098754e6c58ef81179c840a0174ca512fb8706f4779970",
+          "loopSimilarity": 0.9915,
+          "releaseSeconds": 0.04472,
+          "peak": 0.206234
+        },
+        "63": {
+          "audioId": "audio-9632ff107d2bf2a7d13a3dfa0a5dae8c07c940ade83e7daa03895be78a5ed294",
+          "loopSimilarity": 0.98805,
+          "releaseSeconds": 0.04472,
+          "peak": 0.214698
+        },
+        "64": {
+          "audioId": "audio-e2b131b2fc77caf1d27c545e283f8cfae53b4a7e3b54fe79051f05289ec67f99",
+          "loopSimilarity": 0.98254,
+          "releaseSeconds": 0.04472,
+          "peak": 0.223159
+        },
+        "65": {
+          "audioId": "audio-647f61b4fb393dc441be5306c04bd73874bd4867f9c9d6be866fca49b3fd875a",
+          "loopSimilarity": 0.98449,
+          "releaseSeconds": 0.04472,
+          "peak": 0.232105
+        },
+        "66": {
+          "audioId": "audio-e5b19449448a07a75ccb142db5bf2f468ea3c6f832f2e55b87b05301a8d55812",
+          "loopSimilarity": 0.98435,
+          "releaseSeconds": 0.04472,
+          "peak": 0.240602
+        },
+        "67": {
+          "audioId": "audio-33ababa07096594358e5fb1f33816e65603ac28eeb79a07f0b0b0cdbb3dff2ea",
+          "loopSimilarity": 0.97527,
+          "releaseSeconds": 0.04472,
+          "peak": 0.248729
+        },
+        "68": {
+          "audioId": "audio-fb49adb1cf9bfd7c2533f1d0789acc8fd91f7b500723fbf5b1dc4e579e6a02f3",
+          "loopSimilarity": 0.97557,
+          "releaseSeconds": 0.04472,
+          "peak": 0.257175
+        },
+        "69": {
+          "audioId": "audio-08dee5adc7eed92f32061eaee42fa7c45b6c0a94445a8d26e69c227e32d9d9a4",
+          "loopSimilarity": 0.97075,
+          "releaseSeconds": 0.04472,
+          "peak": 0.26532
+        },
+        "70": {
+          "audioId": "audio-0096f9f925c6568d755be146bf99df2957ef216d83a6329b4514aa92e7b727a2",
+          "loopSimilarity": 0.97485,
+          "releaseSeconds": 0.04472,
+          "peak": 0.273011
+        },
+        "71": {
+          "audioId": "audio-816d6abc2915660d382782b4a27e70a32356ef5b075de37d42f8db4df7f07823",
+          "loopSimilarity": 0.995,
+          "releaseSeconds": 0.04472,
+          "peak": 0.280626
+        },
+        "72": {
+          "audioId": "audio-7d41477252bfae307c694dca9f2aac61acf7e45d6d8a49ca7f16ca6b0613b122",
+          "loopSimilarity": 0.99173,
+          "releaseSeconds": 0.04472,
+          "peak": 0.288315
+        },
+        "73": {
+          "audioId": "audio-3a86ebd9c5da7ece5fe9a8438fdf94d502c81e7e95b3102534c0622e0b1b0b25",
+          "loopSimilarity": 0.99492,
+          "releaseSeconds": 0.04472,
+          "peak": 0.295276
+        },
+        "74": {
+          "audioId": "audio-ad3c87123ab06e24222cec6937bf39468f8aa8fdcb6043e9636b04ea2e68c844",
+          "loopSimilarity": 0.99261,
+          "releaseSeconds": 0.04472,
+          "peak": 0.300676
+        },
+        "75": {
+          "audioId": "audio-f1aa517f66861361f5201169479a95f6162a93f3bb0166b16df4a3a82bbd9420",
+          "loopSimilarity": 0.98781,
+          "releaseSeconds": 0.04472,
+          "peak": 0.308166
+        },
+        "76": {
+          "audioId": "audio-e209e26147bce367213f8103614bfcce0bbcaea25e34bb010c9d2bc15c12d627",
+          "loopSimilarity": 0.98178,
+          "releaseSeconds": 0.04472,
+          "peak": 0.311975
+        },
+        "77": {
+          "audioId": "audio-436b8de354cf0afea7f7f45fe23d73b205ff62dc31a7f53259f8afa910d50b59",
+          "loopSimilarity": 0.97888,
+          "releaseSeconds": 0.04472,
+          "peak": 0.318027
+        }
+      }
+    },
+    {
+      "id": "sc-minidizi-tenor1",
+      "slug": "tenor1",
+      "program": 0,
+      "preset": "DiZi_Tenor_1",
+      "names": {
+        "zh": "中音笛 1",
+        "en": "Tenor Dizi 1"
+      },
+      "nativeRange": [
+        69,
+        98
+      ],
+      "playableRange": [
+        63,
+        98
+      ],
+      "auditionTrimDb": -0.5526609398871507,
+      "gainsDb": {
+        "77": 0.6602657944623331,
+        "75": 3.8989322129835315,
+        "72": 4.761238209289125,
+        "70": 7.157263459487194,
+        "68": 8.784932003785684,
+        "65": 8.997575179616856,
+        "63": 9.436630203135426
+      },
+      "measuredRoots": {
+        "69": {
+          "audioId": "audio-c1cdf9f4f6c127fa807254b8965cc77e42044618d00ed95bb6a2c438c245437b",
+          "loopSimilarity": 0.97765,
+          "releaseSeconds": 0.05646,
+          "peak": 0.21661
+        },
+        "70": {
+          "audioId": "audio-8978ce59d915604277d2830d99ff590696c7aa97c35710ce88e9cb80a08ec63e",
+          "loopSimilarity": 0.98857,
+          "releaseSeconds": 0.05646,
+          "peak": 0.227861
+        },
+        "71": {
+          "audioId": "audio-bccfd36a05d0edffb719de62338f0fc2422de61cbe7f4524fe537c34ba8b462a",
+          "loopSimilarity": 0.97295,
+          "releaseSeconds": 0.05646,
+          "peak": 0.232011
+        },
+        "72": {
+          "audioId": "audio-c80ffffce4dd55288b3465414139565dac0dcccde35770449269ae80abf6d988",
+          "loopSimilarity": 0.97705,
+          "releaseSeconds": 0.05646,
+          "peak": 0.239173
+        },
+        "73": {
+          "audioId": "audio-25efa8f5666f185131ede02c5537f5b01f148f14bf34f49a937c5938e48b6d37",
+          "loopSimilarity": 0.97293,
+          "releaseSeconds": 0.05646,
+          "peak": 0.247463
+        },
+        "74": {
+          "audioId": "audio-d00852b5e5b4122ef17834ed6c838bf728aaafec0c7908c5babe18c9d3c246c5",
+          "loopSimilarity": 0.97532,
+          "releaseSeconds": 0.05646,
+          "peak": 0.253596
+        },
+        "75": {
+          "audioId": "audio-c350bd963fc113acee28eda0bfef542579ec7561c3d015c1c6628fb85b9f554a",
+          "loopSimilarity": 0.97858,
+          "releaseSeconds": 0.05646,
+          "peak": 0.259458
+        },
+        "76": {
+          "audioId": "audio-2461bcb23b41d615ab0fcd95ab46302eaf53c960b298f7fd790ce697c118d982",
+          "loopSimilarity": 0.97515,
+          "releaseSeconds": 0.05646,
+          "peak": 0.263867
+        },
+        "77": {
+          "audioId": "audio-5b8d548e2b7b718ee31acc63dcb48a1d6bc617ac1cbb0187531fdd7d45309ae9",
+          "loopSimilarity": 0.97708,
+          "releaseSeconds": 0.05646,
+          "peak": 0.262075
+        },
+        "78": {
+          "audioId": "audio-745d338c4435159df37aa4330c3bbdfdf38f68f1e3b185beb3eb76bc31ee4736",
+          "loopSimilarity": 0.97723,
+          "releaseSeconds": 0.05646,
+          "peak": 0.266087
+        },
+        "79": {
+          "audioId": "audio-a9ba8f7b45d9cf40ac712820efc007ee373d56722693319d27854f5c7666ba55",
+          "loopSimilarity": 0.97204,
+          "releaseSeconds": 0.05646,
+          "peak": 0.280438
+        },
+        "80": {
+          "audioId": "audio-9f8dd7fbe41b4a3a72556073117bb1c13bf06bbb88f18ee6bef439408e71e1da",
+          "loopSimilarity": 0.98037,
+          "releaseSeconds": 0.05646,
+          "peak": 0.328469
+        },
+        "81": {
+          "audioId": "audio-c1f8708c572130e517f06286af1aec5797a07142b10139fb3f6b8cf357556c23",
+          "loopSimilarity": 0.9752,
+          "releaseSeconds": 0.05646,
+          "peak": 0.334755
+        },
+        "82": {
+          "audioId": "audio-0898ffb44b357ad40f15abd1cb793e8830b6600f0323c6bfcedeee12b97352d2",
+          "loopSimilarity": 0.98658,
+          "releaseSeconds": 0.05646,
+          "peak": 0.341751
+        },
+        "83": {
+          "audioId": "audio-6e8ca348790f402dad3d997fc47ad5e137fe6ea4cdc9292a383f0af61051ae6c",
+          "loopSimilarity": 0.98768,
+          "releaseSeconds": 0.05646,
+          "peak": 0.350127
+        },
+        "84": {
+          "audioId": "audio-62959f394b2e7e3f125f555465151a1f787d15465a6055faf13989ef7ce835f2",
+          "loopSimilarity": 0.98704,
+          "releaseSeconds": 0.05646,
+          "peak": 0.357267
+        },
+        "85": {
+          "audioId": "audio-43896ac3d15c531f673a2905590f86dfcd24b3d1f1a6ff5f494b0933d748f83a",
+          "loopSimilarity": 0.98418,
+          "releaseSeconds": 0.05646,
+          "peak": 0.366099
+        },
+        "86": {
+          "audioId": "audio-820fdd3f7c09e754cfa9eac66f240e2c0d9d7ede0f5249578d5d4f3184dedf91",
+          "loopSimilarity": 0.97996,
+          "releaseSeconds": 0.05646,
+          "peak": 0.365251
+        },
+        "87": {
+          "audioId": "audio-ec2eea3d1084d53d53be767086bd72113e56168fa1830569f6057ae394bab6ed",
+          "loopSimilarity": 0.98031,
+          "releaseSeconds": 0.05646,
+          "peak": 0.375361
+        },
+        "88": {
+          "audioId": "audio-376148029169875bd43489c2f8d4c70a97a1628737010946592c2b707c9b41c6",
+          "loopSimilarity": 0.9815,
+          "releaseSeconds": 0.05646,
+          "peak": 0.384417
+        },
+        "89": {
+          "audioId": "audio-31d170c96b5c446cbc7c98ee698f9968952ac9b0a498f3b2a7be653929a3a3f6",
+          "loopSimilarity": 0.98703,
+          "releaseSeconds": 0.05646,
+          "peak": 0.35116
+        },
+        "90": {
+          "audioId": "audio-5f800fcedc72eec68f263d301434b2fc8abf576f274c120f029ad54245a923cf",
+          "loopSimilarity": 0.98163,
+          "releaseSeconds": 0.05646,
+          "peak": 0.356649
+        },
+        "91": {
+          "audioId": "audio-50742f2afac481a4b5899cae35efc081b6e45987bbde9b20ea92fb147fa8bae4",
+          "loopSimilarity": 0.98057,
+          "releaseSeconds": 0.05646,
+          "peak": 0.359336
+        },
+        "92": {
+          "audioId": "audio-137fec16b6349c94faf9799d513ee47f91ea91e3a76b55af3f512cb114a18ba3",
+          "loopSimilarity": 0.98397,
+          "releaseSeconds": 0.05646,
+          "peak": 0.366549
+        },
+        "93": {
+          "audioId": "audio-08df9f771e97b33fd89fb0a0804286ba01c18323c33a5ce6388ac5a722b4d169",
+          "loopSimilarity": 0.98656,
+          "releaseSeconds": 0.05646,
+          "peak": 0.366821
+        },
+        "94": {
+          "audioId": "audio-281597d5f86662ab4ce0cc1d3e72d6d14440486aa278dd77ffad896a8af3ef54",
+          "loopSimilarity": 0.97855,
+          "releaseSeconds": 0.05646,
+          "peak": 0.374019
+        },
+        "95": {
+          "audioId": "audio-74d2366a43faa70444439c849a3b8e010d34f1a63c2e4fcfa78a8936e1356b5d",
+          "loopSimilarity": 0.97669,
+          "releaseSeconds": 0.05646,
+          "peak": 0.371837
+        },
+        "96": {
+          "audioId": "audio-fe209d109495184c4db4627b89ac899dd2757b65623c556ce13f588c844824a5",
+          "loopSimilarity": 0.98603,
+          "releaseSeconds": 0.05646,
+          "peak": 0.37141
+        },
+        "97": {
+          "audioId": "audio-e11ec7e61bf52ad763028e162dbc9f17dbe606690c4b92bb970501b690ab7672",
+          "loopSimilarity": 0.97371,
+          "releaseSeconds": 0.05646,
+          "peak": 0.371373
+        },
+        "98": {
+          "audioId": "audio-271bfa7814a905d051585b2eb1b230e6b51e013caaae236e921a28c257913eca",
+          "loopSimilarity": 0.97906,
+          "releaseSeconds": 0.05646,
+          "peak": 0.370099
+        }
+      }
+    },
+    {
+      "id": "sc-minidizi-tenor2",
+      "slug": "tenor2",
+      "program": 1,
+      "preset": "DiZi_Tenor_2",
+      "names": {
+        "zh": "中音笛 2",
+        "en": "Tenor Dizi 2"
+      },
+      "nativeRange": [
+        67,
+        96
+      ],
+      "playableRange": [
+        63,
+        96
+      ],
+      "auditionTrimDb": 0.6590449866407191,
+      "gainsDb": {
+        "77": 4.632994248232535,
+        "75": 6.804827153655918,
+        "72": 6.915561566517082,
+        "70": 9.525566078494723,
+        "68": 11.58163675073876,
+        "65": 11.68554645196868,
+        "63": 11.822117685464399
+      },
+      "measuredRoots": {
+        "67": {
+          "audioId": "audio-a459e58dd34c61b7ce65623d07116d95884852a4e3cdde35d20898d359be7cfd",
+          "loopSimilarity": 0.96943,
+          "releaseSeconds": 0.04909,
+          "peak": 0.125358
+        },
+        "68": {
+          "audioId": "audio-c22fc4c94581fc5b4d8c4e0d723eb662a2ee11bdfd2e368c46e914d6ee04abe0",
+          "loopSimilarity": 0.96623,
+          "releaseSeconds": 0.04909,
+          "peak": 0.129205
+        },
+        "69": {
+          "audioId": "audio-6ca1a39d07b116c5497a5c680daf8c274eb4b2d16df29e8844c98b7aeee2a888",
+          "loopSimilarity": 0.96516,
+          "releaseSeconds": 0.04909,
+          "peak": 0.131686
+        },
+        "70": {
+          "audioId": "audio-e1aff4741c973941ac6daf66ea25456c3ebf4334864625ca809a57402ac54995",
+          "loopSimilarity": 0.96007,
+          "releaseSeconds": 0.04909,
+          "peak": 0.135664
+        },
+        "71": {
+          "audioId": "audio-391267314c805b5376568a39b516376ba9b9337a9c432565c3fa198bc5336734",
+          "loopSimilarity": 0.97186,
+          "releaseSeconds": 0.04909,
+          "peak": 0.140285
+        },
+        "72": {
+          "audioId": "audio-6b535be2fe594b50703847eb3eb272127c309f986b620ec191037a019f366025",
+          "loopSimilarity": 0.96598,
+          "releaseSeconds": 0.04909,
+          "peak": 0.144444
+        },
+        "73": {
+          "audioId": "audio-33992bd01b9f3655f55a8c7a8ad7ad34c2ad947814c1f519a31558907e6474be",
+          "loopSimilarity": 0.96482,
+          "releaseSeconds": 0.04909,
+          "peak": 0.148164
+        },
+        "74": {
+          "audioId": "audio-200f8bf0e2c377235ea75354e3c3e6fc9f9240c38a98c3bdf409ad9f234a4949",
+          "loopSimilarity": 0.96107,
+          "releaseSeconds": 0.04909,
+          "peak": 0.150929
+        },
+        "75": {
+          "audioId": "audio-4cff72d56ad5fd2a9e3f7d42e85cf6e4353a3f22c6e2a7a3b80f75fda07abd02",
+          "loopSimilarity": 0.96894,
+          "releaseSeconds": 0.04909,
+          "peak": 0.156208
+        },
+        "76": {
+          "audioId": "audio-1499fb4714f5e504a5aa9dac16923fe2b11f0ced292d7b201da9fc1d0ebdfe31",
+          "loopSimilarity": 0.96861,
+          "releaseSeconds": 0.04909,
+          "peak": 0.160153
+        },
+        "77": {
+          "audioId": "audio-ca087bb458b1620e8231c6ee6dcf8293ad15a4f452a65755da1d9056fb0001aa",
+          "loopSimilarity": 0.9699,
+          "releaseSeconds": 0.04909,
+          "peak": 0.163279
+        },
+        "78": {
+          "audioId": "audio-c315677bd576c66988f1be396f573bf73a675444a03ae8a6701c5fa16fdc600f",
+          "loopSimilarity": 0.98915,
+          "releaseSeconds": 0.04909,
+          "peak": 0.218314
+        },
+        "79": {
+          "audioId": "audio-cc7dc47d43387db0af23d946594e6a8a67edb74b749674fb28ac5ac7ca9ed49c",
+          "loopSimilarity": 0.98693,
+          "releaseSeconds": 0.04909,
+          "peak": 0.223116
+        },
+        "80": {
+          "audioId": "audio-bc505c2b65debd0fd9daf13a0e7f26b1f4a8899c34d3a88bd5222957ebf675c1",
+          "loopSimilarity": 0.98153,
+          "releaseSeconds": 0.04909,
+          "peak": 0.22098
+        },
+        "81": {
+          "audioId": "audio-4a01808410507dcaa66aa3bbd07258bf88b6438ad9e4c26e86ed612c0d473464",
+          "loopSimilarity": 0.97404,
+          "releaseSeconds": 0.04909,
+          "peak": 0.227986
+        },
+        "82": {
+          "audioId": "audio-605096e4441a99b2835e8a4ae40335047e0070f8fb12b2e7c8bf6cd16df73523",
+          "loopSimilarity": 0.98312,
+          "releaseSeconds": 0.04909,
+          "peak": 0.228084
+        },
+        "83": {
+          "audioId": "audio-e02c7d4a8c4c8ea74109e4e57269ba930b4d85ece1b5aafd30b37ddb558ca1ee",
+          "loopSimilarity": 0.97769,
+          "releaseSeconds": 0.04909,
+          "peak": 0.234954
+        },
+        "84": {
+          "audioId": "audio-2145b1ced7276c5fa68c3e69b88717ae6ffede562b3f1939e3cc5a4ff4342ab1",
+          "loopSimilarity": 0.96698,
+          "releaseSeconds": 0.04909,
+          "peak": 0.234686
+        },
+        "85": {
+          "audioId": "audio-4cd00b9c8265415bea6f4b310e8a83833f12f9aa49584ad4c6e29724510b5fab",
+          "loopSimilarity": 0.96037,
+          "releaseSeconds": 0.04909,
+          "peak": 0.243607
+        },
+        "86": {
+          "audioId": "audio-9d0d2e280b454899ea683549287befdf30b64047ea01c1328724d104e349b356",
+          "loopSimilarity": 0.97423,
+          "releaseSeconds": 0.04909,
+          "peak": 0.312213
+        },
+        "87": {
+          "audioId": "audio-9e440c795c2a5586ea42b8d9580f0bb52d44d908abde95533a4f079099994a9f",
+          "loopSimilarity": 0.98289,
+          "releaseSeconds": 0.04909,
+          "peak": 0.315497
+        },
+        "88": {
+          "audioId": "audio-8ad0e229d37c17e9544322316849a41558f32cfc4777936984ff410d8d7548e4",
+          "loopSimilarity": 0.97538,
+          "releaseSeconds": 0.04909,
+          "peak": 0.327133
+        },
+        "89": {
+          "audioId": "audio-c7a7fb5e67f9ff3f278f9f1721c1d38a546a7059bcbe4844d033958b19ad853d",
+          "loopSimilarity": 0.96635,
+          "releaseSeconds": 0.04909,
+          "peak": 0.336957
+        },
+        "90": {
+          "audioId": "audio-c223473791b911160ea6af4164389bb5f303d77abbf4de4d000120d6ca58e58e",
+          "loopSimilarity": 0.97689,
+          "releaseSeconds": 0.04909,
+          "peak": 0.344869
+        },
+        "91": {
+          "audioId": "audio-a7b3141f3fe0acfb19813f2dc6a00fbdf52dd8d1b65f1ae0ab5fc8d98c3fd0ca",
+          "loopSimilarity": 0.97195,
+          "releaseSeconds": 0.04909,
+          "peak": 0.35093
+        },
+        "92": {
+          "audioId": "audio-64698d2b9c41d4e326619a261748e21fda1e4dee295e8b4452f55fe22cd8525e",
+          "loopSimilarity": 0.9787,
+          "releaseSeconds": 0.04909,
+          "peak": 0.355954
+        },
+        "93": {
+          "audioId": "audio-9b13dce78ee84c46744ebae36b7257de133fb05fa721dade65c68ffc8c2e98d8",
+          "loopSimilarity": 0.96748,
+          "releaseSeconds": 0.04909,
+          "peak": 0.355
+        },
+        "94": {
+          "audioId": "audio-66c0cd8228ae8390ab6689ae6259d9eaec6330a51b32c979aa4dc78b969da86e",
+          "loopSimilarity": 0.96237,
+          "releaseSeconds": 0.04909,
+          "peak": 0.339135
+        },
+        "95": {
+          "audioId": "audio-71717891d5ac45f38fabff86bb871457aa2530797de67d5abc0177f37d1856ca",
+          "loopSimilarity": 0.98683,
+          "releaseSeconds": 0.04909,
+          "peak": 0.363081
+        },
+        "96": {
+          "audioId": "audio-c95a24c583926e58e38f19675229be6f27edbb5a3d328d9bc40f1a77696b2f73",
+          "loopSimilarity": 0.97355,
+          "releaseSeconds": 0.04909,
+          "peak": 0.359856
+        }
+      }
+    },
+    {
+      "id": "sc-minidizi-treble1",
+      "slug": "treble1",
+      "program": 7,
+      "preset": "DiZi_Treble_1",
+      "names": {
+        "zh": "高音笛 1",
+        "en": "Treble Dizi 1"
+      },
+      "nativeRange": [
+        76,
+        100
+      ],
+      "playableRange": [
+        63,
+        100
+      ],
+      "auditionTrimDb": -0.8945519955050685,
+      "gainsDb": {
+        "77": 3.527654760256773,
+        "75": 6.717669856001397,
+        "72": 7.323589985326006,
+        "70": 8.87996334224557,
+        "68": 10.182812218466992,
+        "65": 10.19785840168696,
+        "63": 10.541709352346675
+      },
+      "measuredRoots": {
+        "76": {
+          "audioId": "audio-48d690ba37a1f40e1337eeba681865878a47c82be987c1ef498af46a28c1ff5b",
+          "loopSimilarity": 0.99193,
+          "releaseSeconds": 0.02678,
+          "peak": 0.169157
+        },
+        "77": {
+          "audioId": "audio-af1d9feef0ee9c3fad29ee079b94543d11bdfedb41d3b914c54932d3935090d6",
+          "loopSimilarity": 0.98861,
+          "releaseSeconds": 0.02678,
+          "peak": 0.169304
+        },
+        "78": {
+          "audioId": "audio-65af24a13bbbdfea16bd09c12f45b0e0c6412fd95b7f3a2211cdcad803195d15",
+          "loopSimilarity": 0.99282,
+          "releaseSeconds": 0.02678,
+          "peak": 0.171652
+        },
+        "79": {
+          "audioId": "audio-66e6b9be2172a94727eb01c65aa9d21d6f10902d5b3a9ee4b605219e74b331e6",
+          "loopSimilarity": 0.98559,
+          "releaseSeconds": 0.02678,
+          "peak": 0.174367
+        },
+        "80": {
+          "audioId": "audio-996feabcad4ea585bb0308d4ced86881095f8a077f72d6c8424fc7d60e8af25a",
+          "loopSimilarity": 0.98846,
+          "releaseSeconds": 0.02678,
+          "peak": 0.174876
+        },
+        "81": {
+          "audioId": "audio-bd448e1814bad2fc08e8cc731f0255c28bd86b32391f499b38c73317f238403b",
+          "loopSimilarity": 0.98894,
+          "releaseSeconds": 0.02678,
+          "peak": 0.175306
+        },
+        "82": {
+          "audioId": "audio-b64c76c8b2247b5bce8e91f318a19de62c05a53a2e6ff3c93140dbb87e113514",
+          "loopSimilarity": 0.98996,
+          "releaseSeconds": 0.02678,
+          "peak": 0.177066
+        },
+        "83": {
+          "audioId": "audio-3f0d483e869b1bb37e325349b051dc8b0d0a48687fcb3cda89acec43841a83df",
+          "loopSimilarity": 0.99154,
+          "releaseSeconds": 0.02678,
+          "peak": 0.178927
+        },
+        "84": {
+          "audioId": "audio-79e75bb4fca0ff384015ab28d746e93c635ebe8a2f9931813576bc43a32485cc",
+          "loopSimilarity": 0.99067,
+          "releaseSeconds": 0.02678,
+          "peak": 0.178797
+        },
+        "85": {
+          "audioId": "audio-6277290684f2b5210429f4e1eecf9c5aa1b198bf78ff04b78b47c956b8ff82f6",
+          "loopSimilarity": 0.99166,
+          "releaseSeconds": 0.02678,
+          "peak": 0.176498
+        },
+        "86": {
+          "audioId": "audio-7a2ccf6c12f0e91a472b1f02879feeeca7755b849d9b370107a9bfc6a23ff0b2",
+          "loopSimilarity": 0.99213,
+          "releaseSeconds": 0.02678,
+          "peak": 0.181318
+        },
+        "87": {
+          "audioId": "audio-e997e3bf61cbdc03adb5d347532db3fbce0b7e79572d2d7cc228d64fa8d84cb3",
+          "loopSimilarity": 0.9918,
+          "releaseSeconds": 0.02678,
+          "peak": 0.179967
+        },
+        "88": {
+          "audioId": "audio-05a2797c213b7dd5739901dde9179f64721fca501fb0e1c3a1a1115503d66843",
+          "loopSimilarity": 0.98677,
+          "releaseSeconds": 0.02678,
+          "peak": 0.181392
+        },
+        "89": {
+          "audioId": "audio-65e133a690df2e6a50f9c5af57d0de5750a486437ac997e9fdc59538e72bb728",
+          "loopSimilarity": 0.9816,
+          "releaseSeconds": 0.02678,
+          "peak": 0.168471
+        },
+        "90": {
+          "audioId": "audio-cdc7de6f4c34ad8ad9383ab7ce0984f413c6f965cde91146a0b2e0e5c2f74fe9",
+          "loopSimilarity": 0.98541,
+          "releaseSeconds": 0.02678,
+          "peak": 0.169335
+        },
+        "91": {
+          "audioId": "audio-6f5e768de9633b096015364b551ead38c4ef190a65e645b3212bfbe8eeda1327",
+          "loopSimilarity": 0.98594,
+          "releaseSeconds": 0.02678,
+          "peak": 0.168562
+        },
+        "92": {
+          "audioId": "audio-edbec228d12521d244101574fa641df2aa2c4a3429ebcce4963378a1254231b0",
+          "loopSimilarity": 0.9851,
+          "releaseSeconds": 0.02678,
+          "peak": 0.170007
+        },
+        "93": {
+          "audioId": "audio-1510d5e1018682a536fffd839d27e7086407439a2a85205d9459cd6b6caae54d",
+          "loopSimilarity": 0.98039,
+          "releaseSeconds": 0.02678,
+          "peak": 0.170136
+        },
+        "94": {
+          "audioId": "audio-2c02329bc9ae4dbcbeff6d6d8aa0abd2ef61cc2a01ab0dfd595f702d6f976e8b",
+          "loopSimilarity": 0.98409,
+          "releaseSeconds": 0.02678,
+          "peak": 0.171253
+        },
+        "95": {
+          "audioId": "audio-c6d941fe173532e9a3a638f34bceff6b05d2b596feb6e170e748fe3969072dbd",
+          "loopSimilarity": 0.98026,
+          "releaseSeconds": 0.02678,
+          "peak": 0.169745
+        },
+        "96": {
+          "audioId": "audio-33d351f6cb3172251b7e7b30604876bda67a335bd857e92ffda6cc03b16cf685",
+          "loopSimilarity": 0.97512,
+          "releaseSeconds": 0.02678,
+          "peak": 0.172637
+        },
+        "97": {
+          "audioId": "audio-6a8d834445c03ab92abbe48384577249ae65ab70d9d540c46d5ad91d9b77ce4a",
+          "loopSimilarity": 0.97965,
+          "releaseSeconds": 0.02678,
+          "peak": 0.170879
+        },
+        "98": {
+          "audioId": "audio-ac5c7da02f5d79a59b7ace83b4204106a4fb59b482480c453ceb3e4b3801ce67",
+          "loopSimilarity": 0.97826,
+          "releaseSeconds": 0.02678,
+          "peak": 0.170145
+        },
+        "99": {
+          "audioId": "audio-14a420ce8a7fae7a9242be95b94389b8c8300ad447de488a10afc3ecb2a0c946",
+          "loopSimilarity": 0.97737,
+          "releaseSeconds": 0.02678,
+          "peak": 0.173348
+        },
+        "100": {
+          "audioId": "audio-3b5b0a314644b61020df185761ccf9a1e34fc480ef89b2e343e50549b4449ea9",
+          "loopSimilarity": 0.97801,
+          "releaseSeconds": 0.02678,
+          "peak": 0.171592
+        }
+      }
+    },
+    {
+      "id": "sc-minidizi-treble2",
+      "slug": "treble2",
+      "program": 8,
+      "preset": "DiZi_Treble_2",
+      "names": {
+        "zh": "高音笛 2",
+        "en": "Treble Dizi 2"
+      },
+      "nativeRange": [
+        71,
+        96
+      ],
+      "playableRange": [
+        63,
+        96
+      ],
+      "auditionTrimDb": 0.1746592591617926,
+      "gainsDb": {
+        "77": 1.6580398889465044,
+        "75": 4.853136219116227,
+        "72": 6.384071360043855,
+        "70": 8.295423719861503,
+        "68": 9.712825512497833,
+        "65": 9.458726785285739,
+        "63": 10.01143045571839
+      },
+      "measuredRoots": {
+        "71": {
+          "audioId": "audio-94fa2ef5a916491e44f1ee5c279d8399bf03e00b6afdc0c7bff454173dda3003",
+          "loopSimilarity": 0.98817,
+          "releaseSeconds": 0.0294,
+          "peak": 0.145755
+        },
+        "72": {
+          "audioId": "audio-6e26ee956e7e2d74292f1610a8029fbd424f02e185bb8f78bd843fba2fb39c47",
+          "loopSimilarity": 0.99127,
+          "releaseSeconds": 0.0294,
+          "peak": 0.149494
+        },
+        "73": {
+          "audioId": "audio-529caa778f3923229b62d6ea694edc020dec0c48067dad1dc790024babba6de7",
+          "loopSimilarity": 0.98963,
+          "releaseSeconds": 0.0294,
+          "peak": 0.156147
+        },
+        "74": {
+          "audioId": "audio-2eff0be52e88ce0051698f9169768a9b0e6283f008b1000257effab592a05505",
+          "loopSimilarity": 0.99051,
+          "releaseSeconds": 0.0294,
+          "peak": 0.162063
+        },
+        "75": {
+          "audioId": "audio-2556bb545e2495511cfafc81509d02f2f81893aaa158d11ad9e87d86afb04fd5",
+          "loopSimilarity": 0.99221,
+          "releaseSeconds": 0.0294,
+          "peak": 0.168906
+        },
+        "76": {
+          "audioId": "audio-f67d415b7aa3018dd26aec8b3a0eddfef2e3155054c13f9dc9f6605654399502",
+          "loopSimilarity": 0.99215,
+          "releaseSeconds": 0.0294,
+          "peak": 0.174293
+        },
+        "77": {
+          "audioId": "audio-5b8cae04a5c916338ddf5d73beb7f1754c14bf680e3635a9b8d260fdeb1eb2ea",
+          "loopSimilarity": 0.99025,
+          "releaseSeconds": 0.0294,
+          "peak": 0.181321
+        },
+        "78": {
+          "audioId": "audio-79dbd7c02b445f0f2530df463918579fb7b4bdc18b684f1738cab88fc8adf022",
+          "loopSimilarity": 0.98694,
+          "releaseSeconds": 0.0294,
+          "peak": 0.188243
+        },
+        "79": {
+          "audioId": "audio-7ac00fa6a51ca1004e4328ee689aa3b21ea8dbf8e6a732fd8b6498a698a8bf3a",
+          "loopSimilarity": 0.98948,
+          "releaseSeconds": 0.0294,
+          "peak": 0.195051
+        },
+        "80": {
+          "audioId": "audio-3ada3d9bf65aa1e83523f119d161dcb00a01f58420ef3146ffad4b4229612222",
+          "loopSimilarity": 0.99032,
+          "releaseSeconds": 0.0294,
+          "peak": 0.202332
+        },
+        "81": {
+          "audioId": "audio-4f3d85b51833f08a2ada77882ab9343b2ca830f896a1339f88038f4a18f370fd",
+          "loopSimilarity": 0.991,
+          "releaseSeconds": 0.0294,
+          "peak": 0.208801
+        },
+        "82": {
+          "audioId": "audio-9f629ff4481ceb276af651800dac3664443d42867883a5b4971a501b76efa25d",
+          "loopSimilarity": 0.98733,
+          "releaseSeconds": 0.0294,
+          "peak": 0.216825
+        },
+        "83": {
+          "audioId": "audio-999e22b6dbb9b4975712a79b6982a957dc9e353b20f09b502ca7ef7e2114fe24",
+          "loopSimilarity": 0.99158,
+          "releaseSeconds": 0.0294,
+          "peak": 0.222548
+        },
+        "84": {
+          "audioId": "audio-143e46cf3e811705aae8a3c1be492ca6ea4ec134f153ceb953826d4733ca8ebf",
+          "loopSimilarity": 0.9807,
+          "releaseSeconds": 0.0294,
+          "peak": 0.230244
+        },
+        "85": {
+          "audioId": "audio-7e3be3f117c5bf057f7d565a761717a1629373f9cdd2847ad5416a25897e1e04",
+          "loopSimilarity": 0.9872,
+          "releaseSeconds": 0.0294,
+          "peak": 0.240859
+        },
+        "86": {
+          "audioId": "audio-d8d51a85c6863bde86ea7435fb2bdb91c15c915294c6e2adbe7ade1966b65439",
+          "loopSimilarity": 0.9863,
+          "releaseSeconds": 0.0294,
+          "peak": 0.246962
+        },
+        "87": {
+          "audioId": "audio-81d99212d601487c0bf986f271b7e404affa340fe4989659e49c2de1db46494c",
+          "loopSimilarity": 0.97485,
+          "releaseSeconds": 0.0294,
+          "peak": 0.254662
+        },
+        "88": {
+          "audioId": "audio-3a0770d9fce5205060abe11d7804170dbe480c44a61ba1f40255ac61a87d6a31",
+          "loopSimilarity": 0.97812,
+          "releaseSeconds": 0.0294,
+          "peak": 0.264861
+        },
+        "89": {
+          "audioId": "audio-4012867e08e83b73fb129b44a282ef03bc8525bdbe699d9708580f5230954d98",
+          "loopSimilarity": 0.97698,
+          "releaseSeconds": 0.0294,
+          "peak": 0.268157
+        },
+        "90": {
+          "audioId": "audio-6cc47d4ba0f0b846d6b49667928583b3a459862655054ee4b8cebe7432f15df9",
+          "loopSimilarity": 0.9753,
+          "releaseSeconds": 0.0294,
+          "peak": 0.280921
+        },
+        "91": {
+          "audioId": "audio-083d114cdc879ce39b8f3423c1fdc279fc614f44c7228be0b88138774c281ae7",
+          "loopSimilarity": 0.9706,
+          "releaseSeconds": 0.0294,
+          "peak": 0.287765
+        },
+        "92": {
+          "audioId": "audio-2c1a30b8199c2d5132586a9814fbc93c7de5fde8520346eefdf525b459637a91",
+          "loopSimilarity": 0.98723,
+          "releaseSeconds": 0.0294,
+          "peak": 0.29031
+        },
+        "93": {
+          "audioId": "audio-9da1b2e693ec19f3b309a3d406ea3a18aa0ee008a04317f8fe34ed69835799c3",
+          "loopSimilarity": 0.97367,
+          "releaseSeconds": 0.0294,
+          "peak": 0.292218
+        },
+        "94": {
+          "audioId": "audio-62ecf6c5d08471c616c5d64114eb48e0ac6d772e17690be385b8ee1765d84c12",
+          "loopSimilarity": 0.98439,
+          "releaseSeconds": 0.0294,
+          "peak": 0.298868
+        },
+        "95": {
+          "audioId": "audio-8f335a5b3445192b30067a344dafdc502a0e151080f1c83446498671a691a28a",
+          "loopSimilarity": 0.98973,
+          "releaseSeconds": 0.0294,
+          "peak": 0.302013
+        },
+        "96": {
+          "audioId": "audio-c89b6a387f4073877c6facbf92598165e6fb041f77868588cd3bcab27805da3d",
+          "loopSimilarity": 0.98273,
+          "releaseSeconds": 0.0294,
+          "peak": 0.3089
+        }
+      }
+    },
+    {
+      "id": "sc-minidizi-xiao",
+      "slug": "xiao",
+      "program": 6,
+      "preset": "DiZi_Bass_Xiao",
+      "names": {
+        "zh": "箫",
+        "en": "Xiao"
+      },
+      "nativeRange": [
+        52,
+        76
+      ],
+      "playableRange": [
+        52,
+        77
+      ],
+      "auditionTrimDb": -1.0547681975869025,
+      "gainsDb": {
+        "77": 0.3493034846283045,
+        "75": 3.784033662233057,
+        "72": 5.018176896269054,
+        "70": 8.637140438638177,
+        "68": 9.717276056680923,
+        "65": 11.537803526161902,
+        "63": 12.917837350270132
+      },
+      "measuredRoots": {
+        "52": {
+          "audioId": "audio-a63c7396496f276cd6a0ac95f3ae6346ba2b3450241c9a715e2b3051832d7fde",
+          "loopSimilarity": 0.98185,
+          "releaseSeconds": 0.02678,
+          "peak": 0.12927
+        },
+        "53": {
+          "audioId": "audio-8630477af079d8da6df81be8a65da986df3a35df8e273a105e9fb2f4130fbfdc",
+          "loopSimilarity": 0.97968,
+          "releaseSeconds": 0.02678,
+          "peak": 0.134851
+        },
+        "54": {
+          "audioId": "audio-014e6a7fbbfc9477d49a41db44b027b46d0d985c06bec0bf0554c6ac457ad7ce",
+          "loopSimilarity": 0.97852,
+          "releaseSeconds": 0.02678,
+          "peak": 0.140671
+        },
+        "55": {
+          "audioId": "audio-f457717a7367082412708d670e13b59ed4a06f756d58f0eca512a9e3d3407eb1",
+          "loopSimilarity": 0.97994,
+          "releaseSeconds": 0.02678,
+          "peak": 0.146302
+        },
+        "56": {
+          "audioId": "audio-edbdf38f88791fb23356237d0be73241981b1ffa39ce7bef5f53221087bcd677",
+          "loopSimilarity": 0.98071,
+          "releaseSeconds": 0.02678,
+          "peak": 0.151662
+        },
+        "57": {
+          "audioId": "audio-29bc44533a0a3bd635d42f83b7b13be158dbc471e134a7985c847241b9d16e0f",
+          "loopSimilarity": 0.98276,
+          "releaseSeconds": 0.02678,
+          "peak": 0.15756
+        },
+        "58": {
+          "audioId": "audio-1159198890181e0474835f6ac1af2a7308e12c06da7a927d6a84a787ec0c1efa",
+          "loopSimilarity": 0.98265,
+          "releaseSeconds": 0.02678,
+          "peak": 0.162701
+        },
+        "59": {
+          "audioId": "audio-4b48e787a803366e5ba41392caa51368954458b60314228cd96e70e045f13b79",
+          "loopSimilarity": 0.98018,
+          "releaseSeconds": 0.02678,
+          "peak": 0.168425
+        },
+        "60": {
+          "audioId": "audio-3a0cb1651892cbf0b2e8e577a3e3e636fca0e71a95f6a24060d2e7c92a9da302",
+          "loopSimilarity": 0.97818,
+          "releaseSeconds": 0.02678,
+          "peak": 0.176709
+        },
+        "61": {
+          "audioId": "audio-30009532de88b3178a0c626349ae36ec065c54fa582c2a5b7711e7bb9f46de3d",
+          "loopSimilarity": 0.97779,
+          "releaseSeconds": 0.02678,
+          "peak": 0.192665
+        },
+        "62": {
+          "audioId": "audio-e5fe7106681e16202a98aa35e427ec55be476ad1b15607eabc58d531ae30b396",
+          "loopSimilarity": 0.97864,
+          "releaseSeconds": 0.02678,
+          "peak": 0.204246
+        },
+        "63": {
+          "audioId": "audio-2c348a55a976ec31ba2bb1d03a1cd430c03af0cdbc180822fa1ba920ce886fd8",
+          "loopSimilarity": 0.97629,
+          "releaseSeconds": 0.02678,
+          "peak": 0.213486
+        },
+        "64": {
+          "audioId": "audio-3abfe6af70f0fbe1d378648413dfd1b9e98238b4933eff20ef84da55e05f209b",
+          "loopSimilarity": 0.97757,
+          "releaseSeconds": 0.02678,
+          "peak": 0.224641
+        },
+        "65": {
+          "audioId": "audio-5521f2d3e841819fc4f225594122d8bc980160a1c0bc654638bed476a4ce30ce",
+          "loopSimilarity": 0.9804,
+          "releaseSeconds": 0.02678,
+          "peak": 0.235232
+        },
+        "66": {
+          "audioId": "audio-a204b32b5f83394dcb503fd9b6ca3a1c571c65486cb635d437cf6f9143e952ad",
+          "loopSimilarity": 0.97818,
+          "releaseSeconds": 0.02678,
+          "peak": 0.242962
+        },
+        "67": {
+          "audioId": "audio-9aa37a4d0737d1b789aa259bc8ac00d881333edeadd6d9c17df5005bc26002aa",
+          "loopSimilarity": 0.97074,
+          "releaseSeconds": 0.02678,
+          "peak": 0.252469
+        },
+        "68": {
+          "audioId": "audio-8c514b8275e3f80146aae96a87e252d091f099ff23bde2cd6fc58867dc56df85",
+          "loopSimilarity": 0.97013,
+          "releaseSeconds": 0.02678,
+          "peak": 0.260367
+        },
+        "69": {
+          "audioId": "audio-43a4039372552780e8e452014f0c870fd6f40d449f4df164ec29b5e757927f64",
+          "loopSimilarity": 0.97654,
+          "releaseSeconds": 0.02678,
+          "peak": 0.269464
+        },
+        "70": {
+          "audioId": "audio-4f8dda2ee48fb11a977c466b326bc07993a3a0ade8368019167ced32f5b3dd07",
+          "loopSimilarity": 0.97213,
+          "releaseSeconds": 0.02678,
+          "peak": 0.27714
+        },
+        "71": {
+          "audioId": "audio-a5c8315a126eca6e1a891b1bf56ed4f12f97e9c03c7fa52582ba6c73b06fa8f4",
+          "loopSimilarity": 0.96544,
+          "releaseSeconds": 0.02678,
+          "peak": 0.283721
+        },
+        "72": {
+          "audioId": "audio-60e020bba05e4782dcec862750c94210f991f0101f145dd61f67a1dce970a551",
+          "loopSimilarity": 0.96849,
+          "releaseSeconds": 0.02678,
+          "peak": 0.291512
+        },
+        "73": {
+          "audioId": "audio-af3b941095d24038c88d77c6d25f19105d651bbe6090eb2df4bc6ee8d989e364",
+          "loopSimilarity": 0.97328,
+          "releaseSeconds": 0.02678,
+          "peak": 0.294573
+        },
+        "74": {
+          "audioId": "audio-be211e35761cc572a6ff8523cb2cb8cc6e86a74606cacda6ff00edcf36dddc33",
+          "loopSimilarity": 0.96968,
+          "releaseSeconds": 0.02678,
+          "peak": 0.30194
+        },
+        "75": {
+          "audioId": "audio-93dbfccd09a154388115fe909de72d9224d9e2747a29c84cced460a2d820099c",
+          "loopSimilarity": 0.97453,
+          "releaseSeconds": 0.02678,
+          "peak": 0.307794
+        },
+        "76": {
+          "audioId": "audio-8985261121434c0f2e3e46e75f122e87fa54486d7757a0079bcebd3e1ffd9f1b",
+          "loopSimilarity": 0.96927,
+          "releaseSeconds": 0.02678,
+          "peak": 0.312029
+        }
+      }
+    }
+  ],
+  "source": "https://www.chineekong.com/free/Mini_DiZi.rar",
+  "pluginSHA256": "add4887572813bca65c8539146aeed5c43e05040afd5fac3d2a4da353dda1310",
+  "license": "Kong Audio MINI DIZI End User License",
+  "licenseFile": "licenses/MiniDiZi.txt",
+  "sampleLibraryPermission": "not granted by bundled EULA",
+  "sampleRate": 32000,
+  "performance": "Single-line pitched wind; velocity follows the audited linear output of the preset."
+}

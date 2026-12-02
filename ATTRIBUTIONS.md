@@ -1,6 +1,6 @@
-# MomoSoundForge · 63 件乐器的音源与许可
+# MomoSoundForge · 68 件乐器的音源与许可
 
-音库 2026.12.02-2。以下列出每件乐器的出处、许可与制作方式。部分录音仅限非商业使用。
+音库 2026.12.02-3。以下列出每件乐器的出处、许可与制作方式。部分录音仅限非商业使用。
 
 [逐件许可](entry-rights.json) · [沿用录音的来源和哈希](sample-provenance.json) · [GeneralUser GS 的预设与映射](generaluser-provenance.json) · [其他候选的录音与映射](special-provenance.json)
 
@@ -499,3 +499,9 @@ S. Christian Collins · GeneralUser GS 2.0.3 · Concert Choir
 GeneralUser GS License v2.0
 
 Extracted one complete preset. Original PCM16, zones, modulation and release envelopes retained; table and sample offsets renumbered. The preset output has a fixed level calibrated against the selected same-score review and its A/B player volume.
+
+## MiniDiZi 与历史竹笛
+
+低音笛、中音笛 1、中音笛 2、高音笛 1、高音笛 2、箫来自 Kong Audio MiniDiZi。原厂许可禁止使用该插件制作免费或商业采样库。随附材料中没有额外的采样库分发授权。[原厂许可](licenses/MiniDiZi-EULA.txt) · [六款预设的制作记录](minidizi-provenance.json)
+
+原有 Bamboo Dizi 已从可选目录移除，保留历史资源图、来源与录音。

@@ -43,9 +43,9 @@ for (const item of index.audio) {
   assert.equal(item.schema, 'momo.audio-reference/v1');
   assert.equal(item.format, 'pcm');
   assert.match(item.audioId, /^audio-[a-f0-9]{64}$/);
-  assert.equal(item.file, 'audio/' + item.audioId + '.pcm.gz');
+  assert.ok(['.pcm.gz', '.pcm.bin'].some(ext => item.file === 'audio/' + item.audioId + ext));
   assert.ok(!audio.has(item.audioId), 'Duplicate audio ID ' + item.audioId);
-  const bytes = await checkedFile(item, /^audio\/audio-[a-f0-9]{64}\.pcm\.gz$/, 48 * 1024 ** 2);
+  const bytes = await checkedFile(item, /^audio\/audio-[a-f0-9]{64}\.pcm\.(?:gz|bin)$/, 48 * 1024 ** 2);
   assert.equal('audio-' + sha256(bytes), item.audioId);
   assert.equal(bytes.toString('ascii', 0, 4), 'MSA1');
   assert.ok(item.sampleRate >= 8000 && item.sampleRate <= 192000 && [1, 2].includes(item.channelCount));
@@ -59,11 +59,20 @@ for (const item of index.audio) {
 
 const entryIds = new Set();
 const usedAudio = new Set();
-for (const item of index.entries) {
+let archived = [];
+try {
+  const archive = JSON.parse(await readFile(join(directory, 'retained-graphs.json'), 'utf8'));
+  assert.equal(archive.schema, 'momo.retained-library-graphs/v1');
+  assert.ok(Array.isArray(archive.entries) && archive.entries.length <= 5000);
+  archived = archive.entries;
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
+for (const item of [...index.entries, ...archived]) {
   assert.match(item.id, /^[a-zA-Z0-9_-]+$/);
   assert.ok(!entryIds.has(item.id), 'Duplicate entry ID ' + item.id);
   entryIds.add(item.id);
-  const decoded = await checkedFile(item, /^graphs\/[a-zA-Z0-9_.-]+\.json\.gz$/, 16 * 1024 ** 2);
+  const decoded = await checkedFile(item, /^graphs\/[a-zA-Z0-9_.-]+\.json\.(?:gz|bin)$/, 16 * 1024 ** 2);
   const graph = JSON.parse(decoded);
   assert.equal(graph.schema, 'momo.resource-graph/v1');
   assert.equal(graph.renderContract, 'momo.engine/1');
@@ -100,4 +109,4 @@ for (const item of index.entries) {
   assert.equal(visited.size, Object.keys(graph.objects).length, 'Unreachable graph objects in ' + item.id);
 }
 assert.equal(usedAudio.size, audio.size, 'Unreferenced recordings in library');
-console.log('Verified %d resource graphs and %d content-addressed recordings', entryIds.size, audio.size);
+console.log('Verified %d active resource graphs, %d archived graphs and %d content-addressed recordings', index.entries.length, archived.length, audio.size);

@@ -1,5 +1,15 @@
 # MomoSoundForge SuperCollider Studio
 
+## 2026.12.02-3
+
+The fixed catalog contains 68 editable instruments and 168 synthesized effects. Six Kong Audio MiniDiZi presets join the instrument list. The previous Bamboo Dizi remains available as an archived graph with all its recording dependencies. The PCM and instrument definitions are identical to the reviewed browser catalog. [Source and preset mappings](minidizi-provenance.json) · [Original license](licenses/MiniDiZi-EULA.txt) · [Retained graph](retained-graphs.json)
+
+Kong Audio's supplied license prohibits use of MiniDiZi to create free or commercial sample libraries. No separate authorization for redistribution is documented. See the individual [source and license records](entry-rights.json).
+
+The distributable files use binary transport paths (.pcm.bin and .json.bin). Their contents remain hash-verified gzip payloads. This avoids a second HTTP decompression on servers that infer Content-Encoding from .gz. The fixed downloads and Pages checks preserve older published URLs.
+
+## 2026.12.02-2
+
 Release 2026.12.02-2 includes 63 playable instruments and 168 synthesized effects and building blocks. Of the 63 instruments, 33 retain their approved sounds, 22 use complete GeneralUser GS 2.0.3 presets, and eight use other individually reviewed sources. Each GeneralUser preset carries its default playback gain from the matched audition, so adding it to an arrangement retains its reviewed level. The bamboo dizi includes the approved high-register sustain repair. Five drum kits provide forty named pads.
 
 The working catalog lists 63 instruments. String Ensemble, Brass Ensemble, Hand Drum Kit, Erhu, Sync Lead, FM Lead, Dark Tide Pad, Starlight Pad and Synth Pluck have been removed from the picker. The 2026.12.01-1 archive retains their definitions and dependencies for projects that use them.

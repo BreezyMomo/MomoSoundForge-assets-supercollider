@@ -1,6 +1,6 @@
 {
   "name": "@momo/supercollider-library",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "private": true,
   "description": "MomoSoundForge instruments, procedural voices and versioned recording references",
   "type": "module",
@@ -16,6 +16,8 @@
     "presentation-gains.json",
     "entry-rights.json",
     "licenses/",
-    "release.json"
+    "release.json",
+    "minidizi-provenance.json",
+    "retained-graphs.json"
   ]
 }
