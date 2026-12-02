@@ -1,12 +1,18 @@
 {
   "libraryId": "momo-supercollider-studio",
-  "version": "2026.12.01-1",
-  "instruments": 72,
+  "version": "2026.12.02-1",
+  "instruments": 63,
   "synthesizedEffects": 168,
-  "mixedInstruments": 47,
-  "audioDependencies": 720,
+  "mixedInstruments": 31,
+  "audioDependencies": 857,
   "attributions": "ATTRIBUTIONS.md",
   "entryRights": "entry-rights.json",
   "sampleProvenance": "sample-provenance.json",
-  "proceduralSources": "procedural-provenance.json"
+  "proceduralSources": "procedural-provenance.json",
+  "decisions": {
+    "keep": 33,
+    "generaluser": 22,
+    "special": 8
+  },
+  "baseline": "https://breezymomo.github.io/MomoSoundForge-assets-supercollider/2026.12.01-1/"
 }

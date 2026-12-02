@@ -1,0 +1,32 @@
+{
+  "taiko-kit": {
+    "gainDb": 4.56196,
+    "auditionOption": "rwc-nagado",
+    "auditionGain": 0.803526
+  },
+  "orchestral-percussion-kit": {
+    "gainDb": 7.50054,
+    "auditionOption": "vcsl-old-snare",
+    "auditionGain": 0.595662
+  },
+  "chiptune-drum-kit": {
+    "gainDb": -20.62621,
+    "auditionOption": "nes-lfsr",
+    "auditionGain": 0.054325
+  },
+  "triangle-keys": {
+    "gainDb": -7.30455,
+    "auditionOption": "nes-stepped-triangle",
+    "auditionGain": 0.218776
+  },
+  "rhythmic-gate-keys": {
+    "gainDb": -10.52636,
+    "auditionOption": "detuned-saw-gate",
+    "auditionGain": 0.44157
+  },
+  "glide-whistle": {
+    "gainDb": -12.01874,
+    "auditionOption": "sine-glide",
+    "auditionGain": 0.177828
+  }
+}

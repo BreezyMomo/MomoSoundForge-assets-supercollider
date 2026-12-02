@@ -1,0 +1,67 @@
+{
+  "revision": "6b364638d3ce53e34b14c397df18d020859b2c23",
+  "humanSplitSHA256": "064e3946c45f0c662ec88c6cb063a7847a67e3a6340df57986c4eeab58c45bee",
+  "retained": 45,
+  "reviewed": [
+    {
+      "source": "record5_boxian58.wav",
+      "reviewedVariant": "record5_boxian58",
+      "reviewedMono32kSha256": "c146ab468686148c7b2ae1f525343f5b31957416f9cdeb051d351deeadc07f4c",
+      "runtimeRecipeReconstructedSha256": "c146ab468686148c7b2ae1f525343f5b31957416f9cdeb051d351deeadc07f4c"
+    },
+    {
+      "source": "record5_boxian107.wav",
+      "reviewedVariant": "record5_boxian107",
+      "reviewedMono32kSha256": "503a651878374be71d8f511a4f6cc7e279f25a245511d8e3d2ccbc7e80bfbfbc",
+      "runtimeRecipeReconstructedSha256": "503a651878374be71d8f511a4f6cc7e279f25a245511d8e3d2ccbc7e80bfbfbc"
+    },
+    {
+      "source": "record5_boxian62.wav",
+      "reviewedVariant": "record5_boxian62",
+      "reviewedMono32kSha256": "a20ca3c76594a5ae8964e8796b77a7a83d12f486861eb3242d469abf681ecf9c",
+      "runtimeRecipeReconstructedSha256": "a20ca3c76594a5ae8964e8796b77a7a83d12f486861eb3242d469abf681ecf9c"
+    },
+    {
+      "source": "record5_boxian139.wav",
+      "reviewedVariant": "record5_boxian139",
+      "reviewedMono32kSha256": "f302492acd76215a857956717adf50c9cf615da5db7a12b1ed423718c1304c94",
+      "runtimeRecipeReconstructedSha256": "f302492acd76215a857956717adf50c9cf615da5db7a12b1ed423718c1304c94"
+    },
+    {
+      "source": "record_chanyin11.wav",
+      "reviewedVariant": "record_chanyin11",
+      "reviewedMono32kSha256": "1f770b0f854ab70998cd7238485e66f289a9523b70c4ea234ef8d90032c86671",
+      "runtimeRecipeReconstructedSha256": "1f770b0f854ab70998cd7238485e66f289a9523b70c4ea234ef8d90032c86671"
+    },
+    {
+      "source": "record_shanghua11.wav",
+      "reviewedVariant": "record_shanghua11-n9",
+      "reviewedMono32kSha256": "10f5ae5c3e105fce98c1aca7ee24a1bec9885ccf52182338dd0448d48cc1ae2c",
+      "runtimeRecipeReconstructedSha256": "10f5ae5c3e105fce98c1aca7ee24a1bec9885ccf52182338dd0448d48cc1ae2c"
+    },
+    {
+      "source": "record5_boxian77.wav",
+      "reviewedVariant": "record5_boxian77",
+      "reviewedMono32kSha256": "4c874bd180314c57154d2ca3cddcd91c88998e1970c3d4f44eebac3c8acf4d1c",
+      "runtimeRecipeReconstructedSha256": "4c874bd180314c57154d2ca3cddcd91c88998e1970c3d4f44eebac3c8acf4d1c"
+    },
+    {
+      "source": "record_shanghua13.wav",
+      "reviewedVariant": "record_shanghua13-n11",
+      "reviewedMono32kSha256": "d830549ed1b741248d56bdecf58f0f13ef42798847d36fc1bd6d68f1648a350d",
+      "runtimeRecipeReconstructedSha256": "d830549ed1b741248d56bdecf58f0f13ef42798847d36fc1bd6d68f1648a350d"
+    },
+    {
+      "source": "record5_boxian87.wav",
+      "reviewedVariant": "record5_boxian87",
+      "reviewedMono32kSha256": "2123329c745681f066e4472c2af9173659e6b682ca5f12d2cf3935196d4aa563",
+      "runtimeRecipeReconstructedSha256": "2123329c745681f066e4472c2af9173659e6b682ca5f12d2cf3935196d4aa563"
+    },
+    {
+      "source": "record_shanghua11.wav",
+      "reviewedVariant": "record_shanghua11-n13",
+      "reviewedMono32kSha256": "71301e9d40ae9793594fe1df5f4f8db050addc153559eb9fb6bf21fb16304a7e",
+      "runtimeRecipeReconstructedSha256": "71301e9d40ae9793594fe1df5f4f8db050addc153559eb9fb6bf21fb16304a7e"
+    }
+  ]
+}

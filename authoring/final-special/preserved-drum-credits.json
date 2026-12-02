@@ -1,0 +1,42 @@
+{
+  "sc-taiko-kit": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； 已剪辑、转换和映射。",
+    "name": "太鼓组",
+    "names": {
+      "zh": "太鼓组",
+      "en": "Taiko Kit"
+    },
+    "sourceIds": [
+      "rwc"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 4,
+    "uniquePCMCount": 4
+  },
+  "sc-orchestral-percussion-kit": {
+    "source": "Masataka Goto, Stefan Balke, Meinard Müller (2026 release); Real World Computing Partnership of Japan, Music Database Sub-Working Group · RWC Instruments Database · https://doi.org/10.5281/zenodo.17170844； Versilian Studios; recorded by Sam Gossner and Simon Dalzell, sample cutting by Elan Hickler / Soundemote · VS Chamber Orchestra: Community Edition · https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "license": "CC-BY-NC-4.0 https://creativecommons.org/licenses/by-nc/4.0/； CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/； 已剪辑、转换和映射。",
+    "name": "管弦打击组",
+    "names": {
+      "zh": "管弦打击组",
+      "en": "Orchestral Percussion Kit"
+    },
+    "sourceIds": [
+      "rwc",
+      "vsco"
+    ],
+    "licenses": [
+      "CC-BY-NC-4.0",
+      "CC0-1.0"
+    ],
+    "noncommercialSamples": true,
+    "modifications": "按原录音截取单音或击件，转为 32 kHz 单声道，按乐器调整增益、调音、淡变、音域和力度映射。持续音依定义使用循环。",
+    "sampleAssetCount": 7,
+    "uniquePCMCount": 7
+  }
+}

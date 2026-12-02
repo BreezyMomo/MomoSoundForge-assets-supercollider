@@ -1,0 +1,70 @@
+{
+  "instruments": {
+    "sc-marimba": {
+      "duration": 15.402916666666666
+    },
+    "sc-tenor-saxophone": {
+      "duration": 14.36
+    },
+    "sc-distorted-electric-guitar": {
+      "duration": 4.88
+    },
+    "sc-glockenspiel": {
+      "duration": 9.444520833333334
+    },
+    "sc-kalimba": {
+      "duration": 8.243791666666667
+    },
+    "sc-electronic-drum-kit": {
+      "duration": 9.811104166666667
+    },
+    "sc-lightweight-synth-piano": {
+      "duration": 22.125
+    },
+    "sc-clavinet": {
+      "duration": 9.293020833333333
+    },
+    "sc-steel-string-guitar": {
+      "duration": 4.305
+    },
+    "sc-banjo": {
+      "duration": 16.33
+    },
+    "sc-bassoon": {
+      "duration": 10.276
+    },
+    "sc-tuba": {
+      "duration": 10.893
+    },
+    "sc-sub-bass": {
+      "duration": 8.897291666666666
+    },
+    "sc-acid-bass": {
+      "duration": 8.7191875
+    },
+    "sc-fm-bass": {
+      "duration": 3.080208333333333
+    },
+    "sc-pulse-lead": {
+      "duration": 8.837291666666667
+    },
+    "sc-vowel-lead": {
+      "duration": 8.907291666666667
+    },
+    "sc-airflow-pad": {
+      "duration": 5.4947083333333335
+    },
+    "sc-glass-pad": {
+      "duration": 5.621125
+    },
+    "sc-synth-steelpan": {
+      "duration": 8.854520833333334
+    },
+    "sc-wind-chime-keys": {
+      "duration": 9.424520833333334
+    },
+    "sc-wordless-choir": {
+      "duration": 9.783020833333333
+    }
+  }
+}

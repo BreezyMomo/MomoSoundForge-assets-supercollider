@@ -7,6 +7,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { resolve, join, dirname } from "node:path";
 import { instrumentCode } from "./instruments.mjs";
 import { drumKits, drumPerformance } from "./drumKits.mjs";
+import { unlistedInstrumentIds } from "./catalog.mjs";
 import { applyChordAction } from "./chordActions.mjs";
 import { addProfileGraph, createProfileTable, profileManifest } from "./performanceProfiles.mjs";
 import { effectCode } from "./effects.mjs";
@@ -178,6 +179,7 @@ try {
               .split("-")
               .map((x) => x[0].toUpperCase() + x.slice(1))
               .join("");
+        if (role === "instrument" && unlistedInstrumentIds.has(id)) continue;
         const recipe = recipes.get(row.en);
         let resource;
         const cue = cues[row.en];
@@ -477,6 +479,7 @@ try {
     [24, 144, 72],
   );
   assert.equal(recipes.size, 227);
+  assert.equal(index.entries.filter(entry => entry.kind === "instrument").length, 63);
   assert.equal(Object.keys(cues).length, 11);
   const parsed = parseRemoteIndex(index, indexUrl);
   const provider = createRemoteLoader(

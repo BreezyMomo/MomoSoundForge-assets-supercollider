@@ -1,7 +1,7 @@
 {
-  "tag": "2026.12.01-1",
-  "asset": "supercollider-studio-2026.12.01-1.zip",
-  "sha256": "3a0844fa4373d6dda3ed836c39aa05f4e18e5c3ed47c0308f8261957a2b1d7cd",
-  "bytes": 249932536,
-  "directory": "2026.12.01-1"
+  "tag": "2026.12.02-1",
+  "asset": "supercollider-studio-2026.12.02-1.zip",
+  "sha256": "44daa2834fd0ab767c303c684fcd26396f7d49fd2fe8a8cf62be4625880ae640",
+  "bytes": 194835225,
+  "directory": "2026.12.02-1"
 }

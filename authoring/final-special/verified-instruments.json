@@ -1,0 +1,132 @@
+{
+  "sc-bamboo-dizi": {
+    "keys": 25,
+    "regions": 3,
+    "roundTripWav": "cc8d509c1948d47ef2ec2b2b00e5085afef9b8b887c9b5487aa4e31ff668922d",
+    "rms": 0.024490391185951435,
+    "peak": 0.1081676036119461,
+    "solo": "25e4f103770eea6a3a9efb747624854ca6a8d188331ba74594f67fa9018d2b87",
+    "holds": [
+      {
+        "midi": 73,
+        "sha256": "ffbf45082ed5cd804a58fb8d01e64919616019001e7da5975903504ae3990b31"
+      },
+      {
+        "midi": 74,
+        "sha256": "227b57675b3ffc4e6c6f45d2ba97c1bc9837e49df9f79878cbc49ba22f7f6068"
+      },
+      {
+        "midi": 75,
+        "sha256": "cdf74ca9b9df258e000172b98fc5bbe87d96bbb4e8372f91910207286fea8d09"
+      },
+      {
+        "midi": 76,
+        "sha256": "89426515017f836438d83de0a271843934d898efb76bb701d36bd0d4652a9b3d"
+      },
+      {
+        "midi": 77,
+        "sha256": "06976b8b0fe042435c07898c3338cca612fe8f7ab35350da21c40ccc51556011"
+      },
+      {
+        "midi": 78,
+        "sha256": "7fecf0de76925124a5a942020435c807c867dcc5b9eafd19a52758975ffbf495"
+      },
+      {
+        "midi": 79,
+        "sha256": "7e124932a7dd1c134d4928250a4ac9dd70c4dd10938017de584fe89423da52f6"
+      },
+      {
+        "midi": 80,
+        "sha256": "6acf1209d2385b1da694317076946ad45ed46c0e1ab62384f2ac0410855fb4c4"
+      },
+      {
+        "midi": 81,
+        "sha256": "b609919cc6a05f4e7233da7555160ebd32f2917a437bef601276fbeab144bd08"
+      },
+      {
+        "midi": 82,
+        "sha256": "fd7d1c3d84998ef7dc778dd01f604f50e548214e5301c77d03db476f500f192b"
+      },
+      {
+        "midi": 83,
+        "sha256": "387265f59afbdaa7639aaa020733f814996f2b410e9e308b1a4616ba2fa2e6ec"
+      },
+      {
+        "midi": 84,
+        "sha256": "dc90731b8dc55e5170b8de4d307d636b41a0cc6584c48cd6272627645ef53ee4"
+      }
+    ]
+  },
+  "sc-taiko-kit": {
+    "keys": 8,
+    "regions": 18,
+    "roundTripWav": "9843b56b0035fc27ec86883e1b4590c882ac54de4670a9ad52ba5d509c803aa4",
+    "rms": 0.023732270300375845,
+    "peak": 0.15683110058307648,
+    "phraseRms": 0.02432451754126174,
+    "phraseWav": "53558ed5653275df8c860a54d41586ac70ae373ce4301397135ab9ace26a7444",
+    "reopenedPhraseWav": "53558ed5653275df8c860a54d41586ac70ae373ce4301397135ab9ace26a7444"
+  },
+  "sc-orchestral-percussion-kit": {
+    "keys": 8,
+    "regions": 21,
+    "roundTripWav": "77aaed9e9fceb632e9fc270170e056a57565d4247fddf91ae5a0fc77530274d6",
+    "rms": 0.026238790237811234,
+    "peak": 0.39760127663612366,
+    "phraseRms": 0.024211615342596884,
+    "phraseWav": "772589c7cd8d4b7e4ad7cc17586111232b03a73865eb9573e554d37f8fa2c043",
+    "reopenedPhraseWav": "772589c7cd8d4b7e4ad7cc17586111232b03a73865eb9573e554d37f8fa2c043"
+  },
+  "sc-chiptune-drum-kit": {
+    "keys": 8,
+    "regions": 11,
+    "roundTripWav": "db8511865871eaa9586336c26feda60f492dd5d0c414c99b39802df645acc221",
+    "rms": 0.007628527312819278,
+    "peak": 0.10433041304349899,
+    "phraseRms": 0.008038073023258338,
+    "phraseWav": "2a944a53da582b645ab9f33793aad00b211ebe7a139c17f1b78aef65de89b871",
+    "reopenedPhraseWav": "2a944a53da582b645ab9f33793aad00b211ebe7a139c17f1b78aef65de89b871"
+  },
+  "sc-triangle-keys": {
+    "keys": 61,
+    "regions": 61,
+    "roundTripWav": "9ea0f99b6a9922f460964c674527a269444debfe6c6d93edc44b25ac4f02e0d9",
+    "rms": 0.04029696640273743,
+    "peak": 0.13232344388961792,
+    "phraseRms": 0.09068329780408467,
+    "phraseWav": "995c671c2a62b120e7f8cb96cdf73eebfd748995868bfef6db80e6747589c22a",
+    "reopenedPhraseWav": "995c671c2a62b120e7f8cb96cdf73eebfd748995868bfef6db80e6747589c22a"
+  },
+  "sc-glide-whistle": {
+    "keys": 54,
+    "regions": 1,
+    "roundTripWav": "12066c92b4854450a24c4e7bb0f480717e075873403809395384b30920c8bf6a",
+    "rms": 0.030551904057135534,
+    "peak": 0.08841729909181595,
+    "phraseRms": 0.06958179276011862,
+    "phraseWav": "29ce134b5c0894b2330a25276d7ebdd819bdf0816f9500e53dc9ba4b18119111",
+    "reopenedPhraseWav": "29ce134b5c0894b2330a25276d7ebdd819bdf0816f9500e53dc9ba4b18119111"
+  },
+  "sc-rhythmic-gate-keys": {
+    "keys": 61,
+    "regions": 1,
+    "roundTripWav": "577200bf15eddcd0e7b552422d09dee96badecbe9097a9a77a5ea57cde6a7413",
+    "rms": 0.015763674837439325,
+    "peak": 0.09120817482471466,
+    "phraseRms": 0.055668255934925366,
+    "phraseWav": "4a9d24f44dc38233241ae115b7ecf68c6ade891fa1dd9a2b2642f52b11fc3c7c",
+    "reopenedPhraseWav": "4a9d24f44dc38233241ae115b7ecf68c6ade891fa1dd9a2b2642f52b11fc3c7c"
+  },
+  "sc-guzheng": {
+    "keys": 51,
+    "regions": 57,
+    "roundTripWav": "af3af3321b267d9f8d89d151ee7a6360d3c792836779b97a0618b3a7b5dc6bca",
+    "rms": 0.024809015925569874,
+    "peak": 0.31845784187316895,
+    "correlation": 0.999999999999871,
+    "errorBelowSignalDb": -126.95026963095692,
+    "max": 4.637986421585083e-7,
+    "oldSha256": "73fde3ed07d7038cc4524a3e4506cc9e53dd0f4197f4906c45811d532fc54a08",
+    "shippedSha256": "5d2d64715484bf3ff074c9d5d61ccd66bc12a901c97bf6290b34666ceee507e4"
+  }
+}

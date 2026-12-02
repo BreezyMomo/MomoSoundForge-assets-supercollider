@@ -8,6 +8,7 @@ import { gzipSync, gunzipSync } from "node:zlib";
 import { addProfileGraph, createProfileTable, profileManifest } from "./performanceProfiles.mjs";
 import { applyChordAction, chordActions } from "./chordActions.mjs";
 import { drumKits } from "./drumKits.mjs";
+import { unlistedInstrumentIds } from "./catalog.mjs";
 
 const [editorPath, proceduralPath, calibrationPath, rightsPath, outputPath, audioBase] = process.argv.slice(2);
 assert(editorPath && proceduralPath && calibrationPath && rightsPath && outputPath && audioBase, "Pass editor, procedural bundle, calibration directory, rights directory, new output directory, and versioned HTTPS audio base.");
@@ -18,12 +19,14 @@ const sha256 = data => createHash("sha256").update(data).digest("hex");
 const baseBundle = await json(proceduralPath);
 const calibration = await json(join(calibrationPath, "index.json"));
 const rights = await json(join(rightsPath, "entry-rights.json"));
-const labels = baseBundle.labels;
+const active = baseBundle.index.entries.filter(entry => !unlistedInstrumentIds.has(entry.id));
+const labels = Object.fromEntries(active.map(entry => [entry.id, baseBundle.labels[entry.id]]));
 const profiles = createProfileTable(await json(new URL("../performance-profiles.json", import.meta.url)));
 const staged = new Map(calibration.entries.map(e => [e.id, e]));
 const transfers = new Map(calibration.audio.map(a => [a.audioId, a]));
-assert.equal(staged.size, 72);
-assert.equal(baseBundle.index.entries.length, 240);
+assert.equal(staged.size, calibration.entries.length);
+assert.equal(calibration.entries.filter(entry => !unlistedInstrumentIds.has(entry.id)).length, 63);
+assert.equal(active.length, 231);
 const entries = [], files = {}, audioIds = new Set(), omitted = new Set();
 const index = { ...baseBundle.index, entries, audio: [] };
 const require = createRequire(join(editor, "package.json"));
@@ -66,6 +69,16 @@ try {
   const { audioReference } = await loader("sharedAudio");
   assert.equal(typeof audioReference, "function");
   parseRemoteIndex(calibration, "https://candidate.invalid/index.json");
+  const unlistedAudio = new Set();
+  for (const id of unlistedInstrumentIds) {
+    const entry = staged.get(id);
+    if (!entry) continue;
+    const compressed = await readFile(join(calibrationPath, entry.file));
+    assert.equal(sha256(compressed), entry.sha256);
+    const { resource } = await openResourceGraph(JSON.parse(gunzipSync(compressed)));
+    for (const asset of Object.values(resource.payload.assets))
+      if (asset.reference) unlistedAudio.add(asset.reference.audioId);
+  }
   await mkdir(output);
   await mkdir(join(output, "graphs")); await mkdir(join(output, "audio"));
 
@@ -78,7 +91,7 @@ try {
     return new Uint8Array(pcm);
   }
 
-  for (const entry of baseBundle.index.entries) {
+  for (const entry of active) {
     const file = "graphs/" + entry.id + ".json.gz";
     let compressed, result;
     if (entry.kind !== "instrument") {
@@ -115,7 +128,7 @@ try {
     entries.push(result);
   }
   for (const a of calibration.audio) {
-    if (!audioIds.has(a.audioId)) { assert(omitted.has(a.audioId), "Unexpected orphaned recording " + a.audioId); continue; }
+    if (!audioIds.has(a.audioId)) { assert(omitted.has(a.audioId) || unlistedAudio.has(a.audioId), "Unexpected orphaned recording " + a.audioId); continue; }
     assert(!omitted.has(a.audioId), a.audioId + " overlaps an excluded specimen");
     const compressed = await readFile(join(calibrationPath, a.file));
     assert.equal(compressed.length, a.bytes);

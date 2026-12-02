@@ -1,6 +1,8 @@
 # MomoSoundForge SuperCollider Studio
 
-Release 2026.12.01-1 includes 72 playable instruments and 168 synthesized effects and building blocks. The six drum kits have eight named pads each. Pitched instruments specify their supported chord-writing actions in the instrument definition.
+Release 2026.12.02-1 includes 63 playable instruments and 168 synthesized effects and building blocks. Of the 63 instruments, 33 retain their approved sounds, 22 use complete GeneralUser GS 2.0.3 presets, and eight use other individually reviewed sources. The bamboo dizi includes the approved high-register sustain repair. Five drum kits provide forty named pads.
+
+The working catalog lists 63 instruments. String Ensemble, Brass Ensemble, Hand Drum Kit, Erhu, Sync Lead, FM Lead, Dark Tide Pad, Starlight Pad and Synth Pluck have been removed from the picker. The 2026.12.01-1 archive retains their definitions and dependencies for projects that use them.
 
 The production package carries the complete resource graphs and recording transfer hashes in `bundle.json`. `bundle.audioBase` points to the fixed HTTPS release directory. The first use of a sampled instrument fetches its recordings, and portable projects can include the full dependencies. The npm package does not embed the PCM recordings.
 
@@ -8,9 +10,29 @@ The production package carries the complete resource graphs and recording transf
 
 The fixed ZIP recorded in `release.json` is a self-contained remote library. Its root contains `index.json`, `graphs/`, `audio/`, and the credits and license files. Each catalog entry identifies its complete immutable graph and every recording transfer is size- and SHA-256-checked. To mirror it, publish the extracted directory unchanged. The workflow validates the fixed release and publishes it to its versioned Pages directory.
 
-See [credits](credits.html), [source attributions](ATTRIBUTIONS.md) and [recording provenance](sample-provenance.json) for authors, edits, original sources, and license terms. This collection includes recordings limited to noncommercial uses. The guzheng uses its procedural voice; three of the hand-drum hits also use their procedural voices.
+See [instrument credits](credits.html), [recording provenance](sample-provenance.json), [GeneralUser GS mappings](generaluser-provenance.json) and [individual instrument mappings](special-provenance.json) for authors, edits, original sources and license terms. This collection includes recordings limited to noncommercial uses.
 
-## Generate and verify
+## Build the reviewed library
+
+Extract the fixed 2026.12.01-1 archive and use its [matching bundle](https://github.com/BreezyMomo/MomoSoundForge-assets-supercollider/blob/8c3662aaee38111ee8b5e35e6f9fc115c4f1c810/bundle.json) for labels and identity checks. Use the editor revision with SoundFont and sample gesture playback. GeneralUser GS 2.0.3 is pinned to source revision 684543d5e5efaef08d02be50dcda8d552478fa60. Install Python with NumPy and the Windows FluidSynth 2.6.3 DLL to reproduce the original audition hashes.
+
+```sh
+python authoring/generaluser-sf2.py --font "$FONT" --output "$GS"
+python authoring/generaluser-layout.py --directory "$GS" --base "$BASE_SITE" --engine "$FLUIDSYNTH"
+python authoring/generaluser-sf2-proof.py --directory "$GS" --original "$FONT" --engine "$FLUIDSYNTH" --takes authoring/generaluser-audition-lengths.json
+node authoring/generaluser-native-build.mjs "$EDITOR" "$BASE_SITE" "$GS"
+```
+
+Build the eight other instruments from the fixed special-authoring-inputs.zip attachment using [their authoring instructions](authoring/final-special/README.md). Then assemble both sets with the original release.
+
+```sh
+node authoring/assemble-reviewed.mjs "$BASE_SITE" "$BASE_BUNDLE" "$GS" "$SPECIAL" "$SITE" 2026.12.02-1
+node authoring/verify-pages-library.mjs "$SITE"
+node authoring/verify-calibration.mjs "$EDITOR" "$SITE"
+python authoring/package-reviewed.py "$SITE" 2026.12.02-1
+```
+
+## Earlier procedural and calibration builds
 
 Use Node 22 or newer and a MomoSoundForge checkout with its npm dependencies installed. The procedural sources are independent build inputs. Run the generator in a new output directory to avoid replacing a sampled release:
 

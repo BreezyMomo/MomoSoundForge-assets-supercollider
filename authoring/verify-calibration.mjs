@@ -17,12 +17,14 @@ try {
   const { getPerformanceEditor, getInstrumentPads } = await modules("performanceEditors");
   const { getChordAction } = await modules("instrumentActions");
   const { prepareScEngine } = await modules("supercollider/runtime");
+  const { prepareSoundFontEngine } = await modules("soundfont/runtime");
   const { renderProject, encodeWav } = await modules("engine");
   const { resourceProject } = await modules("soundResources");
   const { packProject, unpackProject } = await modules("resourcePackage");
   const { prepareProjectSamples } = await modules("prepareSamples");
   const { selectRegion } = await modules("instruments");
   await prepareScEngine(async () => Uint8Array.from(await readFile(join(editor,"node_modules/supersonic-scsynth-core/wasm/clockwork-scsynth.wasm"))).buffer);
+  await prepareSoundFontEngine(async () => Uint8Array.from(await readFile(join(editor,"src/soundfont/fluidsynth-2.6.3.wasm"))).buffer);
   const sha256 = b => createHash("sha256").update(b).digest("hex");
   const view = async (path, domain) => {
     const origin = "https://" + domain + "/index.json";
@@ -72,8 +74,8 @@ try {
       counts.candidateIdentical++;
     }
   }
-  assert.equal(counts.entries,240); assert.equal(counts.instruments,72); assert.equal(counts.roundTrips,72);
-  assert.equal(counts.actions,26); assert.equal(counts.ordinary,40); assert.equal(counts.pads,48);
-  if(candidate) assert.equal(counts.candidateIdentical,70);
+  assert.equal(counts.entries,231); assert.equal(counts.instruments,63); assert.equal(counts.roundTrips,63);
+  assert.equal(counts.actions,25); assert.equal(counts.ordinary,33); assert.equal(counts.pads,40);
+  if(candidate) assert.equal(counts.candidateIdentical,62);
   console.log(JSON.stringify(counts));
 } finally { await server.close(); }

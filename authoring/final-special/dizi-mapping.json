@@ -1,0 +1,121 @@
+{
+  "keyRange": {
+    "low": 60,
+    "high": 84
+  },
+  "regions": [
+    {
+      "id": "mapped-3",
+      "assetId": "bamboo-dizi-normal-M-67",
+      "rootMidi": 67,
+      "tuneCents": -18,
+      "articulation": "normal",
+      "roundRobin": 0,
+      "keyLow": 60,
+      "keyHigh": 68,
+      "velocityLow": 1,
+      "velocityHigh": 127,
+      "gainDb": -6.79,
+      "releaseSeconds": 0.17,
+      "playback": "gate",
+      "loop": {
+        "start": 2880,
+        "end": 12166,
+        "crossfade": 1440,
+        "verified": true
+      },
+      "envelope": {
+        "attack": 0.0003,
+        "decay": 0,
+        "sustain": 1
+      }
+    },
+    {
+      "id": "mapped-7",
+      "assetId": "bamboo-dizi-normal-M-69",
+      "rootMidi": 69,
+      "tuneCents": -27,
+      "articulation": "normal",
+      "roundRobin": 0,
+      "keyLow": 69,
+      "keyHigh": 72,
+      "velocityLow": 1,
+      "velocityHigh": 127,
+      "gainDb": -5.25,
+      "releaseSeconds": 0.17,
+      "playback": "gate",
+      "loop": {
+        "start": 2880,
+        "end": 11836,
+        "crossfade": 1440,
+        "verified": true
+      },
+      "envelope": {
+        "attack": 0.0003,
+        "decay": 0,
+        "sustain": 1
+      }
+    },
+    {
+      "id": "mapped-10",
+      "assetId": "xserra-162092-E5-solo",
+      "rootMidi": 76,
+      "tuneCents": -30,
+      "articulation": "normal",
+      "roundRobin": 0,
+      "keyLow": 73,
+      "keyHigh": 84,
+      "velocityLow": 1,
+      "velocityHigh": 127,
+      "gainDb": -3.3200000000000003,
+      "releaseSeconds": 0.17,
+      "playback": "gate",
+      "envelope": {
+        "attack": 0.0003,
+        "decay": 0,
+        "sustain": 1
+      },
+      "loop": {
+        "start": 14945,
+        "end": 52608,
+        "crossfade": 1588,
+        "verified": true
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "bamboo-dizi-normal-M-67",
+      "audioId": "audio-59f565575c19440ff9eeb01d08f4a5b011229b8e2273833c5e87905e838c0b10",
+      "source": {
+        "url": "https://freesound.org/people/xserra/sounds/162092/",
+        "license": "CC-BY-4.0",
+        "asset": "bamboo-dizi-normal-M-67",
+        "method": "Three individual note excerpts, playable pitch mapping and verified sustain loops, including the approved high register.",
+        "projectSHA256": "fdffdb36055ab62b8626360cdc13541d5527d1546186c4faa4f3b4ba025cc1e8"
+      }
+    },
+    {
+      "id": "bamboo-dizi-normal-M-69",
+      "audioId": "audio-a11abcae3c3d1a408c909825aee7f58a24974b158f726fccc41d6e2b4c15d4fc",
+      "source": {
+        "url": "https://freesound.org/people/xserra/sounds/162092/",
+        "license": "CC-BY-4.0",
+        "asset": "bamboo-dizi-normal-M-69",
+        "method": "Three individual note excerpts, playable pitch mapping and verified sustain loops, including the approved high register.",
+        "projectSHA256": "fdffdb36055ab62b8626360cdc13541d5527d1546186c4faa4f3b4ba025cc1e8"
+      }
+    },
+    {
+      "id": "xserra-162092-E5-solo",
+      "audioId": "audio-d6702f7a54bddc6145f4d88011e5bb8908766fe2333274370928551c156da4e5",
+      "source": {
+        "url": "https://freesound.org/people/xserra/sounds/162092/",
+        "license": "CC-BY-4.0",
+        "asset": "xserra-162092-E5-solo",
+        "method": "Three individual note excerpts, playable pitch mapping and verified sustain loops, including the approved high register.",
+        "projectSHA256": "fdffdb36055ab62b8626360cdc13541d5527d1546186c4faa4f3b4ba025cc1e8"
+      }
+    }
+  ]
+}

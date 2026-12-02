@@ -1,0 +1,116 @@
+{
+  "sc-taiko-kit": {
+    "source": "rwc-nagado",
+    "reviewGain": 0.803526,
+    "suggestedGainDb": 0.29999,
+    "stftCosine": 0.9994465781615527,
+    "envelopeCosine": 0.9994467492327093,
+    "referenceActiveSeconds": [
+      0.09,
+      8.18
+    ],
+    "editorActiveSeconds": [
+      0.09,
+      8.18
+    ],
+    "calibratedActiveLevelDelta95PercentDb": 0.683,
+    "reviewPlaybackLufs": -25.7,
+    "restoredEditorLufs": -25.7,
+    "loudnessDeltaLu": 0.0
+  },
+  "sc-orchestral-percussion-kit": {
+    "source": "vcsl-old-snare",
+    "reviewGain": 0.595662,
+    "suggestedGainDb": -0.0,
+    "stftCosine": 0.9988215388176817,
+    "envelopeCosine": 0.9995804889587329,
+    "referenceActiveSeconds": [
+      0.05,
+      2.84
+    ],
+    "editorActiveSeconds": [
+      0.05,
+      2.84
+    ],
+    "calibratedActiveLevelDelta95PercentDb": 0.358,
+    "reviewPlaybackLufs": -26.6,
+    "restoredEditorLufs": -26.6,
+    "loudnessDeltaLu": 0.0
+  },
+  "sc-chiptune-drum-kit": {
+    "source": "nes-lfsr",
+    "reviewGain": 0.054325,
+    "suggestedGainDb": -4e-05,
+    "stftCosine": 0.9999047554261455,
+    "envelopeCosine": 0.9999043858213884,
+    "referenceActiveSeconds": [
+      0.05,
+      3.0700000000000003
+    ],
+    "editorActiveSeconds": [
+      0.05,
+      3.0700000000000003
+    ],
+    "calibratedActiveLevelDelta95PercentDb": 0.279,
+    "reviewPlaybackLufs": -34.6,
+    "restoredEditorLufs": -34.6,
+    "loudnessDeltaLu": 0.0
+  },
+  "sc-triangle-keys": {
+    "source": "nes-stepped-triangle",
+    "reviewGain": 0.218776,
+    "suggestedGainDb": -1e-05,
+    "stftCosine": 0.9999954187299923,
+    "envelopeCosine": 0.9999997517758535,
+    "referenceActiveSeconds": [
+      0.04,
+      3.62
+    ],
+    "editorActiveSeconds": [
+      0.04,
+      3.62
+    ],
+    "calibratedActiveLevelDelta95PercentDb": 0.015,
+    "reviewPlaybackLufs": -16.9,
+    "restoredEditorLufs": -16.9,
+    "loudnessDeltaLu": 0.0
+  },
+  "sc-rhythmic-gate-keys": {
+    "source": "detuned-saw-gate",
+    "reviewGain": 0.44157,
+    "suggestedGainDb": -0.0,
+    "stftCosine": 0.9986498084585298,
+    "envelopeCosine": 0.999515384509729,
+    "referenceActiveSeconds": [
+      0.0,
+      1.23
+    ],
+    "editorActiveSeconds": [
+      0.0,
+      1.22
+    ],
+    "calibratedActiveLevelDelta95PercentDb": 1.205,
+    "reviewPlaybackLufs": -18.5,
+    "restoredEditorLufs": -18.5,
+    "loudnessDeltaLu": 0.0
+  },
+  "sc-glide-whistle": {
+    "source": "sine-glide",
+    "reviewGain": 0.177828,
+    "suggestedGainDb": 0.0,
+    "stftCosine": 0.9999027554956471,
+    "envelopeCosine": 0.9999557983249543,
+    "referenceActiveSeconds": [
+      0.01,
+      6.9
+    ],
+    "editorActiveSeconds": [
+      0.01,
+      6.890000000000001
+    ],
+    "calibratedActiveLevelDelta95PercentDb": 0.134,
+    "reviewPlaybackLufs": -16.8,
+    "restoredEditorLufs": -16.8,
+    "loudnessDeltaLu": 0.0
+  }
+}
