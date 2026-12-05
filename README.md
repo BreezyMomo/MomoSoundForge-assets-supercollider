@@ -1,5 +1,11 @@
 # MomoSoundForge SuperCollider Studio
 
+## Editor bundle 1.2.3
+
+The editor bundle contains the 61 SuperCollider sound effects approved in the December sound-library review, with bilingual names, waveforms and groups for numbered variations. The 68 instrument definitions and their recording transfers still use the fixed 2026.12.02-3 release.
+
+The [2026.12.05-1 effects catalog](https://breezymomo.github.io/MomoSoundForge-assets-effects/2026.12.05-1/index.json) contains the approved SuperCollider effects and the new CC0 recordings. Its [recordings-only index](https://breezymomo.github.io/MomoSoundForge-assets-effects/2026.12.05-1/recordings.json) is the editor's companion subscription.
+
 ## 2026.12.02-3
 
 The fixed catalog contains 68 editable instruments and 168 synthesized effects. Six Kong Audio MiniDiZi presets join the instrument list. The previous Bamboo Dizi remains available as an archived graph with all its recording dependencies. The PCM and instrument definitions are identical to the reviewed browser catalog. [Source and preset mappings](minidizi-provenance.json) · [Original license](licenses/MiniDiZi-EULA.txt) · [Retained graph](retained-graphs.json)
